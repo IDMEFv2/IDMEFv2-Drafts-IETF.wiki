@@ -1,6 +1,6 @@
 Table of content 
 
-[1 Physical detection](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-%3A-JSON-Alerts-Examples/_edit#1-physical-detection)  
+[1 Physical detection](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-%3A-JSON-Alerts-Examples/#1-physical-detection)  
 * 1.1	First physical intrusion detected by a detector+sensor "all in one"  
 * 1.2	First physical intrusion detected by a couple detector + sensor  
 * 1.3	Second physical intrusion detected by the same couple  
