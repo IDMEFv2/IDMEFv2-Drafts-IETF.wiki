@@ -1,4 +1,4 @@
-# IDMEFV1
+## IDMEFV1
 
 IDMEFv1 (Intrusion detection message exchange format) has been specified between 1998 and 2006 in the IDWG (Intrusion Detection Work Group) at IETF. 
 
@@ -16,15 +16,31 @@ Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
 * RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
 * IDMEFv1 is very "XML dependant" 
 
-SECEF1
+## SECEF1 : IDMEFv1 improvement
 
 In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1.
 
 After two years of analysis and test the conclusion was that the format needed more than just few modification. The base was solid but needed to be totally re-thinked.
 
-IDMEFV2
+## SECEF2 : IDMEFV2 new version
 
 In 2020 the SECEF2 (SECurity Exchange Format) consortium was created to create a new version of the format and standardize it.
 
-The major decision for IDMEFv2 are:
-* 
+The first step of the project was to experiment a new version of IDMEFv2 for protection of combined and complex threat on cyber and physical infrastructures.
+
+The major results and decisions for IDMEFv2 were:
+* favor simplicity over exhaustivity
+* work on end-to-end IDMEF, from the sensor to the operator
+* enlarge the use of IDMEF to incident not only intrusion
+* be able to treat any kind of incident may they be cyber or physical
+* JSON will be the prefered format  and HTTPs will be the prefered transport
+* Limited number of classes (less than 10), attributs and depth
+
+## IDMEFv2 : First IETF Drafts submission
+
+The 15th of october 2022, two Internet Drafts were published:
+* https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/
+* https://datatracker.ietf.org/doc/draft-poirotte-idmefv2-https-transport/
+
+
+***
