@@ -1,39 +1,44 @@
 Table of content 
 
-1	Physical detection
-1.1	First physical intrusion detected by a detector+sensor "all in one"
-1.2	First physical intrusion detected by a couple detector + sensor
-1.3	Second physical intrusion detected by the same couple
-1.4	Multiple physical vectors detected at once by a single sensor
-1.5	Separate sensors detect separate vectors during the same timeframe
-1.6	Different detections for the same vectors depending on the sensor	
-2	Physical PTI
-2.1	PTI alert created the Monday announcing a storm from Tuesday 16h to Wednesday 20h
-2.2	PTI alert update of the same storm on Tuesday morning
-3	Cyber detection
-3.1	Malicious content detected by a system acting as both an analyzer and sensor
-3.2	Cyber detection: Unknown IP Protocol detected
-3.3	Cyber detection: Enrichment AD
-3.4	Enrichment based on Cyber-Threat Intelligence data
-4	Cyber Correlation / aggregation: enrichment
-4.1	N Alert for Single authentication failed
-4.2	Aggregation (condition) of a password brute force attack
-4.3	Authentication failure for SSH service
-4.4	Authentication failure for HTTP service
-4.5	Authentication failure for SMTP service
-4.6	Multiple authentication failures (password spraying attack)
-4.7	Single authentication failed detected by detector
-4.8	Correlator analyze the alert and add CTI on IP source
-5	Physical correlation / aggregation
-5.1	Physical correlation / aggregation Alert 1 : Drone detection
-5.2	Physical correlation / aggregation Alert 2 : Drone detection
-5.3	Physical correlation / aggregation Alert 3 : Drone detection
-5.4	Aggregation (liste ?)  : Drone moving in area
-5.5	update of the alert
-6	Availability
-6.1	Abnormal temperature detected in a server
-6.2	Device stopped responding to ICMP PING solicitations
-6.3	Alert on external temperature planned to be high AND temperature high in DataCenter
+[1 Physical detection](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-%3A-JSON-Alerts-Examples/_edit#1-physical-detection)  
+* 1.1	First physical intrusion detected by a detector+sensor "all in one"  
+* 1.2	First physical intrusion detected by a couple detector + sensor  
+* 1.3	Second physical intrusion detected by the same couple  
+* 1.4	Multiple physical vectors detected at once by a single sensor  
+* 1.5	Separate sensors detect separate vectors during the same timeframe  
+* 1.6	Different detections for the same vectors depending on the sensor  
+ 
+2	Physical PTI  
+* 2.1	PTI alert created the Monday announcing a storm from Tuesday 16h to Wednesday 20h  
+* 2.2	PTI alert update of the same storm on Tuesday morning  
+
+3	Cyber detection  
+* 3.1	Malicious content detected by a system acting as both an analyzer and sensor  
+* 3.2	Cyber detection: Unknown IP Protocol detected  
+* 3.3	Cyber detection: Enrichment AD  
+* 3.4	Enrichment based on Cyber-Threat Intelligence data  
+
+4	Cyber Correlation / aggregation: enrichment  
+* 4.1	N Alert for Single authentication failed  
+* 4.2	Aggregation (condition) of a password brute force attack  
+* 4.3	Authentication failure for SSH service  
+* 4.4	Authentication failure for HTTP service  
+* 4.5	Authentication failure for SMTP service  
+* 4.6	Multiple authentication failures (password spraying attack)  
+* 4.7	Single authentication failed detected by detector  
+* 4.8	Correlator analyze the alert and add CTI on IP source  
+
+5	Physical correlation / aggregation  
+* 5.1	Physical correlation / aggregation Alert 1 : Drone detection  
+* 5.2	Physical correlation / aggregation Alert 2 : Drone detection  
+* 5.3	Physical correlation / aggregation Alert 3 : Drone detection  
+* 5.4	Aggregation (liste ?)  : Drone moving in area  
+* 5.5	update of the alert  
+
+6	Availability  
+* 6.1	Abnormal temperature detected in a server  
+* 6.2	Device stopped responding to ICMP PING solicitations  
+* 6.3	Alert on external temperature planned to be high AND temperature high in DataCenter  
 
 
 
