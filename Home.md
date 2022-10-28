@@ -2,4 +2,4 @@ The Incident Detection Message Exchange Format version 2 (IDMEFv2) provides a wa
 
 
 * [History and genesis of the IDMEFv2 format](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-history-and-genesis)
-* [https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-FAQ](IDMEFv2 : Frequently Asked Questions)
+* [IDMEFv2 : Frequently Asked Questions](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-FAQ)
