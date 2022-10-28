@@ -15,3 +15,16 @@ Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
 * RFC 4765 focuses on probes and manager communication. The storage or the human notification has not been enough treated and present implementation difficulties.
 * RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
 * IDMEFv1 is very "XML dependant" 
+
+SECEF1
+
+In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1.
+
+After two years of analysis and test the conclusion was that the format needed more than just few modification. The base was solid but needed to be totally re-thinked.
+
+IDMEFV2
+
+In 2020 the SECEF2 (SECurity Exchange Format) consortium was created to create a new version of the format and standardize it.
+
+The major decision for IDMEFv2 are:
+* 
