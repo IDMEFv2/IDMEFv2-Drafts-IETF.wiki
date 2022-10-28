@@ -1,0 +1,17 @@
+# IDMEFV1
+
+IDMEFv1 (Intrusion detection message exchange format) has been specified between 1998 and 2006 in the IDWG (Intrusion Detection Work Group) at IETF. 
+
+At the time three experimental RFCs were published :
+
+* RFC 4765 : The Intrusion Detection Message Exchange Format (IDMEF)
+* RFC 4766 : Intrusion Detection Message Exchange Requirements
+* RFC 4767 : The Intrusion Detection Exchange Protocol (IDXP)
+
+The IDMEF has been adopted in few open-source tools and particulary in Prelude OSS ( https://github.com/Prelude-SIEM) but not in commercial tools.
+
+Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
+* Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
+* RFC 4765 focuses on probes and manager communication. The storage or the human notification has not been enough treated and present implementation difficulties.
+* RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
+* IDMEFv1 is very "XML dependant" 
