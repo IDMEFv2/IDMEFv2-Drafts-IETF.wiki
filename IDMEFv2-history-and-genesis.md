@@ -1,14 +1,16 @@
 ## IDMEFV1
 
-IDMEFv1 (Intrusion detection message exchange format) has been specified between 1998 and 2006 in the IDWG (Intrusion Detection Work Group) at IETF. 
+IDMEFv1 (Intrusion detection message exchange format) has been specified between 1998 and 2006 in the IDWG (Intrusion Detection Work Group) at IETF.
 
-At the time three experimental RFCs were published :
+Among others, companies like Boeing, Mitre, Nokia, Cisco and MIT participate to the elaboration of the RFC 4765.
+
+At the time the standardization has not been achivied but three experimental RFCs were published :
 
 * RFC 4765 : The Intrusion Detection Message Exchange Format (IDMEF)
 * RFC 4766 : Intrusion Detection Message Exchange Requirements
 * RFC 4767 : The Intrusion Detection Exchange Protocol (IDXP)
 
-The IDMEF has been adopted in few open-source tools and particulary in Prelude OSS ( https://github.com/Prelude-SIEM) but not in commercial tools.
+The IDMEF has been adopted in few open-source tools and particulary in Prelude OSS ( https://github.com/Prelude-SIEM).
 
 Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
 * Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
@@ -20,13 +22,15 @@ Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
 
 In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1.
 
-After two years of analysis and test the conclusion was that the format needed more than just few modification. The base was solid but needed to be totally re-thinked.
+After two years of analysis and test, the conclusion was that the format needed more than just few modifications. The base was solid but needed to be totally re-thinked.
 
 ## SECEF2 : IDMEFV2 new version
 
 In 2020 the SECEF2 (SECurity Exchange Format) consortium was created to create a new version of the format and standardize it.
 
 The first step of the project was to experiment a new version of IDMEFv2 for protection of combined and complex threat on cyber and physical infrastructures.
+
+This experimentation has been done on real scale in five different prototypes in the 7SHIELD research project (https://www.7shield.eu/) 
 
 The major results and decisions for IDMEFv2 were:
 * favor simplicity over exhaustivity
@@ -36,9 +40,13 @@ The major results and decisions for IDMEFv2 were:
 * JSON will be the prefered format  and HTTPs will be the prefered transport
 * Limited number of classes (less than 10), attributs and depth
 
+It's important to note also that the work on IDMEFv2 has also used some ideas and concepts of the IDEA format (based on IDMEFv1) 
+
+https://idea.cesnet.cz/en/index
+
 ## IDMEFv2 : First IETF Drafts submission
 
-The 15th of october 2022, two Internet Drafts were published:
+After two years of experimentations, the 15th of october 2022, two Internet Drafts were published:
 * https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/
 * https://datatracker.ietf.org/doc/draft-poirotte-idmefv2-https-transport/
 
