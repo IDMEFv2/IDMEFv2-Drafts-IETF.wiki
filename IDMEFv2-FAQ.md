@@ -34,12 +34,31 @@ Although IDMEFv2 doesn't force the abandon of older "separated" monitoring techn
 
 ## Why did you mix cyber and physical alerts in the same format ?
 
-The need for security and performance monitoring convergency is old now. Cyber and physical convergency is younger. It appears with the 
+The need for security and performance monitoring convergency is old now. Cyber and physical convergency is newer.
 
-The major concept behing this convergence is based on very simple real life use cases.
+Some major reasons for this convergency : 
+* IoT ubiquity. All devices are now connected may they be "cyber" or "physic"
+* Physical monitoring devices are also connected and can be the target of cyber attacks as well as performance malfunction
+* Attacks are more and more complex and can be cyber and physicaly combined (i.e. : CCTV cyber attack before entering a building)
+* The frontier between cyber and physical is more and more slight. As an example, is an intelligent car a car with a computer inside or a computer with four wheels ? What is the difference between hacking a regular server or a "driving" server on wheels ? 
 
-Security teams are not monitoring security incidents for the pleasure of it (unless some deep geeks).
-Let's study the life and death of an hard disk. 
+Can you give me a simple use case illustrating the need or the benefit for convergency ? 
+
+If a server is not working, people can't work. Whatever is the reason the company is loosing money. But there are many reasons why a server might be not working : 
+- the cpu is broken
+- the power supply is broken
+- the power supply has been accidentaly disconnected
+- someone entered the server room and disconnected the server
+- someone hacked the badger system then entered the server room ... 
+- a suicide drone has crashed on the server room
+- the server has been stolen
+- there is an accidental or intentionnal fire in the server room
+- the server broke because there is a strong heat wave outside and the air conditionning is not working
+- the server has been hacked
+- the router in front of the server has been hacked 
+- etc.
+
+Those incidents are of different nature and are detected by different tools (cyber, physical or availibility) but at the end of the day the result is the same and the server is not working. 
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
