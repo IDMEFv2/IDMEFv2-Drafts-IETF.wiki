@@ -42,23 +42,46 @@ Some major reasons for this convergency :
 * Attacks are more and more complex and can be cyber and physicaly combined (i.e. : CCTV cyber attack before entering a building)
 * The frontier between cyber and physical is more and more slight. As an example, is an intelligent car a car with a computer inside or a computer with four wheels ? What is the difference between hacking a regular server or a "driving" server on wheels ? 
 
-Can you give me a simple use case illustrating the need or the benefit for convergency ? 
+## Can you give me a simple use case illustrating the need or the benefit for convergency ? 
 
 If a server is not working, people can't work. Whatever is the reason the company is loosing money. But there are many reasons why a server might be not working : 
 - the cpu is broken
 - the power supply is broken
 - the power supply has been accidentaly disconnected
-- someone entered the server room and disconnected the server
+- someone entered the server room and intentionnaly disconnected the server
 - someone hacked the badger system then entered the server room ... 
 - a suicide drone has crashed on the server room
 - the server has been stolen
-- there is an accidental or intentionnal fire in the server room
+- there is an accidental (or intentionnal) fire in the server room
 - the server broke because there is a strong heat wave outside and the air conditionning is not working
-- the server has been hacked
-- the router in front of the server has been hacked 
+- heavy storm, someone left the window open and the floor is flooded and created a short circuit
+- the server has been hacked, from inside the room or remotaly
+- the router in front of the server has been hacked (or has a network card problem)
 - etc.
 
-Those incidents are of different nature and are detected by different tools (cyber, physical or availibility) but at the end of the day the result is the same and the server is not working. 
+Those incidents are of different nature and are detected by different tools (cyber, physical or availibility) but at the end of the day the result is the same and the server is not working. IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incident in the same platform.
+
+## What is the operational benefit of IDMEFv2 
+
+Unifying all securities management and monitoring around IDMEFv2 can : 
+- reduce cost
+- improve capacity of detection 
+- improve capacity of forensic
+- etc.
+
+## Has IDMEFv2 been used in real life ?
+
+IDMEFv2 is still an Internet Draft, but it has been designed in a large research project with collaboration of physical and cyber security tools as well as security management. During this project IDMEv2 has been deployed and tested on real scale on large architecture.
+
+Somehow IDMEFv2 is an extension of IDMEFv1, without the defaults, which has been around for 15 years.
+
+## I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
+
+IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant a tool must be able to generate IDMEFv2 alerts. As your tool probably already has his own format you can consider implementing a second categories of alerts in IDMEFv2. 
+
+## Where can I get help to transform my alert format in IDMEFv2 ?
+
+After reaading the Internet Draft and the document, the IDMEFv2 mailing list is a good place to ind help. 
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
