@@ -15,10 +15,21 @@ IDMEF v1 stands for Intrusion Detection Message Exchange Format. IDMEF v2 has be
 Here is a list of the main differences :
 
 * V2 is designed for Incident detection (larger than Intrusion)
-* V1 dealt only with cyber intrusion, V2 deals with Cyber AND physical incident and cyber / physical Threat Intelligence
+* V1 dealt only with cyber intrusion, V2 deals with Cyber AND physical incident and cyber / physical Threat Intelligence, it includes "performance monitoring" incidents.
 * VI implementation format was XML, V2 preferred format for V2 is JSON (XML stays possible)
 * V2 preferred transport protocol is HTTPs
 * V1 had 32 main classes, V2 focuses on 8 main classes : Alert, Analyser, Sensor, Source, Target, Vector, Attachment, Observable
+
+## Why did you mix security incidents and availibility incidents 
+
+The question should be "why are they usualy separeted" ? 
+
+## Why did you mix cyber and physical alerts in the same format ? 
+
+The major concept behing this convergence is based on very simple real life use cases.
+
+Security teams are not monitoring security incidents for the pleasure of it (unless some deep geeks).
+Let's study the life and death of an hard disk. 
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
