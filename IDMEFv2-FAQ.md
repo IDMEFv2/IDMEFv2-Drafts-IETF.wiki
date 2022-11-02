@@ -22,9 +22,19 @@ Here is a list of the main differences :
 
 ## Why did you mix security incidents and availibility incidents 
 
-The question should be "why are they usualy separeted" ? 
+The question should be "why are they usualy separated" and monitored in different tools ?
 
-## Why did you mix cyber and physical alerts in the same format ? 
+Security expert often define security with the CIA triad (Confidentiality, Integrity and Availibility)
+
+Confidentiality means that data, objects and resources are protected from unauthorized viewing and other access.  Integrity means that data is protected from unauthorized changes to ensure that it is reliable and correct. Availability means that authorized users have access to the systems and the resources they need.
+
+Whitout availibility there is security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company loose money). Some security incidents (i.e. DDos) can have effect on availibility. Some performance incident (i.e. anti-virus process is down) can have effects on integrity.
+
+Although IDMEFv2 doesn't force the abandon of older "separated" monitoring technics it offers the possibility to unify those technics around one single universal incident format.
+
+## Why did you mix cyber and physical alerts in the same format ?
+
+The need for security and performance monitoring convergency is old now. Cyber and physical convergency is younger. It appears with the 
 
 The major concept behing this convergence is based on very simple real life use cases.
 
