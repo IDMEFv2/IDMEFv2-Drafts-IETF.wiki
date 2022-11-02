@@ -86,7 +86,9 @@ Somehow IDMEFv2 is an extension of IDMEFv1, without the defaults, which has been
 
 ## I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
 
-IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant a tool must be able to generate IDMEFv2 alerts. As your tool probably already has his own format you can consider implementing a second categories of alerts in IDMEFv2. 
+IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant a tool must be able to generate IDMEFv2 alerts. As your tool probably already has his own format you can consider implementing a second categories of alerts in IDMEFv2.
+
+There is a dedicated page on this wiki to help you. (TBD)
 
 ## Where can I get help to transform my alert format in IDMEFv2 ?
 
