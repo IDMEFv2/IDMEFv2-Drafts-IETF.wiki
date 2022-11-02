@@ -2,13 +2,21 @@ Frequently Asked Questions:
 
 * What does IDMEF stands for ?
 * What are the main differences between IDMEFv1 and IDMEFv2 ?
+* Why did you mix security incidents and availibility incidents ?
+* Why did you mix cyber and physical alerts in the same format ?
+* Can you give me a simple use case illustrating the need or the benefit for convergency ? 
+* What is the operational benefit of using IDMEFv2 ?
+* Has IDMEFv2 been used in real life ?
+* I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
+* Where can I get help to transform my alert format in IDMEFv2 ?
+* Where can I find librairies and software implementing IDMEFv2 ?
 * What is the relationship between IDMEFv2 and IODEFv2 ?
 * What is the relationship between IDMEFv2 and IODEFv2 ?
 * Where can I find librairies and software implementing IDMEFv2 ?
 
 ## What does IDMEF stands for ?
 
-IDMEF v1 stands for Intrusion Detection Message Exchange Format. IDMEF v2 has been extented to all kind of incidents, not only intrusion, so IDMEF v2 stands for Incident Detection Message Exchange Format.
+IDMEF v1 stands for Intrusion Detection Message Exchange Format. IDMEF v2 has been extented to all kind of incidents, not only intrusion, so IDMEF v2 stands for **Incident Detection Message Exchange Format**.
 
 ## What are the main differences between IDMEFv1 and IDMEFv2 ?
 
@@ -20,7 +28,7 @@ Here is a list of the main differences :
 * V2 preferred transport protocol is HTTPs
 * V1 had 32 main classes, V2 focuses on 8 main classes : Alert, Analyser, Sensor, Source, Target, Vector, Attachment, Observable
 
-## Why did you mix security incidents and availibility incidents 
+## Why did you mix security incidents and availibility incidents ?
 
 The question should be "why are they usualy separated" and monitored in different tools ?
 
@@ -61,12 +69,13 @@ If a server is not working, people can't work. Whatever is the reason the compan
 
 Those incidents are of different nature and are detected by different tools (cyber, physical or availibility) but at the end of the day the result is the same and the server is not working. IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incident in the same platform.
 
-## What is the operational benefit of IDMEFv2 
+## What is the operational benefit of using IDMEFv2 ?
 
 Unifying all securities management and monitoring around IDMEFv2 can : 
-- reduce cost
-- improve capacity of detection 
-- improve capacity of forensic
+- reduce cost,
+- improve capacities of detection by corelation of multiple signals,
+- improve capacities of prevention by antipating certain risks,
+- improve capacity of forensic by access to all type of events/incidents in the same tool,
 - etc.
 
 ## Has IDMEFv2 been used in real life ?
@@ -83,6 +92,10 @@ IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant a tool must be able to g
 
 After reaading the Internet Draft and the document, the IDMEFv2 mailing list is a good place to ind help. 
 
+## Where can I find librairies and software implementing IDMEFv2 ?
+
+The IDMEFv2 official github is : https://github.com/IDMEFv2
+
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
 IDMEF and IODEF are complementary. IDMEF is used upstream in probes and monitoring management tools to detect incident. IODEF is used after detection to describe and transmit information about incidents. IDMEF can be attached to IODEF message for describing in details technical information about incidents.
@@ -91,9 +104,7 @@ IDMEF and IODEF are complementary. IDMEF is used upstream in probes and monitori
 
 SNMP pools informations from devices and application toward performance/observability monitoring systems. Those systems are then able to detect malfunction or incidents. Using IDMEFv2 they can transmit those information to downstream global management systems.
 
-## Where can I find librairies and software implementing IDMEFv2 ?
 
-The IDMEFv2 official github is : https://github.com/IDMEFv2
 
 
 ***
