@@ -40,13 +40,14 @@ The major results and decisions for IDMEFv2 were:
 * JSON will be the prefered format  and HTTPs will be the prefered transport
 * Limited number of classes (less than 10), attributs and depth
 
-It's important to note also that the work on IDMEFv2 has also used some ideas and concepts of the IDEA format (based on IDMEFv1) 
+IDMEFv2 draft is also based on some ideas and concepts of the IDEA format (which is also based on IDMEFv1) 
 
 https://idea.cesnet.cz/en/index
 
 ## IDMEFv2 : First IETF Drafts submission
 
-After two years of experimentations, the 15th of october 2022, two Internet Drafts were published:
+After two years of experimentations, the 15th of october 2022, two Internet Drafts were published defining a new version of the format and it's transport over HTTPs : 
+
 * https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/
 * https://datatracker.ietf.org/doc/draft-poirotte-idmefv2-https-transport/
 
