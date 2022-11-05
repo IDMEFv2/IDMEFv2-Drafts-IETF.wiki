@@ -10,10 +10,12 @@ At the time the standardization has not been achivied but three experimental RFC
 * RFC 4766 : Intrusion Detection Message Exchange Requirements
 * RFC 4767 : The Intrusion Detection Exchange Protocol (IDXP)
 
-The IDMEF has been adopted in few open-source tools and particulary in Prelude OSS ( https://github.com/Prelude-SIEM).
+IDMEFv1 has been adopted in open-source probes ( suricata, ossec, samhain, snort, etc.) and in Prelude OSS ( https://github.com/Prelude-SIEM).
 
-Although it has proven it's efficacity, IDMEFv1 has many defaults among which:
-* Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
+Although it has proven it's efficacity, IDMEFv1 has defaults among which:
+* Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details and a lot of classes. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
+* many attributes lack enumeration 
+* IDMEFv1 messages are complex and hard to manipulate, tools need a specific IDMEFv1 library to do so.
 * RFC 4765 focuses on probes and manager communication. The storage or the human notification has not been enough treated and present implementation difficulties.
 * RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
 * IDMEFv1 is very "XML dependant" 
