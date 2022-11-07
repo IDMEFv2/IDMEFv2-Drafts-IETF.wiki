@@ -72,7 +72,7 @@ Those incidents are of different nature and are detected by different tools (cyb
 ## What is the operational benefit of using IDMEFv2 ?
 
 Unifying all securities management and monitoring around IDMEFv2 can : 
-- reduce cost,
+- cost reduction by mutualising security informations,
 - improve capacities of detection by corelation of multiple signals,
 - improve capacities of prevention by antipating certain risks,
 - improve capacity of forensic by access to all type of events/incidents in the same tool,
@@ -86,9 +86,9 @@ Somehow IDMEFv2 is an extension of IDMEFv1, without the defaults, which has been
 
 ## I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
 
-IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant a tool must be able to generate IDMEFv2 alerts. As your tool probably already has his own format you can consider implementing a second categories of alerts in IDMEFv2.
+IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant your tool must be able to generate IDMEFv2 alerts. 
 
-There is a dedicated page on this wiki to help you. (TBD)
+There will be a dedicated page on this wiki to help you. (TBD)
 
 ## Where can I get help to transform my alert format in IDMEFv2 ?
 
