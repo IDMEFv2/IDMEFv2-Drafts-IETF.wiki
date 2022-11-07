@@ -12,6 +12,12 @@ At the time the standardization has not been achivied but three experimental RFC
 
 IDMEFv1 has been adopted in open-source probes ( suricata, ossec, samhain, snort, etc.) and in Prelude OSS ( https://github.com/Prelude-SIEM).
 
+## SECEF1 : IDMEFv1 improvement
+
+In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1. The SECEF consortium was composed of people who wrote the RFC 4765 as well as people who used it (the former Prelude SIEM team)
+
+After two years of analysis and test, the conclusion was that the format needed more than just few modifications. The base was solid but needed to be totally re-thinked.
+
 Although it has proven it's efficacity, IDMEFv1 has defaults among which:
 * Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details and a lot of classes. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
 * many attributes lack enumeration 
@@ -19,12 +25,6 @@ Although it has proven it's efficacity, IDMEFv1 has defaults among which:
 * RFC 4765 focuses on probes and manager communication. The storage or the human notification has not been enough treated and present implementation difficulties.
 * RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
 * IDMEFv1 is very "XML dependant" 
-
-## SECEF1 : IDMEFv1 improvement
-
-In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1.
-
-After two years of analysis and test, the conclusion was that the format needed more than just few modifications. The base was solid but needed to be totally re-thinked.
 
 ## SECEF2 : IDMEFV2 new version
 
@@ -38,7 +38,7 @@ The major results and decisions for IDMEFv2 were:
 * favor simplicity over exhaustivity
 * work on end-to-end IDMEF, from the sensor to the operator
 * enlarge the use of IDMEF to incident not only intrusion
-* be able to treat any kind of incident may they be cyber or physical
+* ability to treat any kind of incident may they be cyber or physical
 * JSON will be the prefered format  and HTTPs will be the prefered transport
 * Limited number of classes (less than 10), attributs and depth
 
