@@ -4,7 +4,7 @@ IDMEFv1 (Intrusion detection message exchange format) has been specified between
 
 Among others, companies like Boeing, Mitre, Nokia, Cisco and MIT participate to the elaboration of the RFC 4765.
 
-At the time the standardization has not been achivied but three experimental RFCs were published :
+In 2007, the standardization has not been completely achieved but three experimental RFCs were published :
 
 * RFC 4765 : The Intrusion Detection Message Exchange Format (IDMEF)
 * RFC 4766 : Intrusion Detection Message Exchange Requirements
@@ -19,12 +19,13 @@ In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve a
 After two years of analysis and test, the conclusion was that the format needed more than just few modifications. The base was solid but needed to be totally re-thinked.
 
 Although it has proven it's efficacity, IDMEFv1 has defaults among which:
-* Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details and a lot of classes. But this exhaustivity can be seen as a weekness. Learning curve is very long as well as tool and library coding.
+* Too much exhaustivity and recursivity : IDMEFv1 offers a lot of possibilities for describing alerts in details and a lot of classes. But this exhaustivity can be seen as a weakness. Learning curve is very long as well as tool and library coding.
 * many attributes lack enumeration 
 * IDMEFv1 messages are complex and hard to manipulate, tools need a specific IDMEFv1 library to do so.
 * RFC 4765 focuses on probes and manager communication. The storage or the human notification has not been enough treated and present implementation difficulties.
 * RFC 4767 (transport) is based on the BEEP protocol which has never really been deployed.
-* IDMEFv1 is very "XML dependant" 
+* IDMEFv1 is very "XML dependant"
+
 
 ## SECEF2 : IDMEFV2 new version
 
