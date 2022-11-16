@@ -46,69 +46,68 @@ Table of content   (WORK IN PROGRESS)
 
 # 1 Physical detection
 
-## 1.1	First physical intrusion detected by a detector+sensor "all in one"
+## 1.1	First physical intrusion detected by a couple sensor + analyser
+
+Detection system : A central “CCTV Manager” (analyser) connected to different cameras (sensors)  
+The sensors send images (data) to the analyser which run “AI” algorythm (method) on it.  
+The Vector detected is a Human (Category) working toward (or in) the “Front Garden” (Target)  
+The sensor capture zone is defined by : type, azimuth, elevation, range, horizontal and vertical field of view.  
 
 ```json
 {
-  "Version": "2.0.3",   
-  "ID": "e5f9bbae-163e-42f9-a2f2-0daaf78fefb1",   
-  "Entity": "EXAMPLE",   
-  "Category": [  
-    "Intrusions.Burglary"  
-  ],   
-  "Cause": "Malicious",   
-  "Description": "Physical intrusion detected",   
-  "Status": "Incident",   
-  "Severity": "Medium",   
-  "CreateTime": "2021-01-18T23:33:05.21Z",   
-  "DetectTime": "2021-01-18T23:33:04.52Z",   
-  "Confidence": 0.9,   
-  "Analyzer": {  
-    "IP": "172.10.5.31",   
-    "Name": "Front door camera",   
-    "Hostname": "camera3.example.com",   
-    "Type": "Physical",   
-    "Model": "Netatmo 42B",   
-    "Category": [  
-      "HAR"  
-    ],   
-    "Data": [  
-      "Images"  
-    ],   
-    "Method": [  
-      "Movement"  
-    ],   
-    "GeoLocation": "+48.75726,+2.299528,+65.1",   
-    "UnLocation": "GR ATH",   
-    "Location": "Front Door"  
-  },   
-  "Sensor": [  
-    {  
-      "CaptureZone": "{\"type\":\"conic-zone\",\"Azimuth\":34.00,\"El\u00e9vation\":-30.00,\"Range\":600.00,\"HFOV\":200.00,\"VFOV\":20.00}"  
-    }  
-  ],   
-  "Target": [  
-    {  
-      "Location": "Garden"  
-    }  
-  ],   
-  "Vector": [  
-    {  
-      "Category": "Human",   
-      "Name": "Unknown",   
-      "Size": "Medium",   
-      "Observable": [  
-        "PTZ Relative position"  
-      ]  
-    }  
-  ],   
-  "Observables": [  
-    {  
-      "Name": "PTZ Relative position",   
-      "Reference": "IDMEFv2",   
-      "Content": "{\"type\":\"PTZ\",\"Pan\":34.00,\"Tilt\":-30.00,\"Zoom\":18.00}"  
-    }  
-  ]  
+  "Version": "2.0.3", 
+  "ID": "e5f9bbae-163e-42f9-a2f2-0daaf78fefb1", 
+  "Status": "Incident", 
+  "Entity": "Springfield Nuclear Power Plant", 
+  "CreateTime": "2021-01-18T23:33:05.21Z", 
+  "StartTime": "2021-01-18T23:33:04.52Z", 
+  "Cause": "Malicious", 
+  "Category": [
+    "Intrusion.Burglary"
+  ], 
+  "Severity": "Medium", 
+  "Confidence": 0.9, 
+  "Description": "Physical intrusion detected", 
+  "Analyzer": {
+    "IP": "172.10.5.31", 
+    "Name": "Cam+ CCTV Manager",
+    "Type": "Physical",
+    "Model": "Cam Center 42B", 
+    "Category": [ "HAR" ], 
+    "Data": [ "Images" ], 
+    "Method": [ "AI" ], 
+    "GeoLocation": "+44.046204,-123.023346,+65.1", 
+    "UnLocation": "US SPY" 
+  }, 
+  "Sensor": [
+    {
+      "IP": "172.10.5.63", 
+      "Hostname": "camera3.Spring-npp.com",
+      "Name": "Front door camera",
+      "Location": "Front Door",
+      "Model": "Cam+ Field 4.6",       
+      "CaptureZone": "{\"type\":\"conic-zone\",\"Azimuth\":34.00,\"El\u00e9vation\": 30.00,\"Range\":600.00,\"HFOV\":200.00,\"VFOV\":20.00}"
+    }
+  ], 
+  "Target": [
+    {
+      "Location": "Front Garden"
+    }
+  ], 
+  "Vector": [
+    {
+      "Category": [ "Human" ] , 
+      "Name": "Unknown", 
+      "Size": "Medium" 
+    }
+  ], 
+  "Observable": [ 
+    {
+      "Name": "PTZRelativePosition", 
+      "Reference": "IDMEFv2", 
+      "Content": "{\"type\":\"PTZ\",\"Pan\":34.00,\"Tilt\":-30.00,\"Zoom\":18.00}"
+    }
+  ]
 }
 
 ```
