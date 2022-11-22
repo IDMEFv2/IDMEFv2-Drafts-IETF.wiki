@@ -1,22 +1,24 @@
 Table of content   (WORK IN PROGRESS)
 
-[1 Physical detection](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-%3A-JSON-Alerts-Examples/#1-physical-detection)  
-* 1.1	First physical intrusion detected by a detector+sensor "all in one"  
-* 1.2	First physical intrusion detected by a couple detector + sensor  
-* 1.3	Second physical intrusion detected by the same couple  
-* 1.4	Multiple physical vectors detected at once by a single sensor  
-* 1.5	Separate sensors detect separate vectors during the same timeframe  
-* 1.6	Different detections for the same vectors depending on the sensor  
+1	Cyber detection  
+* 1.1	Malicious content detected by a system acting as both an analyzer and sensor  
+* 1.2	Cyber detection: Unknown IP Protocol detected  
+* 1.3	Cyber detection: Enrichment AD  
+* 1.4	Enrichment based on Cyber-Threat Intelligence data  
+
+
+[2 Physical detection](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-%3A-JSON-Alerts-Examples/#1-physical-detection)  
+* 2.1	First physical intrusion detected by a detector+sensor "all in one"  
+* 2.2	First physical intrusion detected by a couple detector + sensor  
+* 2.3	Second physical intrusion detected by the same couple  
+* 2.4	Multiple physical vectors detected at once by a single sensor  
+* 2.5	Separate sensors detect separate vectors during the same timeframe  
+* 2.6	Different detections for the same vectors depending on the sensor  
  
 2	Physical PTI  
 * 2.1	PTI alert created the Monday announcing a storm from Tuesday 16h to Wednesday 20h  
 * 2.2	PTI alert update of the same storm on Tuesday morning  
 
-3	Cyber detection  
-* 3.1	Malicious content detected by a system acting as both an analyzer and sensor  
-* 3.2	Cyber detection: Unknown IP Protocol detected  
-* 3.3	Cyber detection: Enrichment AD  
-* 3.4	Enrichment based on Cyber-Threat Intelligence data  
 
 4	Cyber Correlation / aggregation: enrichment  
 * 4.1	N Alert for Single authentication failed  
