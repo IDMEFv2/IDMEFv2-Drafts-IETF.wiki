@@ -2,11 +2,11 @@
 
 Proposing a new standard is a complex and uncertain task. A standard has to be complex enough to please everyone and simple enough to frighten no one.  IDMEFv2 can potentially be used by a lot of different type of users, security tools developers , integrators, operators, ...  so it's ease of adoption is very important. Thus, here are some principles we are trying to follow to define IDMEFv2.
 
-* Adoption : Definition of IDMEFv2 focuses on "adoption". It seems obvious but can be sometime forgotten in the middle of heavy technical discussion. We ARE NOT aiming everyone 100 % satisfaction, we are aiming consensus and compromise.
+* **Adoption** : Definition of IDMEFv2 focuses on "adoption". It seems obvious but can be sometime forgotten in the middle of heavy technical discussion. We ARE NOT aiming everyone 100 % satisfaction, we are aiming consensus and compromise.
 
-* Learning curve : Incident (and intrusion) detection is a complex field. The recent rise of IoT and IIoT makes it even more comOne has to learn a lot of concepts to deploy efficient incident detection systems and architecture. IDMEFv2 needs to be easy to learn and to implement. It should manipulate essentially widespread concepts and at the same time leave optional ways of dealing with very complex needs.
+* **Learning curve** : Incident (and intrusion) detection is a complex field. The recent rise of IoT and IIoT makes it even more comOne has to learn a lot of concepts to deploy efficient incident detection systems and architecture. IDMEFv2 needs to be easy to learn and to implement. It should manipulate essentially widespread concepts and at the same time leave optional ways of dealing with very complex needs.
 
-* Usability : The same way as "learning curve principle", IDMEFv2 should manipulate widespread and easy to deploy technologies.
+* **Usability** : The same way as "learning curve principle", IDMEFv2 should manipulate widespread and easy to deploy technologies.
   * Note : it is this principle which partly led us to choose JSON format, as well as HTTPs for transport implementation. Nowadays JSON is widely used and specially in incident detection tools, log management console and NOSQL database. HTTP is obvisously one of the most used and popular Internet protocol.
 
 * Simplicity vs exhaustivity : Following the "Less is more" quote as well a the KISS method (Keep It Simple, Stupid) IDMEFv2 should be as simple as possible while still answering all the needs.
