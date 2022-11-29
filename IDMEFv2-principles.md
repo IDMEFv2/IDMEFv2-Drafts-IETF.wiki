@@ -2,23 +2,26 @@
 
 Proposing a new standard is a complex and uncertain task. A standard has to be complex enough to please everyone and simple enough to frighten no one.  IDMEFv2 can potentially be used by a lot of different type of users, security tools developers , integrators, operators, ...  so it's ease of adoption is very important. Thus, here are some principles we are trying to follow to define IDMEFv2.
 
-* **Adoption** : Definition of IDMEFv2 focuses on "adoption". It seems obvious but can be sometime forgotten in the middle of heavy technical discussion. We ARE NOT aiming everyone 100 % satisfaction, we are aiming consensus and compromise.
+* **Adoption** : Definition of IDMEFv2 focuses on "adoption". 
+  * It seems obvious but can be sometime forgotten in the middle of heavy technical discussion. We ARE NOT aiming everyone 100 % satisfaction, we are aiming consensus and compromise.
 
-* **Learning curve** : Incident (and intrusion) detection is a complex field. The recent rise of IoT and IIoT makes it even more comOne has to learn a lot of concepts to deploy efficient incident detection systems and architecture. IDMEFv2 needs to be easy to learn and to implement. It should manipulate essentially widespread concepts and at the same time leave optional ways of dealing with very complex needs.
+* **Learning curve** : Minimize as much as possible the learning curve.
+  * Incident (and intrusion) detection is a complex field. The recent rise of IoT and IIoT makes it even more complex. One has to learn a lot of concepts to deploy efficient incident detection systems and architecture. IDMEFv2 needs to be easy to learn and to implement. It should manipulate essentially widespread concepts and at the same time leave optional ways of dealing with very complex needs.
 
 * **Usability** : The same way as "learning curve principle", IDMEFv2 should manipulate widespread and easy to deploy technologies.
-  * Note : it is this principle which partly led us to choose JSON format, as well as HTTPs for transport implementation. Nowadays JSON is widely used and specially in incident detection tools, log management console and NOSQL database. HTTP is obvisously one of the most used and popular Internet protocol.
+  * This principle partly led us to choose JSON representation as well as HTTPs for transport implementation. Nowadays JSON is widely adopted and specially in incident detection tools, log management console and NOSQL database. HTTP is obviously one of the most used and popular Internet protocol.
 
-* Simplicity vs exhaustivity : Following the "Less is more" quote as well a the KISS method (Keep It Simple, Stupid) IDMEFv2 should be as simple as possible while still answering all the needs.
+* **Simplicity vs exhaustivity** : Following the "Less is more" quote as well a the KISS method (Keep It Simple, Stupid) IDMEFv2 should be as simple as possible, while still answering all the needs.
 
-  * Note : IDMEFv1 is very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this is an advantage but in practice it has many disadvantage : long learning curve, complex implementation, more misinterpretation, ...
+  * IDMEFv1 is very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this is an advantage but in practice it has many disadvantage : long learning curve, complex implementation, more misinterpretation, ... This led to a much smaller number of classes and attributes in IDMEFv2.
+
+  * Enumeration : As often as possible, IDMEFv2 will propose enumeration for attributes value. 
+    * In IDMEFv1 like many other format, attributes have "free" value. Users are not restricted by a closed list. This choice has some 
 
 * Practice over theory :
 
-* Fight the NIH (Not Invented Here) syndrome : Incident detection is not a brand new field. There is a lot of existing formats which cover part of the problem. It is very important when it is possible to reuse existing concepts which have already proven to be efficient.
-
-  * Note : During the analysis phase, many different event/incident/alert formats have been studied to extract interesting concepts. Among others, IDMEFv2 reuses concepts from :
-
+* Not Invented Here syndrome : Fight the NIH syndrome.
+  * Incident detection is not a brand new field. There is a lot of existing formats which cover part of the problem. It is very important when possible to reuse existing concepts which have already proven to be efficient. During the analysis phase, many different event/incident/alert formats have been studied to extract interesting concepts. Among others, IDMEFv2 reuses concepts from :
      * IDMEFv1  : Intrusion Detection Message Exchange Format v1
      * IDEA : Intrusion Detection Extensible Alert
      * Log Management and SIEM tools  IBM (Leef), HP (CEF) , Splunk, Elastic (ECS), Logpoint
@@ -30,6 +33,10 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
 
 * End to end : In theory IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't stop when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI and might even be used to created other format messages. This "end to end" life has to be taken into consideration while designing the format.
 
-* Adaptability :
+* Modularity : One should be able to use only some parts of IDMEFv2
+  * IDMEFv2 aim to cover all type of incident detection : Cyber , Physical, Availability and also Cyber Threats, Natural Hazard Threats, etc. It is very important that IDMEFv2 can be used on smaller perimeters. As examples : 
+    * IDMEFv2 can be used in a full cyber incident detection architecture with no physical detectors nor sensors.
+    * IDMEFv2 can be used in a full physical incident detection architecture with no cyber detectors nor censors 
 
-* Deal with the past and prepare the future : As already mentioned bellow, the field of incident detection, at least for the cyber part, isn't new and many proprietary formats are already used. IDMEFv2 must be able to interoperate with all this past. On the other end, standardising a format is a long task that can't be renewed frequently. The field of incident detection, with the combined rise of IoT, IIoT but also cyber-criminality is changing very quickly. Organisations have also to prepare to natural hazard threats and incidents rise due to climate change. IDMEFv2 should also anticipate those needs.
+* Deal with the past and prepare the future : IDMEFv2 must be able to deal with all the existing concept in incident detection but also leave room for evolution in a short and middle future.
+  * As already mentioned bellow, the field of incident detection, at least for the cyber part, isn't new and many proprietary formats are already used. IDMEFv2 must be able to interoperate with all this past. On the other end, standardising a format is a long task that can't be renewed frequently. The field of incident detection, with the combined rise of IoT, IIoT but also cyber-criminality is changing very quickly. Organisations have also to prepare to natural hazard threats and incidents rise due to climate change. IDMEFv2 should also anticipate those needs.
