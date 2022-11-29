@@ -5,7 +5,7 @@ The format is agnostic so it can be used in standalone or combined cyber (SIEM),
 ### Table of content :
 
 * [IDMEFv2 : History and genesis of the format](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-history-and-genesis) : A brief history of IDMEF. Started last century ...
-* [IDMEFv2 : Standard Definition principles](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-principles)
+* [IDMEFv2 : Standard Definition principles](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-principles) : The twelve principles followed to define IDMEFv2.
 * [IDMEFv2 : Frequently Asked Questions](https://github.com/IDMEFv2/idmefv2-drafts/wiki/IDMEFv2-FAQ) : Questions and answers about the format.
 
 
