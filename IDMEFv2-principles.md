@@ -18,10 +18,11 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
 
   * IDMEFv1 is very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this is an advantage but in practice it has many disadvantage : long learning curve, complex implementation, more misinterpretation, ... This led to a much smaller number of classes and attributes in IDMEFv2.
 
-* **Enumeration** : As often as possible, IDMEFv2 will propose enumeration for attributes value. 
-    * In IDMEFv1 like many other format, attributes have "free" value. Users are not restricted by a closed list. This choice has some 
+* **Enumeration** : As often as possible, IDMEFv2 must propose enumeration for attributes value. 
+    * The purpose of standardising incident detection message exchange goes beyond the simple exchange of information between analyser and managers. Alerts must be compared, analysed, aggregated, correlated, etc. Thus it is important that some attributes have "closed list" values other wise comparison is impossible. This is a difficult choice as "closed enumeration lists" are always limited and frustrating but this is essential.
 
-* **Practice over theory** :
+* **Practice over theory** : 
+  * Many theoretically very good standards have failed when confronted to reality. IDMEFv2 must avoid this pitfall. IDMEFv2 has been tested in real situation during the first stage of it's definition. Today libraries and tools are available to continue testing as the definition is being tuned. 
 
 * **NIH** : Fight the NIH (Not Invented Here) syndrome
   * Incident detection is not a brand new field. There is a lot of existing formats which cover part of the problem. It is very important when possible to reuse existing concepts which have already proven to be efficient. During the analysis phase, many different event/incident/alert formats have been studied to extract interesting concepts. Among others, IDMEFv2 reuses concepts from :
@@ -44,5 +45,5 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
     * IDMEFv2 can be used in a full cyber incident detection architecture with no physical detectors nor sensors.
     * IDMEFv2 can be used in a full physical incident detection architecture with no cyber detectors nor censors 
 
-* Deal with the past and prepare the future : IDMEFv2 must be able to deal with all the existing concept in incident detection but also leave room for incident detection evolution in the future.
+* **Deal with the past and prepare the future** : IDMEFv2 must be able to deal with all the existing concept in incident detection but also leave room for incident detection evolution in the future.
   * As already mentioned bellow, the field of incident detection, at least for the cyber part, isn't new and many proprietary formats are already used. IDMEFv2 must be able to interoperate with all this past. On the other end, standardising a format is a long task that can't be renewed frequently. The field of incident detection, with the combined rise of IoT and IIoT but the growth of cyber-criminality is changing very quickly. Organisations must be prepared to face natural hazard threats and incidents rise due to climate change. IDMEFv2 must anticipate those needs.
