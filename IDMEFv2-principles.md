@@ -15,7 +15,7 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
 
   * IDMEFv1 is very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this is an advantage but in practice it has many disadvantage : long learning curve, complex implementation, more misinterpretation, ... This led to a much smaller number of classes and attributes in IDMEFv2.
 
-  * Enumeration : As often as possible, IDMEFv2 will propose enumeration for attributes value. 
+* **Enumeration** : As often as possible, IDMEFv2 will propose enumeration for attributes value. 
     * In IDMEFv1 like many other format, attributes have "free" value. Users are not restricted by a closed list. This choice has some 
 
 * **Practice over theory** :
@@ -36,7 +36,7 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
 * **End to end** : This "end to end" life has to be taken into consideration while designing the format.
   * In theory IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't stop when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI and might even be used to created other format messages. 
 
-* Modularity : One should be able to use only some parts of IDMEFv2
+* **Modularity** : One should be able to use only some parts of IDMEFv2
   * IDMEFv2 aim to cover all type of incident detection : Cyber , Physical, Availability and also Cyber Threats, Natural Hazard Threats, etc. It is very important that IDMEFv2 can be used on smaller perimeters. As examples : 
     * IDMEFv2 can be used in a full cyber incident detection architecture with no physical detectors nor sensors.
     * IDMEFv2 can be used in a full physical incident detection architecture with no cyber detectors nor censors 
