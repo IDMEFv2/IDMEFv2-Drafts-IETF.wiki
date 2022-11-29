@@ -18,20 +18,23 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
   * Enumeration : As often as possible, IDMEFv2 will propose enumeration for attributes value. 
     * In IDMEFv1 like many other format, attributes have "free" value. Users are not restricted by a closed list. This choice has some 
 
-* Practice over theory :
+* **Practice over theory** :
 
-* Not Invented Here syndrome : Fight the NIH syndrome.
+* **NIH** : Fight the NIH (Not Invented Here) syndrome
   * Incident detection is not a brand new field. There is a lot of existing formats which cover part of the problem. It is very important when possible to reuse existing concepts which have already proven to be efficient. During the analysis phase, many different event/incident/alert formats have been studied to extract interesting concepts. Among others, IDMEFv2 reuses concepts from :
      * IDMEFv1  : Intrusion Detection Message Exchange Format v1
      * IDEA : Intrusion Detection Extensible Alert
      * Log Management and SIEM tools  IBM (Leef), HP (CEF) , Splunk, Elastic (ECS), Logpoint
      * ENISA : reference Secuirity Incident taxonomy Task Force
 
-* Ecosystem & interoperability  : Incident detection is a part of a more global puzzle using other exchange formats. IDMEFv2 has to feet correctly in this larger architecture avoiding to overlap other format perimeter when it's possible.
+* **Ecosystem & interoperability** 
+  * Incident detection is a part of a more global puzzle using other exchange formats. IDMEFv2 has to feet correctly in this larger architecture avoiding to overlap other format perimeter when it's possible.
 
-* Legacy : IDMEFv2 should be usable into existing architecture using proprietary formats. The ultimate goal would be that all detection tools, may they be analyser or managers, cyber or physical  natively use the IDMEFv2 format, but obviously this can't happen suddenly so it has to be "easily" possible to start using IDMEFv2 in an existing system without having to change all it's component at once.
+* **Legacy** 
+  * IDMEFv2 should be usable into existing architecture using proprietary formats. The ultimate goal would be that all detection tools, may they be analyser or managers, cyber or physical  natively use the IDMEFv2 format, but obviously this can't happen suddenly so it has to be "easily" possible to start using IDMEFv2 in an existing system without having to change all it's component at once.
 
-* End to end : In theory IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't stop when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI and might even be used to created other format messages. This "end to end" life has to be taken into consideration while designing the format.
+* **End to end** : This "end to end" life has to be taken into consideration while designing the format.
+  * In theory IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't stop when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI and might even be used to created other format messages. 
 
 * Modularity : One should be able to use only some parts of IDMEFv2
   * IDMEFv2 aim to cover all type of incident detection : Cyber , Physical, Availability and also Cyber Threats, Natural Hazard Threats, etc. It is very important that IDMEFv2 can be used on smaller perimeters. As examples : 
