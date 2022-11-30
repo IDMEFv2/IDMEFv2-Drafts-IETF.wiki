@@ -16,19 +16,20 @@ Frequently Asked Questions:
 
 ## What does IDMEF stands for ?
 
-IDMEF v1 stands for Intrusion Detection Message Exchange Format. IDMEF v2 has been extented to all kind of incidents, not only intrusion, so IDMEF v2 stands for **Incident Detection Message Exchange Format**.
+IDMEF v1 stands for Intrusion Detection Message Exchange Format.  
+IDMEF v2 has been extented to all kind of incidents, not only intrusion, so IDMEF v2 stands for **Incident Detection Message Exchange Format**.
 
 ## What are the main differences between IDMEFv1 and IDMEFv2 ?
 
 Here is a list of the main differences :
 
 * V2 is designed for Incident detection (larger than Intrusion)
-* V1 dealt only with cyber intrusion, V2 deals with Cyber AND physical incident and cyber / physical Threat Intelligence, it includes "performance monitoring" incidents.
-* VI implementation format was XML, V2 preferred format for V2 is JSON (XML stays possible)
-* V2 preferred transport protocol is HTTPs
+* V1 dealt only with cyber intrusion, V2 deals with Cyber AND physical incident and cyber / physical Threat Intelligence, it includes availability incidents.
+* VI reference implementation format was XML, preferred format for V2 is JSON (XML stays possible)
+* V1 protocol is IDXP, V2 preferred transport protocol is HTTPs
 * V1 had 32 main classes, V2 focuses on 8 main classes : Alert, Analyser, Sensor, Source, Target, Vector, Attachment, Observable
 
-## Why security incidents and availability incidents are mixed ?
+## Why security incidents and availability incidents are mixed in the same format ?
 
 The question should be "why are they usually separated" and monitored in different tools ?
 
@@ -36,48 +37,48 @@ Security expert often define security with the CIA triad (Confidentiality, Integ
 
 Confidentiality means that data, objects and resources are protected from unauthorized viewing and other access.  Integrity means that data is protected from unauthorized changes to ensure that it is reliable and correct. Availability means that authorized users have access to the systems and the resources they need.
 
-Without availability there is no security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company looses money). Some security incidents (i.e. DDos) can have effect on availability. Some performance incident (i.e. anti-virus process is down) can have effects on integrity.
+Without availability there is no security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company looses money). Security incidents (e.g. DDos) can have effect on availability. Availability incidents (e.g. anti-virus process is down) can have effects on integrity.
 
-## Why did you mix cyber and physical alerts in the same format ?
+## Why cyber and physical alerts are mixed in the same format ?
 
-As mentioned below, the need for security and performance monitoring (availability) convergence is old now. The need for cyber and physical convergency is newer and accelerating with the massive use of IoT.
+As mentioned before, the need for security and availability monitoring is old now. The need for cyber and physical convergency is newer and accelerating with the massive use of IoT and IIoT.
 
 Some major reasons for this convergency : 
-* IoT ubiquity. All devices are now connected may they be "cyber" or "physic"
+* IoT/IIoT ubiquity. All devices are now connected may they be "cyber" or "physic"
 * Physical monitoring devices are also connected. Cameras have IPs, OS, etc.
 * Cameras also have "vulnerabilities" and can be the target of cyber attacks as well as performance malfunction
-* Attacks are more and more complex and can be cyber and physicaly combined (i.e. : CCTV cyber attack before entering a building)
+* Attacks are getting increasingly complex and can be cyber and physicaly combined (e.g. : CCTV cyber attack before entering a building)
 * The frontier between cyber and physical is more and more slight. As an example, it is not clear if a smart car is a car with a computer inside or a computer with four wheels ? What is the difference between hacking a regular server or hacking a "driving" server on wheels ? 
 
 ## Can you give me a simple use case illustrating the need or the benefit for convergency ? 
 
-If a server is not working, people can't work. Whatever is the reason the company is loosing money. 
+If a server is not working, people can't work. Whatever the reason is, it's a problem for the organisation. 
 
 But there are many reasons why a server might be not working : 
 - the cpu is broken
-- the power supply is broken
-- the power supply has been accidentally disconnected
+- the power supply is broken or has been accidentally disconnected 
 - someone entered the server room and intentionally disconnected the server
-- someone hacked the badger system then entered the server room ... 
+- someone hacked the badger system then entered the server room and stole the server ... 
 - a suicide drone has crashed on the server room
-- the server has been stolen
 - there is an accidental (or intentional) fire in the server room
 - the server broke because there is a strong heat wave outside and the air conditioning in the datacenter is not working
 - heavy storm, someone left the window open and the floor is flooded and created a short circuit
-- the server has been hacked, from inside the room, after breaking the window, or remotely
-- the router in front of the server has been hacked or has a network card problem or has been stolen,
 - etc.
 
-Those incidents are of different nature and are detected by different tools (cyber, physical or availability) but at the end of the day the result is the same and the server is not working. IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incidents all together to improve security (securities).
+Those incidents are of different nature and could be detected by different tools (cyber, physical or availability) but ultimately the result is the same and the server is not working.  
+
+IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incidents all together to improve the global security (securities) of organisations.
 
 ## What is the operational benefit of using IDMEFv2 ?
 
 Unifying all securities management and monitoring around IDMEFv2 can : 
-- reduce cost by mutualising security informations,
-- improve capacities of detection through corelation of multiple signals,
+- reduce cost by sharing security informations and improving teams collaboration,
+- improve capacities of detection through correlation of multiple signals,
 - improve capacities of prevention by anticipating certain risks,
 - improve capacity of forensic by access to all type of events/incidents in the same tool,
 - etc.
+
+IDMEFv2 fills an existing gap in CPS (Cyber Physical System) protection.
 
 ## Has IDMEFv2 been used in real life ?
 
