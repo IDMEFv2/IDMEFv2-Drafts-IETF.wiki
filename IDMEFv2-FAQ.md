@@ -4,7 +4,7 @@ Frequently Asked Questions:
 * [What are the main differences between IDMEFv1 and IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-are-the-main-differences-between-idmefv1-and-idmefv2-)
 * [Why security and availability incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-security-and-availability-incidents-are-mixed-in-the-same-format-)
 * [Why cyber and physical incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-cyber-and-physical-incidents-are-mixed-in-the-same-format-)
-* Can you give me a simple use case illustrating the need or the benefit for convergency ? 
+* Can you give me a simple use case illustrating the need or the benefit for cyber and physical incident detection convergency ? 
 * What is the operational benefit of using IDMEFv2 ?
 * Has IDMEFv2 been used in real life ?
 * I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
@@ -50,7 +50,7 @@ Some major reasons for this convergency :
 * Attacks are getting increasingly complex and can be cyber and physicaly combined (e.g. : CCTV cyber attack before entering a building)
 * The frontier between cyber and physical is more and more slight. As an example, it is not clear if a smart car is a car with a computer inside or a computer with four wheels ? What is the difference between hacking a regular server or hacking a "driving" server on wheels ? 
 
-## Can you give me a simple use case illustrating the need or the benefit for convergency ? 
+## Can you give me a simple use case illustrating the need or the benefit for cyber and physical incident detection convergency ? 
 
 If a server is not reachable, people can't work. Whatever the reason is, it's a problem for the organisation. 
 
@@ -69,7 +69,7 @@ Those incidents are of different type and could be detected by different tools (
 
 IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incidents all together to improve the global security (securities) of organisations.
 
-## What is the operational benefit of using IDMEFv2 ?
+## What are operational benefits of using IDMEFv2 ?
 
 Unifying all securities management and monitoring around IDMEFv2 can : 
 - reduce cost by sharing security informations and improving teams collaboration,
@@ -80,7 +80,7 @@ Unifying all securities management and monitoring around IDMEFv2 can :
 
 IDMEFv2 fills an existing gap in CPS (Cyber Physical System) protection.
 
-## Has IDMEFv2 been used in real life ?
+## Has IDMEFv2 been used in real systems ?
 
 IDMEFv2 has been designed in collaboration with a large international research project with collaboration of physical and cyber security tools editors. During this project IDMEv2 has been deployed and tested on real scale on large architecture.
 
@@ -88,17 +88,19 @@ IDMEFv2 inherits also from IDMEFv1 which has been around for 15 years.
 
 ## I am a security tool editor, how can I make my tool IDMEFv2 compliant ?
 
-IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant your tool must be able to generate IDMEFv2 alerts. 
+IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant your tool must be able to generate IDMEFv2 alerts.
+
+The [IDMEFv2 validator online](https://idmefv2.github.io/idmefv2_validator.html) will help you tune and correct your IDMEFv2 JSON files.
 
 There will be a dedicated page on this wiki to help you. (TBD)
 
-## Where can I get help to transform my alert format in IDMEFv2 ?
+## Where can I get help to transform and tuned my JSON alert format in IDMEFv2 ?
 
-After reading the Internet Draft and the document, the IDMEFv2 mailing list is a good place to find help. 
+After reading the Internet Draft and the document, the [IDMEFv2 mailing list](https://www.freelists.org/list/idmefv2) is a good place to find help. 
 
 ## Where can I find librairies and software implementing IDMEFv2 ?
 
-The IDMEFv2 official github is : https://github.com/IDMEFv2
+The IDMEFv2 official github is : https://github.com/IDMEFv2. 
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
