@@ -2,7 +2,7 @@ Frequently Asked Questions:
 
 * [What does IDMEF stands for ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-does-idmef-stands-for-)
 * [What are the main differences between IDMEFv1 and IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-are-the-main-differences-between-idmefv1-and-idmefv2-)
-* Why did you mix security incidents and availibility incidents ?
+* [Why security and availability incidents are mixed in the same format ?]
 * Why did you mix cyber and physical alerts in the same format ?
 * Can you give me a simple use case illustrating the need or the benefit for convergency ? 
 * What is the operational benefit of using IDMEFv2 ?
@@ -29,7 +29,7 @@ Here is a list of the main differences :
 * V1 protocol is IDXP, V2 preferred transport protocol is HTTPs
 * V1 had 32 main classes, V2 focuses on 8 main classes : Alert, Analyser, Sensor, Source, Target, Vector, Attachment, Observable
 
-## Why security incidents and availability incidents are mixed in the same format ?
+## Why security and availability incidents are mixed in the same format ?
 
 The question should be "why are they usually separated" and monitored in different tools ?
 
@@ -39,7 +39,7 @@ Confidentiality means that data, objects and resources are protected from unauth
 
 Without availability there is no security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company looses money). Security incidents (e.g. DDos) can have effect on availability. Availability incidents (e.g. anti-virus process is down) can have effects on integrity.
 
-## Why cyber and physical alerts are mixed in the same format ?
+## Why cyber and physical incidents are mixed in the same format ?
 
 As mentioned before, the need for security and availability monitoring is old now. The need for cyber and physical convergency is newer and accelerating with the massive use of IoT and IIoT.
 
