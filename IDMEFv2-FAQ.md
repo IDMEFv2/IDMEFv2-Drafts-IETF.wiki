@@ -117,9 +117,11 @@ SNMP pools informations from devices and application toward performance/observab
 
 ## Can IDMEFv2 be used for cyber incident detection only , or physical incident detection ?
 
-Yes. IDMEFv2 can be used in a SIEM (Security Information & Event Management) stand-alone system or in a PSIM (Physical Security Information Management). IDMEFv2 offers a unique format for cyber and physical incident detection but it can efficiently be deployed in only one of those domains. Using IDMEFv2 will anyway prepare the future in case of security perimiter enlargement. 
+YES it can !  
+
+IDMEFv2 can be used for example in a SIEM (Security Information & Event Management) stand-alone system or in a PSIM (Physical Security Information Management). IDMEFv2 offers a unique format for cyber and physical incident detection but it can efficiently be deployed in only one of those domains. Using IDMEFv2 will anyway prepare the future in case of a security perimeter enlargement. 
 
 
 
 
-***
+
