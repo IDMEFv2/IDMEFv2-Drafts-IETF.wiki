@@ -88,19 +88,20 @@ IDMEFv2 inherits also from IDMEFv1 which has been around for 15 years.
 
 ## I am a security tool editor, how can I make my tool IDMEFv2 compliant ?
 
-IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant your tool must be able to generate IDMEFv2 alerts.
+To be IDMEFv2 compliant and able to interoperate with other IDMEFv2 systems, your tool : 
 
-The [IDMEFv2 validator online](https://idmefv2.github.io/idmefv2_validator.html) will help you tune and correct your IDMEFv2 JSON files.
-
-There will be a dedicated page on this wiki to help you. (TBD)
+1) Must generate alerts in IDMEFv2 JSON format in compliance with the [IDMEFv2 Format IETF Draft V00](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html)
+2) Should be able to send those alerts trough HTTPs in compliance with the [IDMEFv2 Transport IETF Draft V00](https://www.ietf.org/archive/id/draft-poirotte-idmefv2-https-transport-00.html)
 
 ## Where can I get help to transform and tuned my JSON alert format in IDMEFv2 ?
 
-After reading the Internet Draft and the document, the [IDMEFv2 mailing list](https://www.freelists.org/list/idmefv2) is a good place to find help. 
+The [IDMEFv2 validator online](https://idmefv2.github.io/idmefv2_validator.html) will help you tune and correct your IDMEFv2 JSON files.
+
+The [IDMEFv2 mailing list](https://www.freelists.org/list/idmefv2) is a good place to find help. 
 
 ## Where can I find librairies and software implementing IDMEFv2 ?
 
-The IDMEFv2 official github is : https://github.com/IDMEFv2. 
+The [IDMEFv2 official github](https://github.com/IDMEFv2) host IDMEFv2 tools, librairies and prototype.   
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
