@@ -2,8 +2,8 @@ Frequently Asked Questions:
 
 * [What does IDMEF stands for ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-does-idmef-stands-for-)
 * [What are the main differences between IDMEFv1 and IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-are-the-main-differences-between-idmefv1-and-idmefv2-)
-* [Why security and availability incidents are mixed in the same format ?]
-* Why did you mix cyber and physical alerts in the same format ?
+* [Why security and availability incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-security-and-availability-incidents-are-mixed-in-the-same-format-)
+* [Why cyber and physical incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-cyber-and-physical-incidents-are-mixed-in-the-same-format-)
 * Can you give me a simple use case illustrating the need or the benefit for convergency ? 
 * What is the operational benefit of using IDMEFv2 ?
 * Has IDMEFv2 been used in real life ?
