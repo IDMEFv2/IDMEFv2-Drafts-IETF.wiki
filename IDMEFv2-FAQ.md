@@ -52,7 +52,7 @@ Some major reasons for this convergency :
 
 ## Can you give me a simple use case illustrating the need or the benefit for convergency ? 
 
-If a server is not working, people can't work. Whatever the reason is, it's a problem for the organisation. 
+If a server is not reachable, people can't work. Whatever the reason is, it's a problem for the organisation. 
 
 But there are many reasons why a server might be not working : 
 - the cpu is broken
@@ -65,7 +65,7 @@ But there are many reasons why a server might be not working :
 - heavy storm, someone left the window open and the floor is flooded and created a short circuit
 - etc.
 
-Those incidents are of different nature and could be detected by different tools (cyber, physical or availability) but ultimately the result is the same and the server is not working.  
+Those incidents are of different type and could be detected by different tools (cyber, physical or availability) but ultimately the result is the same and the server is not working.  
 
 IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incidents all together to improve the global security (securities) of organisations.
 
@@ -82,11 +82,11 @@ IDMEFv2 fills an existing gap in CPS (Cyber Physical System) protection.
 
 ## Has IDMEFv2 been used in real life ?
 
-IDMEFv2 is still an Internet Draft, but it has been designed during a large research project with collaboration of physical and cyber security tools as well as security management. During this project IDMEv2 has been deployed and tested on real scale on large architecture.
+IDMEFv2 has been designed in collaboration with a large international research project with collaboration of physical and cyber security tools editors. During this project IDMEv2 has been deployed and tested on real scale on large architecture.
 
 IDMEFv2 inherits also from IDMEFv1 which has been around for 15 years.
 
-## I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
+## I am a security tool editor, how can I make my tool IDMEFv2 compliant ?
 
 IDMEFv2 is a JSON alert format. To be IDMEFv2 compliant your tool must be able to generate IDMEFv2 alerts. 
 
@@ -94,7 +94,7 @@ There will be a dedicated page on this wiki to help you. (TBD)
 
 ## Where can I get help to transform my alert format in IDMEFv2 ?
 
-After reaading the Internet Draft and the document, the IDMEFv2 mailing list is a good place to ind help. 
+After reading the Internet Draft and the document, the IDMEFv2 mailing list is a good place to find help. 
 
 ## Where can I find librairies and software implementing IDMEFv2 ?
 
@@ -102,11 +102,19 @@ The IDMEFv2 official github is : https://github.com/IDMEFv2
 
 ## What is the relationship between IDMEFv2 and IODEFv2 ?
 
-IDMEF and IODEF are complementary. IDMEF is used upstream in probes and monitoring management tools to detect incident. IODEF is used after detection to describe and transmit information about incidents. IDMEF can be attached to IODEF message for describing in details technical information about incidents.
+IDMEF and IODEF are complementary. IDMEF is used upstream in probes and security management tools to detect incidents. IODEF is used after detection to describe and transmit and share information about incidents to other security teams. IDMEF can be attached to IODEF message for describing in details technical information about incidents.
+
+## What is the relationship between IDMEFv2 and OASIS CTI (aka STIX) ?
+
+IDMEF and STIX are complementary. STIX is a format to model, analyze, and share cyber threat intelligence. There are two relations between IDMEFv2 and STIX. IDMEFv2 is used to detect incidents thus can help create CTI information. IDMEFv2 can also profit from existing CTI to detect incidents or enrich incident informations. 
 
 ## What is the relationship between IDMEFv2 and SNMP ?
 
-SNMP pools informations from devices and application toward performance/observability monitoring systems. Those systems are then able to detect malfunction or incidents. Using IDMEFv2 they can transmit those information to downstream global management systems.
+SNMP pools informations from devices and application toward performance/observability monitoring consoles. Those systems are then able to detect malfunction or incidents. Using IDMEFv2 they can transmit those information to downstream global security management systems.
+
+## Can IDMEFv2 be used for cyber incident detection only , or physical incident detection ?
+
+Yes. IDMEFv2 can be used in a SIEM (Security Information & Event Management) stand-alone system or in a PSIM (Physical Security Information Management). IDMEFv2 offers a unique format for cyber and physical incident detection but it can efficiently be deployed in only one of those domains. Using IDMEFv2 will anyway prepare the future in case of security perimiter enlargement. 
 
 
 
