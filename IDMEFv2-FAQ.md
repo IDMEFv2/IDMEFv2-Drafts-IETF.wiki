@@ -4,7 +4,7 @@ Frequently Asked Questions:
 * [What are the main differences between IDMEFv1 and IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-are-the-main-differences-between-idmefv1-and-idmefv2-)
 * [Why security and availability incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-security-and-availability-incidents-are-mixed-in-the-same-format-)
 * [Why cyber and physical incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-cyber-and-physical-incidents-are-mixed-in-the-same-format-)
-* What is a simple use case illustrating the need or the benefit for cyber and physical incident detection convergency ? 
+* What is a simple use case illustrating the need for cyber and physical incident detection convergency ? 
 * What is the operational benefit of using IDMEFv2 ?
 * Has IDMEFv2 been used in real life ?
 * I am a security tool editor, what do I have to do to make my tool IDMEFv2 compliant ?
@@ -50,7 +50,7 @@ Some major reasons for this convergency :
 * Attacks are getting increasingly complex and can be cyber and physicaly combined (e.g. : CCTV cyber attack before entering a building)
 * The frontier between cyber and physical is more and more slight. As an example, it is not clear if a smart car is a car with a computer inside or a computer with four wheels ? What is the difference between hacking a regular server or hacking a "driving" server on wheels ? 
 
-## What is a simple use case illustrating the need or the benefit for cyber and physical incident detection convergency ?
+## What is a simple use case illustrating the need for cyber and physical incident detection convergency ?
 
 If a server is not reachable, people can't work. Whatever the reason is, it's a problem for the organisation. 
 
