@@ -11,8 +11,9 @@ Frequently Asked Questions:
 * [Where can I get help to transform my alert format in IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#where-can-i-get-help-to-transform-and-tuned-my-json-alert-format-in-idmefv2-)
 * [Where can I find librairies and software implementing IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#where-can-i-find-librairies-and-software-implementing-idmefv2-)
 * [What is the relationship between IDMEFv2 and IODEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-is-the-relationship-between-idmefv2-and-iodefv2-)
-* [What is the relationship between IDMEFv2 and IODEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-is-the-relationship-between-idmefv2-and-oasis-cti-aka-stix-)
-* [Where can I find librairies and software implementing IDMEFv2 ?]()
+* [What is the relationship between IDMEFv2 and STIX ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-is-the-relationship-between-idmefv2-and-oasis-cti-aka-stix-)
+* [What is the relationship between IDMEFv2 and SNMP ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-is-the-relationship-between-idmefv2-and-snmp-)
+* [Can I use IDMEFv2 for cyber incident detection only , or physical incident detection ?]()
 
 ## What does IDMEF stands for ?
 
@@ -115,11 +116,11 @@ IDMEF and STIX are complementary. STIX is a format to model, analyze, and share 
 
 SNMP pools informations from devices and application toward performance/observability monitoring consoles. Those systems are then able to detect malfunction or incidents. Using IDMEFv2 they can transmit those information to downstream global security management systems.
 
-## Can IDMEFv2 be used for cyber incident detection only , or physical incident detection ?
+## Can I use IDMEFv2 for cyber incident detection only , or physical incident detection ?
 
-YES it can !  
+YES you can !  
 
-IDMEFv2 can be used for example in a SIEM (Security Information & Event Management) stand-alone system or in a PSIM (Physical Security Information Management). IDMEFv2 offers a unique format for cyber and physical incident detection but it can efficiently be deployed in only one of those domains. Using IDMEFv2 will anyway prepare the future in case of a security perimeter enlargement. 
+You can used IDMEFv2 for example in a SIEM (Security Information & Event Management) architecture or in a PSIM (Physical Security Information Management) architecture. IDMEFv2 proposes a unique format for cyber and physical incident detection but it can efficiently be deployed in only one of those domains. Using IDMEFv2 will anyway prepare the future in case of a security perimeter enlargement. 
 
 
 
