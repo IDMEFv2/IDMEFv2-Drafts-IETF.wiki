@@ -45,19 +45,19 @@ Remarks :
 
 Defining Category attribute is always a complex task.
 
-First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithm. The same category incident will have a different significatiin depending on the team deploying the system, etc.
+First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithm. The same category incident will have a different signification depending on the team deploying the system, etc.
 
 There is obviously a need for a closed list (enumeration) of categories.
 
-The first idea to define categories is to build a hierarchic tree of categories with classes, sub-classes and so on.
+As incident categories can be very numerous, the best choice is to build a hierarchic tree of categories with classes, sub-classes and so on.
 
-Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list and even more if you want to have a single list for cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with very different and limitless depth on each branches. Trying to be exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
+Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list. It's even more difficult if you want to have a single list for cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with different and limitless depth on each branches. Trying to be too exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
 
-We ended with three "subjective" limits : 
+Due to this analysis, we ended with four "subjective" limits : 
 * No more than two levels of depth for the classification tree
 * No more than 20 to 30 "master classes"
 * No more than 100 sub classes.
-* optionnal : If possible some balance between the sub-classes (i.e. not one master class with 80 sub classes and on with only three)
+* optional : If possible some balance between the sub-classes (i.e. not one master class with 80 sub classes and one with only three)
 
 Finally, to avoid the "NIH" syndrome we tried to find an existing category classification we could re-use.
 
