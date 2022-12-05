@@ -2,7 +2,7 @@ This page details choices justifications for the IDMEFv2 classes and attributes.
 
 Please refer first to the "Principle" wiki page for more general principle of definition.
 
-# Global choices and principles
+# Global choices and justifications
 
 ## Purpose and coverage of the format
 
@@ -27,6 +27,19 @@ A successful authentication should usually be considered as an event. But there 
 To identify such scenarios incident detection system needs to correlate "event of interest" with external information.
 
 Defining which events are considered "of interest" is closely dependant of the organisation security policy.
+
+## Locations
+
+Three location attributes are available : 
+* Geolocation : GPS Coordinates (e.g. "48.858370, 2.174081, +330") Used for distance calculation or object display on a 2D or 3D map, not easily readable for the operator
+* Unlocation :   United Nations Economic Commission for Europe (UNECE) Codes for Trade (e.g. "FR PAR") Used to differentiate origin of the alert in case of muti-sites, multi-countries organisations or if the alert is meant to be sent to a centralized security center.
+* Location : String (e.g. "Buiding A, Room 506" "Room Archimede") This is a local description of a location in the organisation. This should be the term used by the organisation people to designated the place so the operator can identify the location very easily.
+
+Depending on your organisation and your incident detection system architecture one may use or not each location attribute. A small business, located in a single place deploying only cyber detection system (no physical detection) might not need geolocation and unlocation. Location might still be useful to rapidly spot where a server is physically connected for example.
+
+Remarks : 
+* The location attributes of the analyser or the target could be stored else where in the organisation but it seems to be more effective for them to be directly stored in the alert for better analysis/computing in the detection system  and information to the operator.
+* Before deploying a new IDMEFv2 architecture, if the location attribute is needed one has to define a location dictionary for every place where incident can be detected.
 
 # IDMEFv2 Classes
 
