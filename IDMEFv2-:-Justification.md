@@ -1,5 +1,7 @@
 This page details choices justifications for the IDMEFv2 classes and attributes.
 
+Please refer first to the "Principle" wiki page for more general principle of definition.
+
 # Global choices and principles
 
 ## Purpose and coverage of the format
