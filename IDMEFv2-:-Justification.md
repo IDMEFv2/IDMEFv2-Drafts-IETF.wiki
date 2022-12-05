@@ -1,4 +1,3 @@
-# Introduction
 This page details choices justifications for the IDMEFv2 classes and attributes.
 
 # Global choices and principles
