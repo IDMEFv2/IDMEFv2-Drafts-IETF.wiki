@@ -41,6 +41,30 @@ Remarks :
 * The location attributes of the analyser or the target could be stored else where in the organisation but it seems to be more effective for them to be directly stored in the alert for better analysis/computing in the detection system  and information to the operator.
 * Before deploying a new IDMEFv2 architecture, if the location attribute is needed one has to define a location dictionary for every place where incident can be detected.
 
+## Category
+
+Defining Category attribute is always a complex task.
+
+First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithm. The same category incident will have a different significatiin depending on the team deploying the system, etc.
+
+There is obviously a need for a closed list (enumeration) of categories.
+
+The first idea to define categories is to build a hierarchic tree of categories with classes, sub-classes and so on.
+
+Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list and even more if you want to have a single list for cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with very different and limitless depth on each branches. Trying to be exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
+
+We ended with three "subjective" limits : 
+* No more than two levels of depth for the classification tree
+* No more than 20 to 30 "master classes"
+* No more than 100 sub classes.
+* optionnal : If possible some balance between the sub-classes (i.e. not one master class with 80 sub classes and on with only three)
+
+Finally, to avoid the "NIH" syndrome we tried to find an existing category classification we could re-use.
+
+The closest taxonomy including physical and cyber threat and respecting the subjective limits we had fixed is the [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](<https://www.enisa.europa.eu/publications/reference-incident-classification-taxonomy>) 
+
+This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed but 
+
 # IDMEFv2 Classes
 
 # Alert 
@@ -50,6 +74,28 @@ Remarks :
 An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred. 
 
 The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events but only events of interest. 
+
+Remark : In physical environment, the term Alarm is often preferred. But the two terms are close enough for no misinterpretation.
+
+## Version
+
+The IDMEF version, here 2.0 
+
+Remark : During the definition/standardisation process we might use a version number including the version of the draft so 2.00 for IDMEFv2 Draft V00.
+
+## ID attributes
+
+The alert has to be unique in the organisation but possibly out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
+
+## Entity
+
+Security is often managed by centralised teams in MSSP architecture. Entity attributes is a free string to differentiate the multiple entities sending alerts to the centralised MSSP.
+
+Remark : It can be the name of the organisation specially if displayed in the GUI for the operators.
+
+## Category
+
+Category is a multi-purpose attributes. It 
 
 
 
