@@ -34,9 +34,7 @@ Defining which events are considered "of interest" is closely dependant of the o
 
 An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred. 
 
-The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1.
-
-Alert implies that IDMEFv2 should not be used for all events but only events of interest. 
+The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events but only events of interest. 
 
 
 
