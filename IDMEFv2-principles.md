@@ -5,6 +5,13 @@ Proposing a new standard is a complex and uncertain task. A standard has to be c
 * **Perimeter** : IDMEFv1 covers cyber intrusion, IDMEFv2 covers cyber and physical incidents
   * This is probably the most disruptive principle of IDMEFv2. IDMEFv2 first drafts have been designed in a "real life" architecture for protection of critical infrastructures. Very quickly it appeared as obvious that there was a need for standardisation of message exchange between cyber detection analyser and managers, a very similar need between physical detection analyser and managers and most important a need of message exchange between cyber and physical detection architecture for detection of complex and combined scenarios of attacks or simply of chained incidents. Therefore there was two choices , first choice was to define two specialised standards, one cyber and one physical, able to interoperate, the second choice was to define one single standard for the two needs. Concepts being so close and the frontier between cyber and physical world being inexorably fading away we choose the second option, one standard for all.
 
+* **Function** : IDMEFv2 is an incident detection format
+* The purpose of IDMEFv2 is incident detection. To keep it simple it needs to propose classes and attributes for incident detection only. Thus it's important to keep in mind what IDMEFv2 is not : 
+  * IDMEFv2 is not a universal log or event format. It describes only event of interest in regards of incident detection. It doesn't and can't replace all existing log format.
+  * IDMEFv2 is not replacing IODEFv2 (Incident Object Definition Exchange Format). IDMEFv2 can help create a IODEFv2 message. It can also be joint as an attachment to a IODEFv2 message to offer technical details.
+  * IDMEFv2 is not a trouble ticketing format. When an incident is detected, the operator might need to "open a case" so the incident can be resolved. This needs to be done in a ticketing tool. IDMEFv2 can be attached to a ticket but should not contains information about case resolution.
+  * IDMEFv2 is not a Threat Intelligence format. IDMEFv2 might contains information for threat intelligence expert but it doesn't replace specialised threat intelligence format.
+
 * **Adoption** : Definition of IDMEFv2 focuses on "adoption". 
   * It seems obvious but can be sometime forgotten in the middle of heavy technical discussion. We ARE NOT aiming everyone 100 % satisfaction, we are aiming consensus and compromise.
 
