@@ -2,7 +2,7 @@ This page details choices justifications for the IDMEFv2 classes and attributes.
 
 Please refer first to the "Principle" wiki page for more general principle of definition.
 
-# Global choices and justifications
+# Global
 
 ## Purpose and coverage of the format
 
@@ -65,9 +65,7 @@ The closest taxonomy including physical and cyber threat and respecting the subj
 
 This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed but 
 
-# IDMEFv2 Classes
-
-# Alert 
+# Alert Class
 
 ## Class Alert Name
 
