@@ -63,7 +63,20 @@ Finally, to avoid the "NIH" syndrome we tried to find an existing category class
 
 The closest taxonomy including physical and cyber threat and respecting the subjective limits we had fixed is the [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](<https://www.enisa.europa.eu/publications/reference-incident-classification-taxonomy>) 
 
-This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed but 
+This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed.
+
+## Immutability
+
+During the lifetime of an alert some complementary informations can be added to the original alert. This could be the result of correlatio, external enrichment, operator analysis, etc. 
+
+Two choices are possible : 
+* Alerts are immutable : If an alert needs to be completed/modified a new alert needs to be generated (with a new UUID)
+  * The new alert might contains only the modified/information with a pointer toward the original alert or a complete copy of the original alert.
+* Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert can contains a pointer to the original alert.
+
+Each choice has pros and cons.
+
+TBD : FIXME
 
 # Alert Class
 
