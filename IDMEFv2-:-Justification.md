@@ -106,7 +106,7 @@ Remark : It can be the name of the organisation specially if displayed in the GU
 
 ## Category
 
-Category is a multi-purpose attributes. It 
+Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it 
 
 
 
