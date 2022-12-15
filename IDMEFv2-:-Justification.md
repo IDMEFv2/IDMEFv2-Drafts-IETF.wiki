@@ -1,4 +1,4 @@
-This page details choices justifications for the IDMEFv2 classes and attributes.
+This page details choices justifications for the IDMEFv2 classes and attributes. During the tuning phase it will also contains remarks and open questions (TBD : To be define/done , TBC : To be confirmed)
 
 Please refer first to the "Principle" wiki page for more general principle of definition.
 
@@ -58,35 +58,34 @@ Due to this analysis, we ended with four "consensus" limits :
 * Approximately no more than 20 to 30 "master classes"
 * Approximately no more than 100 sub classes.
 * optional : If possible some balance between the sub-classes (i.e. not one master class with 80 sub classes and one with only three)
-* TBD (TO BE DISCUSS) : Keeping an optional third level class for "private" use.
+* TBD : Keeping an optional third level class for "private" use ?
 
 Finally, to avoid the "NIH" syndrome we tried to find existing categories classification we could re-use. Here is a short summary of this analysis : 
 * [MISP](https://www.misp-project.org/taxonomies.html) : Although quite popular in cyber detection communities, MISP is essentially oriented "Cyber Threat Intelligence" sharing. It's not an incident taxonomy and it's only cyber. Last but not least the MISP taxonomy is very exhaustive with a steep learning curve. MISP can be related to certain cyber incident but it's not the same goal.
 * [Elastic event category](https://www.elastic.co/guide/en/ecs/current/ecs-allowed-values-event-category.html) Elastic search is a nosql database. It proposes a taxonomy for cyber events. Still to far from the need of IDMEFv2.
 * [eCSIRT.net (Incident)](https://www.trusted-introducer.org/Incident-Classification-Taxonomy.pdf) : A real incident taxonomy with an interesting structure (class and subclass) but it's still cybersecurity oriented (and quite old 2012)
 * [ENISA 2016 : Threat Taxonomy (Cyber/Physical/Legal)] (https://www.enisa.europa.eu/topics/cyber-threats/threats-and-trends/enisa-threat-landscape/threat-taxonomy/@@download/file/Threat%20taxonomy%20v%202016.xlsx) : Same format as eCSIRT.net but adding physical and legal threats. But the taxonomy is very exhaustive and looks complex ( ~ 200 categories and 3 level of classes)
-*  [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md] More condensed taxonomy with cyber and physical incidents and threats. Managed in GitHub although not very active. Lack of natural hazards but can be used as a good start.
+* [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md] More condensed taxonomy with cyber and physical incidents and threats. Managed in GitHub although not very active. Lack of natural hazards but can be used as a good start.
 * [CRED Natural Hazards Classification](https://cred.be/downloadFile.php?file=sites/default/files/DisCatClass_264.pdf) One of many natural hazards classifications, same format as RIST ENISA so can be easily added.
 
 Conclusion
 
-XXXXXXXX
-
-
-This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed.
+* The RFC will included an incident taxonomy based on ENISA and CRED taxonomies to cover all the needs. 
+* This taxonomy will be tuned during the standardisation process (TBD)  attributes, subclasses, etc. 
+* The AltCategory attributes offers the possibility to use an external category based on alternate taxonomy (e.g. MITRE, MISP, etc.) 
 
 ## Immutability
 
-During the lifetime of an alert some complementary informations can be added to the original alert. This could be the result of correlatio, external enrichment, operator analysis, etc. 
+During the lifetime of an alert some complementary informations can be added or modified in the original alert object. This could be the result of correlation, external enrichment, operator analysis, etc. 
 
 Two choices are possible : 
 * Alerts are immutable : If an alert needs to be completed/modified a new alert needs to be generated (with a new UUID)
   * The new alert might contains only the modified/information with a pointer toward the original alert or a complete copy of the original alert.
 * Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert can contains a pointer to the original alert.
 
-Each choice has pros and cons.
+Each choice have pros and cons.
 
-TBD : FIXME
+TBD : Leave the choise to the integretors ? 
 
 # Alert Class
 
