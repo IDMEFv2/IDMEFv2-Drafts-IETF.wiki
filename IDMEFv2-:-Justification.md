@@ -10,58 +10,68 @@ IDMEFv2 is planned to be a standard format that all Incident Detection Systems c
 
 Few precisions : 
 * IDMEFv1 is cybersecurity oriented, IDMEFv2 includes physical incidents
-* The I of IDMEFv1 is for Intrusion, IDMEFv2 is larger and covers Incident (which include intrusion)
+* The I of IDMEFv1 was for Intrusion, IDMEFv2 is larger and covers Incident (which includes intrusion)
 * IDMEFv2 is not a universal log or event format, IDMEFv2 is restricted to event suspicious or of interest. Definition of suspicious or of interest events depends partially on the Security Policy of the organisation
 * In IDMEFv2 security is considered globally, this includes the tryptich Confidentiality Integrity and Availability
 
 ## Event vs Incident
 
-An event is something that triggered a notice. Any incident starts off as an event or a combination of events, but not all events result in an incident. Although IDMEFv2 is made for incident detection system, it can describe an event which is "of interest" but not yet considered as an incident. 
+An event is something that triggered a notice. Any incident starts off as an event or a combination of events, but not all events result in an incident. Although IDMEFv2 is made for incident detection system, it can describe an event "of interest" but not yet considered as an incident. 
 
 Example : 
 A successful authentication should usually be considered as an event. But there are some situation when it becomes an incident :  
- * authentication in the middle of the night, 
+ * authentication successful in the middle of the night, 
  * authentication successful after thousands of failure, 
- * authentication with the account of someone who has left the company,
+ * authentication successful with the account of someone who has left the company,
  * ...
-To identify such scenarios incident detection system needs to correlate "event of interest" with external information.
+To identify such scenarios incident detection system needs to correlate "event of interest" with external information (e.g. business hour, HR information, etc.)
 
 Defining which events are considered "of interest" is closely dependant of the organisation security policy.
 
 ## Locations
 
 Three location attributes are available : 
-* Geolocation : GPS Coordinates (e.g. "48.858370, 2.174081, +330") Used for distance calculation or object display on a 2D or 3D map, not easily readable for the operator
-* Unlocation :   United Nations Economic Commission for Europe (UNECE) Codes for Trade (e.g. "FR PAR") Used to differentiate origin of the alert in case of muti-sites, multi-countries organisations or if the alert is meant to be sent to a centralized security center.
+* Geolocation : GPS Coordinates (e.g. "48.858370, 2.174081, +330") Used for distance calculation or object display on a 2D or 3D map, this information is not easily readable for the operator
+* Unlocation :   United Nations Economic Commission for Europe (UNECE) Codes for Trade (e.g. "FR PAR") Used to differentiate origin of the alert in case of muti-sites, multi-countries organisations or if the alert is meant to be sent to an external centralized security center for example.
 * Location : String (e.g. "Buiding A, Room 506" "Room Archimede") This is a local description of a location in the organisation. This should be the term used by the organisation people to designated the place so the operator can identify the location very easily.
 
-Depending on your organisation and your incident detection system architecture one may use or not each location attribute. A small business, located in a single place deploying only cyber detection system (no physical detection) might not need geolocation and unlocation. Location might still be useful to rapidly spot where a server is physically connected for example.
+Depending on your organisation and your incident detection system architecture one may use or not each location attribute. A small business, located in a single place deploying only cyber detection system (no physical detection) might not need geolocation and unlocation. Location might still be useful to rapidly spot where a server is physically located in the building for example.
 
 Remarks : 
-* The location attributes of the analyser or the target could be stored else where in the organisation but it seems to be more effective for them to be directly stored in the alert for better analysis/computing in the detection system  and information to the operator.
-* Before deploying a new IDMEFv2 architecture, if the location attribute is needed one has to define a location dictionary for every place where incident can be detected.
+* In theory, the location attributes of the analyser or the target could have been stored else where in the organisation internal data (e.g. CMDB) and IDMEFv2 would only contains an ID pointing toward those information, but it seems to be more effective for them to be directly stored in the alert for better analysis/computing in the detection system  and information to the operator.
+* Before deploying a new IDMEFv2 architecture, if the location attribute is needed one has to define a location dictionary/taxonomy for every place where incident can be detected. This taxonomy has to be inspired from the day-to-day language in the organisation. 
 
 ## Category
 
 Defining Category attribute is always a complex task.
 
-First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithm. The same category incident will have a different signification depending on the team deploying the system, etc.
+First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithms. The same category incident will have a different signification depending on the team deploying the system, etc.
 
 There is obviously a need for a closed list (enumeration) of categories.
 
 As incident categories can be very numerous, the best choice is to build a hierarchic tree of categories with classes, sub-classes and so on.
 
-Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list. It's even more difficult if you want to have a single list for cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with different and limitless depth on each branches. Trying to be too exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
+Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list. It's even more difficult if you want to have the same single list for all types of cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with different and limitless depth on each branches. Trying to be too exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
 
-Due to this analysis, we ended with four "subjective" limits : 
+Due to this analysis, we ended with four "consensus" limits : 
 * No more than two levels of depth for the classification tree
-* No more than 20 to 30 "master classes"
-* No more than 100 sub classes.
+* Approximately no more than 20 to 30 "master classes"
+* Approximately no more than 100 sub classes.
 * optional : If possible some balance between the sub-classes (i.e. not one master class with 80 sub classes and one with only three)
+* TBD (TO BE DISCUSS) : Keeping an optional third level class for "private" use.
 
-Finally, to avoid the "NIH" syndrome we tried to find an existing category classification we could re-use.
+Finally, to avoid the "NIH" syndrome we tried to find existing categories classification we could re-use. Here is a short summary of this analysis : 
+* [MISP](https://www.misp-project.org/taxonomies.html) : Although quite popular in cyber detection communities, MISP is essentially oriented "Cyber Threat Intelligence" sharing. It's not an incident taxonomy and it's only cyber. Last but not least the MISP taxonomy is very exhaustive with a steep learning curve. MISP can be related to certain cyber incident but it's not the same goal.
+* [Elastic event category](https://www.elastic.co/guide/en/ecs/current/ecs-allowed-values-event-category.html) Elastic search is a nosql database. It proposes a taxonomy for cyber events. Still to far from the need of IDMEFv2.
+* [eCSIRT.net (Incident)](https://www.trusted-introducer.org/Incident-Classification-Taxonomy.pdf) : A real incident taxonomy with an interesting structure (class and subclass) but it's still cybersecurity oriented (and quite old 2012)
+* [ENISA 2016 : Threat Taxonomy (Cyber/Physical/Legal)] (https://www.enisa.europa.eu/topics/cyber-threats/threats-and-trends/enisa-threat-landscape/threat-taxonomy/@@download/file/Threat%20taxonomy%20v%202016.xlsx) : Same format as eCSIRT.net but adding physical and legal threats. But the taxonomy is very exhaustive and looks complex ( ~ 200 categories and 3 level of classes)
+*  [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md] More condensed taxonomy with cyber and physical incidents and threats. Managed in GitHub although not very active. Lack of natural hazards but can be used as a good start.
+* [CRED Natural Hazards Classification](https://cred.be/downloadFile.php?file=sites/default/files/DisCatClass_264.pdf) One of many natural hazards classifications, same format as RIST ENISA so can be easily added.
 
-The closest taxonomy including physical and cyber threat and respecting the subjective limits we had fixed is the [ENISA, "Reference Incident Classification Taxonomy", 26 January 2018,](<https://www.enisa.europa.eu/publications/reference-incident-classification-taxonomy>) 
+Conclusion
+
+XXXXXXXX
+
 
 This taxonomy is the base of the IDMEFv2 incident category incident which can be adapted if needed.
 
