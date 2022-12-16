@@ -115,7 +115,19 @@ Remark : It can be the name of the organisation specially if displayed in the GU
 
 ## Category
 
-Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it 
+Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it gives quickly an information to the operator about what kind of incident is going on (though helping him find a solution)
+
+## Cause
+
+Origin, rootcause of the event/incident : error, malfunction, malicious, etc. Can be added by an analyser or later by the operator or the analyst. 
+
+## Description 
+
+Any complementary information helping understand what is going on. Can be added/completed by an analyser or operator/analyst.
+
+TBD : Description or notes (wider)
+
+## Severity 
 
 
 
