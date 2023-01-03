@@ -7,6 +7,8 @@ Example :
 An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred. In IDMEFv2 the alert is represented by a JSON file being send from an analyser to another analyser or a manager. An alert should be generated for "events of interest" only, not for all events.
 ### Analyser
 The module/device that analyzes the data captured by the sensors, identified an event of interest and decided to create an alert. Analyzer can also analyse alert sent by other analysers and enrich existing alerts or create new ones (e.g. correlation, aggregation)
+### Analyst
+The analyst is responsible of further analysis of an alert if the operator has not find a "known" solution. The analyst will use IDMEFv2 information has well as other information. Analyst might contact external organisation for help. In this case it might send an IODEF message and possibly attached IDMEFv2 alert to this message. Analyst are often called "Second Level Support"
 ### Attack
 An attempt to destroy, expose, alter, disable, steal or gain unauthorized access to or make unauthorized use of a cyber or physical asset. An attack is one or many kinds of incidents.
 ### Correlation
@@ -28,12 +30,17 @@ The central console toward which all analysers send their alerts. The manager st
 Example : 
 * A SIEM or a Log Manager 
 * A PSIM  
+### IODEF : Incident Object Definition Exchange Format
+The Incident Object Description Exchange Format (IODEF) defines a data representation that provides a framework for sharing information commonly exchanged by Computer Security Incident Response Teams (CSIRTs) about computer security incidents.
 ### IoT : Internet of Things
 The Internet of things (IoT) describes physical objects (or groups of such objects) with sensors, processing ability, software and other technologies that connect and exchange data with other devices and systems over the Internet or other communications networks (e.g. LAN)
 Example : 
 * camera, badger, drone, 
 ### IIoT : Industrial Internet of Things
-The industrial (IIoT) refers to the extension and use of the internet of things (IoT) in industrial sectors and applications. The IIoT encompasses industrial applications, including robotics, medical devices, and software-defined production processes. IIOT can 
+The industrial (IIoT) refers to the extension and use of the internet of things (IoT) in industrial sectors and applications. The IIoT encompasses industrial applications, including robotics, medical devices, and software-defined production processes.
+### Operator
+The operator is the first person being notified of an alert. Usually he works in front of the manager GUI but can also receive the alert through mail or sms. The role of the operator is to identify if the alert needs an action, if this action is already known and documented or if there is a need for further analysis through possible escalation toward the analyst team. Operators are often called "First Level Support".
+The operator is in direct contact with the IDMEFv2 alert and will mostly use the information contained in the alert to take it's decision. But the operator has also access to other informations , like raw logs for example. Thus IDMEFv2 alerts should not try to include all the information available but enough "pointers"/"indications" for the operator to go get this additional information. 
 ### PTI : Physical Threat Intelligence
 (Physical) Threat information that has been aggregated, transformed, analyzed, interpreted, or enriched to provide the necessary context for decision-making processes.
 PTI can concern human (e.g. activist, thief, intruder, ...), human activities (e.g. attack, sabotage, bombing, ...) as well as natural hazard (e.g. storm, heat wave, flood, wildfire, ...) 
