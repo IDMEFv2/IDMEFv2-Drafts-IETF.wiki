@@ -1,6 +1,10 @@
-This page details choices justifications for the IDMEFv2 classes and attributes. During the tuning phase it will also contains remarks and open questions (TBD : To be define/done , TBC : To be confirmed)
+This page details choices justifications for the IDMEFv2 classes and attributes. During the tuning phase it will also contains remarks and open questions 
 
-Please refer first to the "Principle" wiki page for more general principle of definition.
+Abreviation :  
+* TBD : To be define/done 
+* TBC : To be confirmed
+
+Please refer first to the "[IDMEFv2 Principles](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-principles)" wiki page for more general definition principles of IDMEFv2.
 
 # Global
 
@@ -9,10 +13,10 @@ Please refer first to the "Principle" wiki page for more general principle of de
 IDMEFv2 is planned to be a standard format that all Incident Detection Systems could use for reporting what they have deemed to be suspicious or of interest.
 
 Few precisions : 
-* IDMEFv1 is cybersecurity oriented, IDMEFv2 includes physical incidents
-* The I of IDMEFv1 was for Intrusion, IDMEFv2 is larger and covers Incident (which includes intrusion)
-* IDMEFv2 is not a universal log or event format, IDMEFv2 is restricted to event suspicious or of interest. Definition of suspicious or of interest events depends partially on the Security Policy of the organisation
-* In IDMEFv2 security is considered globally, this includes the tryptich Confidentiality Integrity and Availability
+* IDMEFv1 was cyber-security oriented, IDMEFv2 still covers cyber incidents but also includes physical incidents
+* The I of IDMEFv1 was for Intrusion, IDMEFv2 is larger and covers Incident (which includes Intrusion)
+* IDMEFv2 is not a universal log or event format, IDMEFv2 is restricted to event suspicious or "of interest". Definition of suspicious or of interest events depends partially on the Security Policy of the organisation but it's not "all" the events.
+* In IDMEFv2, security is considered globally, this includes the tryptich Confidentiality Integrity and Availability
 
 ## Event vs Incident
 
@@ -43,15 +47,15 @@ Remarks :
 
 ## Category
 
-Defining Category attribute is always a complex task.
+Defining Category attribute is a challenging task.
 
-First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithms. The same category incident will have a different signification depending on the team deploying the system, etc.
+First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithms. The same category incident will have a different signification depending on the team deploying the system, etc. This was the choice in IDMEFv1 and experimentation showed it's not a good choice.
 
-There is obviously a need for a closed list (enumeration) of categories.
+Thus, there is obviously a need for a closed list (enumeration) of categories.
 
-As incident categories can be very numerous, the best choice is to build a hierarchic tree of categories with classes, sub-classes and so on.
+Incident categories can be very numerous, the best choice is to build a hierarchic tree of categories with classes, sub-classes and so on.
 
-Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list. It's even more difficult if you want to have the same single list for all types of cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with different and limitless depth on each branches. Trying to be too exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
+Then comes a second difficulty. There are so many categories of incident that it is complicated to define a closed list without hundreds of elements. It's even more difficult if you want to have the same single list for all types of cyber and physical incidents. A mistake would then to be too exhaustive with a very complex category tree with different and limitless depth on each branches. Trying to be too exhaustive could even lead to misinterpretation as the category tree would be very difficult to learn and master.
 
 Due to this analysis, we ended with four "consensus" limits : 
 * No more than two levels of depth for the classification tree
@@ -81,7 +85,7 @@ During the lifetime of an alert some complementary informations can be added or 
 Two choices are possible : 
 * Alerts are immutable : If an alert needs to be completed/modified a new alert needs to be generated (with a new UUID)
   * The new alert might contains only the modified/information with a pointer toward the original alert or a complete copy of the original alert.
-* Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert can contains a pointer to the original alert.
+* Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert can contains a pointer to the original alert, indicating it obsoletes it.
 
 Each choice have pros and cons.
 
@@ -93,9 +97,13 @@ TBD : Leave the choise to the integretors ?
 
 An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred. 
 
-The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events but only events of interest. 
+The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events but only events of interest.
 
-Remark : In physical environment, the term Alarm is often preferred. But the two terms are close enough for no misinterpretation.
+"Event" could lead to a misunderstanding on the goal of IDMEFv2. It's goal is Incident detection, not Event logging.
+
+"Message" could be used but it doesn't implies the "specificity" of the events being described, it's not a plain event, it's an event that need to be notified and potentially further analysed.
+
+Remark : In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
 
 ## Version
 
@@ -111,15 +119,17 @@ The alert has to be unique in the organisation but possibly out of the organisat
 
 Security is often managed by centralised teams in MSSP architecture. Entity attributes is a free string to differentiate the multiple entities sending alerts to the centralised MSSP.
 
-Remark : It can be the name of the organisation specially if displayed in the GUI for the operators.
+Remark : It can be the name of the organisation/client being monitored specially if displayed in the GUI for the operators.
 
 ## Category
 
-Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it gives quickly an information to the operator about what kind of incident is going on (though helping him find a solution)
+Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on (though helping him to decide if an action or a further analysis is needed)
 
 ## Cause
 
-Origin, rootcause of the event/incident : error, malfunction, malicious, etc. Can be added by an analyser or later by the operator or the analyst. 
+Origin, rootcause of the event/incident : error, malfunction, malicious, etc. 
+
+It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more dammages than malicious attacks.
 
 ## Description 
 
