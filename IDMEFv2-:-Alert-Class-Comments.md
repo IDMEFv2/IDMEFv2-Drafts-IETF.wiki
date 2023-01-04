@@ -73,13 +73,15 @@ Examples :
 * The same employee is entering the building the day after, looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
 * A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
 
-TBM : Should confidence be an enum : low, medium, high ? 
+TBM : 
+* Should confidence be an enum : unknwon, low, medium, high ? 
+* Otherwise add "If key is not presented, analyser does not know (or has no capability to estimate the confidence)." ?
 
 # Note
 
 Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
 
-Comments : The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the incident resolution, although those information should in principle be stored elsewhere. 
+Comments : The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the incident resolution, although the incident resolution information should in principle be stored elsewhere (with a link with the external tool in AltNames)
 
 # CreateTime
 
