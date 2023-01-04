@@ -2,7 +2,8 @@ This page details choices justifications for the IDMEFv2 classes and attributes.
 
 Abreviation :  
 * TBD : To be define/done 
-* TBC : To be confirmed
+* TBC : To be clarified
+* TBM : To be modified in the next draft version
 
 Please refer first to the "[IDMEFv2 Principles](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-principles)" wiki page for more general definition principles of IDMEFv2.
 
@@ -89,7 +90,7 @@ Two choices are possible :
 
 Each choice have pros and cons.
 
-TBD : Leave the choise to the integretors ? 
+TBD : Leave the choise to the integrators ? 
 
 # Alert Class
 
@@ -113,29 +114,41 @@ Remark : During the definition/standardisation process we might use a version nu
 
 ## ID attributes
 
-The alert has to be unique in the organisation but possibly out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
+Mandatory. Unique identifier for the alert.
+
+Remark : The alert has to be unique in the organisation but possibly out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
 
 ## Entity
 
-Security is often managed by centralised teams in MSSP architecture. Entity attributes is a free string to differentiate the multiple entities sending alerts to the centralised MSSP.
+Optional. Tenant ID to support multi-tenancy (e.g. decentralized infrastructure, local agency, subsidiary company, etc.). Should be used when there are multiple sites/locations or multiple tenants (e.g. by Managed Security Services Providers).
 
-Remark : It can be the name of the organisation/client being monitored specially if displayed in the GUI for the operators.
+Comments : The list of possible entities has to be defined by the monitoring security system integrator so it's a closed list. It can be a list of entities/sites/subsidiaries  in the same organisation or a list of client for a service provider.
 
 ## Category
 
-Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on (though helping him to decide if an action or a further analysis is needed)
+Optional. The incident's category & subcategory as listed in [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] using the format "category.subcategory" (e.g. "Attempt.Exploit").
+
+Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. 
 
 ## Cause
 
-Origin, rootcause of the event/incident : error, malfunction, malicious, etc. 
+Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
+
+Comments : 
+
+TBM : The description should be modified. "Alert cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals the cause of the event."
 
 It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more dammages than malicious attacks.
 
 ## Description 
 
-Any complementary information helping understand what is going on. Can be added/completed by an analyser or operator/analyst.
+Optional. Short free text human-readable description.
 
-TBD : Should Description be replaced by "Notes" or "Information" (wider)
+Comments : The description can add detail to the alert classification for easiest/faster comprehension by the operator.
+
+Example : 
+* Cryptoware WannaCry blocked on pegasus server
+* Unknown person entering through east doorway
 
 ## Severity 
 
@@ -148,6 +161,73 @@ Examples :
 * High temperature in a server detected by a network monitoring console is more severe is it happens in the middle of summer during a heatwave
 * An unknown person entering a building detected by a CCTV may be more problematic if the building is the cafeteria or the ammunition depot 
 
+Notes : Severity could be a number, between 0 an 1 for example. But it is difficult to define a precise way of calculating the severity, so severity is always an approximation. A number is also less intuitive for the operator who sometime needs to filter the alerts depending on their severity. The severity values are often associated with colours on the monitoring console.
+
+Color association : Uknonwn (Gray), Info (Blue), Low (Yellow), Medium (Orange), High (Red) 
+
+## Confidence 
+
+ A floating-point value between 0 and 1 indicating the analyser confidence in it's own reliability of this particular detection. The confidence of detection might depends the detection method and the detection data. 
+
+Examples : 
+* A log manager detects a failed authentication with a wrong password with regex on log files, the confidence is 1
+* A log manager detects abnormal behaviour using machine learning algorithm, the confidence might be of 0,75
+* A camera "recognize" an employee through face detection with a very good picture of the employee in the middle of the day, the confidence might be of 0,95
+* The same employee is entering the building the day after and looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
+* A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
+
+## Note
+
+RFC : Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
+
+The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the process of resolution
+
+## CreateTime
+
+Mandatory. Timestamp indicating when the message was created. May point out delay between detection and processing of the events.
 
 
 
+## StartTime
+
+Optional. Timestamp indicating the deduced start of the event.
+In case the event is not part of a series, this attribute MAY instead be set to the timestamp initially present in the event (if any).
+
+## CeaseTime
+
+Optional. Timestamp indicating the deduced end of the event.
+
+## DeleteTime
+
+Optional. Timestamp indicating when the message must be deleted.
+This attribute MUST be specified if the message has to be deleted after this date, e.g. for technical, organizational or ethical reasons.
+
+## AltNames
+
+Optional. Alternative identifiers; strings which help pair the event to internal systems' information (for example ticket IDs inside a request tracking systems).
+
+## AltCategory
+
+    Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
+Ref
+
+    Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
+This MAY be a URL to additional info, or a URN in a registered or unregistered ad-hoc namespace bearing reasonable information value and uniqueness, such as "urn:cve:CVE-2013-2266".
+
+## CorrelID
+
+    Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.
+
+## AggrCondition
+
+    Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
+This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.
+
+## PredID
+
+    Optional. A list containing the identifiers of previous messages which are obsoleted by this message.
+The obsoleted alerts SHOULD NOT be used anymore. This field can be used to "update" an alert.
+
+## RelID
+
+    Optional. A list containing the identifiers of other messages related to this message.
