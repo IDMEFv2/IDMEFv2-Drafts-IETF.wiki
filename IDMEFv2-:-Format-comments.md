@@ -33,6 +33,22 @@ To identify such scenarios incident detection system needs to correlate "event o
 
 Defining which events are considered "of interest" is closely dependant of the organisation security policy.
 
+## Alert Class name choice
+
+An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred.
+
+The Alert Class could have been named "Message Class" or even "Event Class". 
+
+We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events description (IDMEFv2 is not a log format) but only events of interest.
+
+"Event" could lead to a misunderstanding on the goal of IDMEFv2. IDMEFv2 goal is Incident detection, not Event logging.
+
+"Message" could be used but it doesn't implies the "specificity" of the events being described, it's not a plain event, it's an event that need to be notified and potentially further analysed. Operator needs to be "alerted".
+
+Last choice could have been "Notification", but then again it's a little weaker than Alert in terms of potential threat.
+
+Remark : In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
+
 ## Locations
 
 Three location attributes are available : 
