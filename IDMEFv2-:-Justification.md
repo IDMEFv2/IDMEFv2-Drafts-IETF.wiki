@@ -135,9 +135,18 @@ It can possibly be added by an analyser or later by the operator or the analyst.
 
 Any complementary information helping understand what is going on. Can be added/completed by an analyser or operator/analyst.
 
-TBD : Description or notes (wider)
+TBD : Should Description be replaced by "Notes" or "Information" (wider)
 
 ## Severity 
+
+Closed list indicating the severity of the potential incident. Ideally the severity of the alert might depend on multiple criteria : classification, target, source, cause, etc. The severity of alerts should also be defined in the organisation security policy. Indeed, two similar alerts may have different severity depending on many factors.
+
+Examples : 
+* Multiple failed authentication detected by a SIEM may not have the same severity if the target is a "public" file server or a very sensitive financial server.
+* A server scan attempt detected by an IDS is problematic in the local network but "normal" on a DMZ
+* For the same situation, an MSSP may have different "Guaranteed fault repair time" depending on the clients contracts
+* High temperature in a server detected by a network monitoring console is more severe is it happens in the middle of summer during a heatwave
+* An unknown person entering a building detected by a CCTV may be more problematic if the building is the cafeteria or the ammunition depot 
 
 
 
