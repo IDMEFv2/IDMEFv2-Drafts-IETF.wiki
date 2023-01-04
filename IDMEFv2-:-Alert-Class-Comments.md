@@ -79,31 +79,31 @@ Optional. Free text human-readable additional note, possibly a longer descriptio
 
 Comments : The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the incident resolution, although those information should in principle be stored elsewhere. 
 
-## CreateTime
+# CreateTime
 
 Mandatory. Timestamp indicating when the message was created. May point out delay between detection and processing of the events.
 
 
 
-## StartTime
+# StartTime
 
 Optional. Timestamp indicating the deduced start of the event.
 In case the event is not part of a series, this attribute MAY instead be set to the timestamp initially present in the event (if any).
 
-## CeaseTime
+# CeaseTime
 
 Optional. Timestamp indicating the deduced end of the event.
 
-## DeleteTime
+# DeleteTime
 
 Optional. Timestamp indicating when the message must be deleted.
 This attribute MUST be specified if the message has to be deleted after this date, e.g. for technical, organizational or ethical reasons.
 
-## AltNames
+# AltNames
 
 Optional. Alternative identifiers; strings which help pair the event to internal systems' information (for example ticket IDs inside a request tracking systems).
 
-## AltCategory
+# AltCategory
 
     Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
 Ref
@@ -111,20 +111,20 @@ Ref
     Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
 This MAY be a URL to additional info, or a URN in a registered or unregistered ad-hoc namespace bearing reasonable information value and uniqueness, such as "urn:cve:CVE-2013-2266".
 
-## CorrelID
+# CorrelID
 
     Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.
 
-## AggrCondition
+# AggrCondition
 
     Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
 This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.
 
-## PredID
+# PredID
 
     Optional. A list containing the identifiers of previous messages which are obsoleted by this message.
 The obsoleted alerts SHOULD NOT be used anymore. This field can be used to "update" an alert.
 
-## RelID
+# RelID
 
     Optional. A list containing the identifiers of other messages related to this message.
