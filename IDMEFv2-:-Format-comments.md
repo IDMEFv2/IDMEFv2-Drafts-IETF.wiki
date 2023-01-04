@@ -1,9 +1,9 @@
-This page details choices justifications for the IDMEFv2 classes and attributes. During the tuning phase it will also contains remarks and open questions 
+This page details choices made for the IDMEFv2 classes and attributes. During the tuning phase it will also contains comments and open questions. 
 
 Abreviation :  
 * TBD : To be define/done 
 * TBC : To be clarified
-* TBM : To be modified in the next draft version
+* TBM : To be modified
 * TBR : To be removed
 
 Please refer first to the "[IDMEFv2 Principles](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-principles)" wiki page for more general definition principles of IDMEFv2.
