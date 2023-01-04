@@ -2,13 +2,13 @@
 
 The IDMEF version, here 2.0 
 
-Remark : During the definition/standardisation process we might use a version number including the version of the draft so 2.00 for IDMEFv2 Draft V00.
+TBM : During the definition/standardisation process we might use a version number including the version of the draft so 2.00 for IDMEFv2 Draft V00.
 
-# ID attributes
+# ID
 
 Mandatory. Unique identifier for the alert.
 
-Remark : The alert has to be unique in the organisation but possibly out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
+Comments : The alert has to be unique in the organisation but possibly also out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
 
 # Entity
 
@@ -20,14 +20,14 @@ Comments : The list of possible entities has to be defined by the monitoring sec
 
 Optional. The incident's category & subcategory as listed in [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] using the format "category.subcategory" (e.g. "Attempt.Exploit").
 
-Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. 
+Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. More details about the category attribute [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#category). 
 
 # Cause
 
 Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
 
 Comments : 
-It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more dammages than malicious attacks.
+It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more damages than malicious attacks.
 
 TBM : The cause description should be modified : "Event cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals and confirms a different cause of the event."
  
@@ -73,6 +73,8 @@ Examples :
 * The same employee is entering the building the day after, looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
 * A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
 
+TBM : Should confidence be an enum : low, medium, high ? 
+
 # Note
 
 Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
@@ -83,21 +85,34 @@ Comments : The Note attribute can be used to store any additional information. I
 
 Mandatory. Timestamp indicating when the message was created. May point out delay between detection and processing of the events.
 
-
+TBM : Not necessary ? "May point out delay between detection and processing of the events."
 
 # StartTime
 
 Optional. Timestamp indicating the deduced start of the event.
 In case the event is not part of a series, this attribute MAY instead be set to the timestamp initially present in the event (if any).
 
+Comments: StartTime can be in the [future](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#future-events).
+
 # CeaseTime
 
 Optional. Timestamp indicating the deduced end of the event.
+
+Comments: CeaseTime can be in the [future](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#future-events).
 
 # DeleteTime
 
 Optional. Timestamp indicating when the message must be deleted.
 This attribute MUST be specified if the message has to be deleted after this date, e.g. for technical, organizational or ethical reasons.
+
+Comments: Use cases : 
+* Fake events generated to test a correlation rules
+* Confidential events that should not be archived more than necessary
+
+TBM: 
+* Add "legal" reasons.
+TBR : 
+* Interesting but probably rare. Should we keep this one ? 
 
 # AltNames
 
@@ -106,6 +121,7 @@ Optional. Alternative identifiers; strings which help pair the event to internal
 # AltCategory
 
     Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
+
 Ref
 
     Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
