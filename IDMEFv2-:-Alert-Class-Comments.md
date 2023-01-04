@@ -1,42 +1,28 @@
-# Alert Class
-
-## Class Alert Name
-
-An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred. 
-
-The Alert Class could have been named Message or even Event. We have kept the name Alert which is already used in IDMEFv1. Alert implies that IDMEFv2 should not be used for all events but only events of interest.
-
-"Event" could lead to a misunderstanding on the goal of IDMEFv2. It's goal is Incident detection, not Event logging.
-
-"Message" could be used but it doesn't implies the "specificity" of the events being described, it's not a plain event, it's an event that need to be notified and potentially further analysed.
-
-Remark : In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
-
-## Version
+# Version
 
 The IDMEF version, here 2.0 
 
 Remark : During the definition/standardisation process we might use a version number including the version of the draft so 2.00 for IDMEFv2 Draft V00.
 
-## ID attributes
+# ID attributes
 
 Mandatory. Unique identifier for the alert.
 
 Remark : The alert has to be unique in the organisation but possibly out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
 
-## Entity
+# Entity
 
 Optional. Tenant ID to support multi-tenancy (e.g. decentralized infrastructure, local agency, subsidiary company, etc.). Should be used when there are multiple sites/locations or multiple tenants (e.g. by Managed Security Services Providers).
 
 Comments : The list of possible entities has to be defined by the monitoring security system integrator so it's a closed list. It can be a list of entities/sites/subsidiaries  in the same organisation or a list of client for a service provider.
 
-## Category
+# Category
 
 Optional. The incident's category & subcategory as listed in [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] using the format "category.subcategory" (e.g. "Attempt.Exploit").
 
 Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. 
 
-## Cause
+# Cause
 
 Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
 
@@ -45,7 +31,7 @@ It can possibly be added by an analyser or later by the operator or the analyst.
 
 TBM : The cause description should be modified : "Event cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals and confirms a different cause of the event."
  
-## Description 
+# Description 
 
 Optional. Short free text human-readable description.
 
@@ -55,7 +41,7 @@ Example :
 * Cryptoware WannaCry blocked on pegasus server
 * Unknown person entering through east doorway
 
-## Severity
+# Severity
 
 Optional. Severity of the alert.
 
@@ -74,7 +60,7 @@ Examples :
 
 Notes : Severity could be a number, between 0 an 1 for example. But it is difficult to define a precise way of calculating the severity, so severity is very often an approximation. A number is also less intuitive for the operator who sometime needs to filter the alerts depending on their severity. The severity values are often associated with colours on the monitoring console : Uknonwn (Gray), Info (Blue), Low (Yellow), Medium (Orange), High (Red) 
 
-## Confidence
+# Confidence
 
 Optional. A floating-point value between 0 and 1 indicating the analyzer's confidence in its own reliability of this particular detection, where 0 means that the detection is surely incorrect while 1 means there is no doubt about the detection made.
 
@@ -87,7 +73,7 @@ Examples :
 * The same employee is entering the building the day after, looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
 * A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
 
-## Note
+# Note
 
 Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
 
