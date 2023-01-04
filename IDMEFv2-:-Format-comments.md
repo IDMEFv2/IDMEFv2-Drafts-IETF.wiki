@@ -4,6 +4,7 @@ Abreviation :
 * TBD : To be define/done 
 * TBC : To be clarified
 * TBM : To be modified in the next draft version
+* TBR : To be removed
 
 Please refer first to the "[IDMEFv2 Principles](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-principles)" wiki page for more general definition principles of IDMEFv2.
 
