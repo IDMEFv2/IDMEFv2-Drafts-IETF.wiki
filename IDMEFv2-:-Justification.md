@@ -135,11 +135,10 @@ Comments : Category is a multi-purpose attributes. It helps automate computation
 Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
 
 Comments : 
-
-TBM : The description should be modified. "Alert cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals the cause of the event."
-
 It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more dammages than malicious attacks.
 
+TBM : The cause description should be modified : "Event cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals and confirms a different cause of the event."
+ 
 ## Description 
 
 Optional. Short free text human-readable description.
@@ -150,7 +149,13 @@ Example :
 * Cryptoware WannaCry blocked on pegasus server
 * Unknown person entering through east doorway
 
-## Severity 
+## Severity
+
+Optional. Severity of the alert.
+
+Enum = Unknown, Info, Low, Medium, High
+
+Comments : 
 
 Closed list indicating the severity of the potential incident. Ideally the severity of the alert might depend on multiple criteria : classification, target, source, cause, etc. The severity of alerts should also be defined in the organisation security policy. Indeed, two similar alerts may have different severity depending on many factors.
 
@@ -161,26 +166,26 @@ Examples :
 * High temperature in a server detected by a network monitoring console is more severe is it happens in the middle of summer during a heatwave
 * An unknown person entering a building detected by a CCTV may be more problematic if the building is the cafeteria or the ammunition depot 
 
-Notes : Severity could be a number, between 0 an 1 for example. But it is difficult to define a precise way of calculating the severity, so severity is always an approximation. A number is also less intuitive for the operator who sometime needs to filter the alerts depending on their severity. The severity values are often associated with colours on the monitoring console.
+Notes : Severity could be a number, between 0 an 1 for example. But it is difficult to define a precise way of calculating the severity, so severity is very often an approximation. A number is also less intuitive for the operator who sometime needs to filter the alerts depending on their severity. The severity values are often associated with colours on the monitoring console : Uknonwn (Gray), Info (Blue), Low (Yellow), Medium (Orange), High (Red) 
 
-Color association : Uknonwn (Gray), Info (Blue), Low (Yellow), Medium (Orange), High (Red) 
+## Confidence
 
-## Confidence 
+Optional. A floating-point value between 0 and 1 indicating the analyzer's confidence in its own reliability of this particular detection, where 0 means that the detection is surely incorrect while 1 means there is no doubt about the detection made.
 
- A floating-point value between 0 and 1 indicating the analyser confidence in it's own reliability of this particular detection. The confidence of detection might depends the detection method and the detection data. 
+Comments : The confidence of detection of the "same" event might depends on the detection method and the detection data. 
 
 Examples : 
-* A log manager detects a failed authentication with a wrong password with regex on log files, the confidence is 1
-* A log manager detects abnormal behaviour using machine learning algorithm, the confidence might be of 0,75
-* A camera "recognize" an employee through face detection with a very good picture of the employee in the middle of the day, the confidence might be of 0,95
-* The same employee is entering the building the day after and looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
+* A log manager detects with no doubt an "authentication failed" string using a regex in a log file, the confidence will be 1
+* A log manager detects abnormal behaviour using machine learning algorithm on logs fimes, the confidence might be of 0,75
+* A camera "recognize" an employee using face detection on a very good picture of the employee taken with full luminosity in the middle of the day, the confidence might be of 0,95
+* The same employee is entering the building the day after, looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.
 * A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
 
 ## Note
 
-RFC : Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
+Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
 
-The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the process of resolution
+Comments : The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the incident resolution, although those information should in principle be stored elsewhere. 
 
 ## CreateTime
 
