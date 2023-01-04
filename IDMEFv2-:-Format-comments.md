@@ -111,3 +111,19 @@ TBD : Leave the choice to the integrators ?
 Some incident analysis format implements confidence as a class that can be linked to different attributes. One can indicate confidence in the detection, confidence in the category, confidence in the severity, etc. There are some pros as the confidence might not be the same for all the alert attribute, but this choice would go against the principle of IDMEFv2 of limitation as much as possible of complexity and classes number. It's also rarer in detection, before analysis stage, to have such details about each attributes. 
 
 Confidence attribute in IDMEFv2 is a global attributes, sort of "average value" of all attributes confidence values.
+
+# Future events 
+
+IDMEFv2 can be used to alert organisation of possible future threats. 
+
+Typical examples of future threats are natural hazards forecast :
+* Heatwave for the next three days on all department,
+* Snow storm and extreme cold on the city starting tonight around midnight and probably finishing in two days
+
+Future threats can also be linked to human activities : 
+* New covid pandemic wave in the country which might for example induce the wear of the mask and no face detection possible or a lack of sick security employees   
+* Possible power shortage due to energy restriction (because of war) next Monday between 10 am and 15 pm
+* Crowd of people passing close to the building on Saturday afternoon due to protest against inflation (possible burglary and/or sabotage)
+
+
+***
