@@ -74,7 +74,8 @@ Examples :
 * A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.
 
 TBM : 
-* Should confidence be an enum : unknwon, low, medium, high ? 
+* Should confidence be an enum (like Severity) : unknown, low, medium, high ? 
+* Maybe it's easier to come to a number with confidence as it's correlated to "algorithm" efficacy ? 
 * Otherwise add "If key is not presented, analyser does not know (or has no capability to estimate the confidence)." ?
 
 # Note
@@ -102,6 +103,8 @@ Optional. Timestamp indicating the deduced end of the event.
 
 Comments: CeaseTime can be in the [future](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#future-events).
 
+TBC: No CeaseTime means we know the event is still going on OR we don't know if it's finish
+
 # DeleteTime
 
 Optional. Timestamp indicating when the message must be deleted.
@@ -126,7 +129,7 @@ Optional. Alternative identifiers; strings which help pair the event to internal
 
 Ref
 
-    Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
+Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
 This MAY be a URL to additional info, or a URN in a registered or unregistered ad-hoc namespace bearing reasonable information value and uniqueness, such as "urn:cve:CVE-2013-2266".
 
 # CorrelID
@@ -138,11 +141,24 @@ This MAY be a URL to additional info, or a URN in a registered or unregistered a
     Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
 This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.
 
+Comments: The use of a "condition" instead of a plain list is a try to avoid possible huge lists of hundreds or thousands IDs.
+
+TBD: 
+* EXAMPLES
+* This attribute is not intuitive, should we also keep an AggrId
+
+
+
 # PredID
 
-    Optional. A list containing the identifiers of previous messages which are obsoleted by this message.
+Optional. A list containing the identifiers of previous messages which are obsoleted by this message.
 The obsoleted alerts SHOULD NOT be used anymore. This field can be used to "update" an alert.
 
 # RelID
 
-    Optional. A list containing the identifiers of other messages related to this message.
+Optional. A list containing the identifiers of other messages related to this message.
+
+Comments: 
+* We distinguish events that are the result of a correlation and events that are related
+* TBQ : What does it means exactly to be related (without being correlated ?)
+* TBR : Not sure we should keep this one ... 
