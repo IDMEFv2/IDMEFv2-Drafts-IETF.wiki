@@ -90,7 +90,7 @@ Two choices are possible :
 
 Each choice have pros and cons.
 
-TBD : Leave the choise to the integrators ? 
+TBD : Leave the choice to the integrators ? 
 
 # Alert Class
 
