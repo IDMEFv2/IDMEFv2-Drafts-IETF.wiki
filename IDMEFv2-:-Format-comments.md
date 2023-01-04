@@ -7,9 +7,7 @@ Abreviation :
 
 Please refer first to the "[IDMEFv2 Principles](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-principles)" wiki page for more general definition principles of IDMEFv2.
 
-# Global
-
-## Purpose and coverage of the format
+# Purpose and coverage of the format
 
 IDMEFv2 is planned to be a standard format that all Incident Detection Systems could use for reporting what they have deemed to be suspicious or of interest.
 
@@ -19,7 +17,7 @@ Few precisions :
 * IDMEFv2 is not a universal log or event format, IDMEFv2 is restricted to event suspicious or "of interest". Definition of suspicious or of interest events depends partially on the Security Policy of the organisation but it's not "all" the events.
 * In IDMEFv2, security is considered globally, this includes the tryptich Confidentiality Integrity and Availability
 
-## Event vs Incident
+# Event vs Incident
 
 An event is something that triggered a notice. Any incident starts off as an event or a combination of events, but not all events result in an incident. Although IDMEFv2 is made for incident detection system, it can describe an event "of interest" but not yet considered as an incident. 
 
@@ -33,7 +31,7 @@ To identify such scenarios incident detection system needs to correlate "event o
 
 Defining which events are considered "of interest" is closely dependant of the organisation security policy.
 
-## Alert Class name choice
+# Alert Class name choice
 
 An alert is a notification/message that a particular event/incident (or series of events/incidents) has occurred.
 
@@ -47,9 +45,9 @@ We have kept the name Alert which is already used in IDMEFv1. Alert implies that
 
 Last choice could have been "Notification", but then again it's a little weaker than Alert in terms of potential threat.
 
-Remark : In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
+In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
 
-## Locations
+# Locations
 
 Three location attributes are available : 
 * Geolocation : GPS Coordinates (e.g. "48.858370, 2.174081, +330") Used for distance calculation or object display on a 2D or 3D map, this information is not easily readable for the operator
@@ -58,13 +56,13 @@ Three location attributes are available :
 
 Depending on your organisation and your incident detection system architecture one may use or not each location attribute. A small business, located in a single place deploying only cyber detection system (no physical detection) might not need geolocation and unlocation. Location might still be useful to rapidly spot where a server is physically located in the building for example.
 
-Remarks : 
+Comments : 
 * In theory, the location attributes of the analyser or the target could have been stored else where in the organisation internal data (e.g. CMDB) and IDMEFv2 would only contains an ID pointing toward those information, but it seems to be more effective for them to be directly stored in the alert for better analysis/computing in the detection system  and information to the operator.
 * Before deploying a new IDMEFv2 architecture, if the location attribute is needed one has to define a location dictionary/taxonomy for every place where incident can be detected. This taxonomy has to be inspired from the day-to-day language in the organisation. 
 
-## Category
+# Category
 
-Defining Category attribute is a challenging task.
+Defining Incident Category enumeration is a challenging task.
 
 First choice is to leave a free string attribute. Everyone can define his own category taxonomy in relation with his private needs and security policy. It sounds easier but it's the opposite choice of a standard. Without using a closed list of choice it is very difficult to compare, analyse, correlate alerts together with generic rules and algorithms. The same category incident will have a different signification depending on the team deploying the system, etc. This was the choice in IDMEFv1 and experimentation showed it's not a good choice.
 
@@ -95,7 +93,7 @@ Conclusion
 * This taxonomy will be tuned during the standardisation process (TBD)  attributes, subclasses, etc. 
 * The AltCategory attributes offers the possibility to use an external category based on alternate taxonomy (e.g. MITRE, MISP, etc.) 
 
-## Immutability
+# Alert Immutability ?
 
 During the lifetime of an alert some complementary informations can be added or modified in the original alert object. This could be the result of correlation, external enrichment, operator analysis, etc. 
 
