@@ -118,11 +118,11 @@ Confidence attribute in IDMEFv2 is a global attributes, sort of "average value" 
 IDMEFv2 can be used to alert organisation of possible future threats. 
 
 Typical examples of future threats are natural hazards forecast :
-* Heatwave for the next three days on all department,
+* Heatwave for the next three days on all department, possible wild fire in the close forest
 * Snow storm and extreme cold on the city starting tonight around midnight and probably finishing in two days
 
 Future threats can also be linked to human activities : 
-* New covid pandemic wave in the country which might for example induce the wear of the mask and no face detection possible or a lack of sick security employees   
+* New covid pandemic wave in the country which might for example induce the wear of the mask and no face detection possible or a significant absence of contaminated security employees   
 * Possible power shortage due to energy restriction (because of war) next Monday between 10h and 15h.
 * Crowd of people passing close to the building on Saturday afternoon between 14h and 22h due to protest against inflation (possible burglary and/or sabotage)
 
