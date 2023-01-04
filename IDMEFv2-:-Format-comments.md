@@ -122,8 +122,8 @@ Typical examples of future threats are natural hazards forecast :
 
 Future threats can also be linked to human activities : 
 * New covid pandemic wave in the country which might for example induce the wear of the mask and no face detection possible or a lack of sick security employees   
-* Possible power shortage due to energy restriction (because of war) next Monday between 10 am and 15 pm
-* Crowd of people passing close to the building on Saturday afternoon due to protest against inflation (possible burglary and/or sabotage)
+* Possible power shortage due to energy restriction (because of war) next Monday between 10h and 15h.
+* Crowd of people passing close to the building on Saturday afternoon between 14h and 22h due to protest against inflation (possible burglary and/or sabotage)
 
 
 ***
