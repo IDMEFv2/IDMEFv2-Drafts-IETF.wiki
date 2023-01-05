@@ -85,11 +85,17 @@ Comments:
 
 `Optional. GPS coordinates for the analyzer.`
 
+More about Geolocation [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#locations).
+
 # UnLocation
 
 `Optional. Standard UN/Locode for the analyzer.`
 
+More about Unlocation [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#locations).
+
 # Location
 
 `Optional. Internal name for the location of the analyzer.`
+
+More about Location [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#locations).
 
