@@ -1,30 +1,32 @@
 # Version
 
-The IDMEF version, here 2.0 
+`The IDMEF version, here 2.0`
 
 TBM : During the definition/standardisation process we might use a version number including the version of the draft so 2.00 for IDMEFv2 Draft V00.
 
 # ID
 
-Mandatory. Unique identifier for the alert.
+`Mandatory. Unique identifier for the alert.`
 
 Comments : The alert has to be unique in the organisation but possibly also out of the organisation if the alert is sent to some centralised security central for deeper analysis, forensic or storage. This explains the use of UUIDs.
 
 # Entity
 
-Optional. Tenant ID to support multi-tenancy (e.g. decentralized infrastructure, local agency, subsidiary company, etc.). Should be used when there are multiple sites/locations or multiple tenants (e.g. by Managed Security Services Providers).
+`Optional. Tenant ID to support multi-tenancy (e.g. decentralized infrastructure, local agency, subsidiary company, etc.). Should be used when there are multiple sites/locations or multiple tenants (e.g. by Managed Security Services Providers).`
 
 Comments : The list of possible entities has to be defined by the monitoring security system integrator so it's a closed list. It can be a list of entities/sites/subsidiaries  in the same organisation or a list of client for a service provider.
 
 # Category
 
-Optional. The incident's category & subcategory as listed in [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] using the format "category.subcategory" (e.g. "Attempt.Exploit").
+`Optional. The incident's category & subcategory as listed in [[ENISA-RIST] using the format "category.subcategory" (e.g. "Attempt.Exploit").`
 
-Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. More details about the category attribute [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#category). 
+Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. More details about the category attribute [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#category).
+
+TBM : The category list is "based" on ENISA-RIST but not "copied".
 
 # Cause
 
-Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
+`Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.`
 
 Comments : 
 It can possibly be added by an analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more damages than malicious attacks.
@@ -33,7 +35,7 @@ TBM : The cause description should be modified : "Event cause. The cause can be 
  
 # Description 
 
-Optional. Short free text human-readable description.
+`Optional. Short free text human-readable description.`
 
 Comments : The description can add detail to the alert classification for easiest/faster comprehension by the operator.
 
@@ -43,9 +45,9 @@ Example :
 
 # Severity
 
-Optional. Severity of the alert.
+`Optional. Severity of the alert.`
 
-Enum = Unknown, Info, Low, Medium, High
+`Enum = Unknown, Info, Low, Medium, High`
 
 Comments : 
 
@@ -125,7 +127,7 @@ Optional. Alternative identifiers; strings which help pair the event to internal
 
 # AltCategory
 
-    Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
+Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
 
 Ref
 
@@ -134,11 +136,11 @@ This MAY be a URL to additional info, or a URN in a registered or unregistered a
 
 # CorrelID
 
-    Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.
+Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.
 
 # AggrCondition
 
-    Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
+Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
 This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.
 
 Comments: The use of a "condition" instead of a plain list is a try to avoid possible huge lists of hundreds or thousands IDs.
