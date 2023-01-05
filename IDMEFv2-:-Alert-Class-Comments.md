@@ -1,30 +1,30 @@
 The Alert class contains high level information about the event that triggered the alert.
 
-`+---------------------------+`
-`|           Alert           |`
-`+---------------------------+`
-`| STRING      Version       |`
-`| UUID        ID            |`
-`| STRING      Entity        |`
-`| ENUM[]      Category      |`
-`| ENUM        Cause         |`
-`| STRING      Description   |`
-`| ENUM        Status        |`
-`| ENUM        Severity      |`
-`| FLOAT       Confidence    |`
-`| STRING      Note          |`
-`| TIMESTAMP   CreateTime    |`
-`| TIMESTAMP   StartTime     |`
-`| TIMESTAMP   CeaseTime     |`
-`| TIMESTAMP   DeleteTime    |`
-`| STRING[]    AltNames      |`
-`| STRING[]    AltCategory   |`
-`| URI[]       Ref           |`
-`| UUID[]      CorrelID      |`
-`| CONDITION[] AggrCondition |`
-`| UUID[]      PredID        |`
-`| UUID[]      RelID         |`
-`+---------------------------+`
+`+---------------------------+`  
+`|           Alert           |`  
+`+---------------------------+`  
+`| STRING      Version       |`  
+`| UUID        ID            |`  
+`| STRING      Entity        |`  
+`| ENUM[]      Category      |`  
+`| ENUM        Cause         |`  
+`| STRING      Description   |`  
+`| ENUM        Status        |`  
+`| ENUM        Severity      |`  
+`| FLOAT       Confidence    |`  
+`| STRING      Note          |`  
+`| TIMESTAMP   CreateTime    |`  
+`| TIMESTAMP   StartTime     |`  
+`| TIMESTAMP   CeaseTime     |`  
+`| TIMESTAMP   DeleteTime    |`  
+`| STRING[]    AltNames      |`  
+`| STRING[]    AltCategory   |`  
+`| URI[]       Ref           |`  
+`| UUID[]      CorrelID      |`  
+`| CONDITION[] AggrCondition |`  
+`| UUID[]      PredID        |`  
+`| UUID[]      RelID         |`  
+`+---------------------------+`  
 
 # Version
 
