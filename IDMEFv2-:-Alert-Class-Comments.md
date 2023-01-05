@@ -64,7 +64,7 @@ Notes : Severity could be a number, between 0 an 1 for example. But it is diffic
 
 # Confidence
 
-Optional. A floating-point value between 0 and 1 indicating the analyzer's confidence in its own reliability of this particular detection, where 0 means that the detection is surely incorrect while 1 means there is no doubt about the detection made.
+`Optional. A floating-point value between 0 and 1 indicating the analyzer's confidence in its own reliability of this particular detection, where 0 means that the detection is surely incorrect while 1 means there is no doubt about the detection made.`
 
 Comments : The confidence of detection of the "same" event might depends on the detection method and the detection data. 
 
@@ -82,26 +82,26 @@ TBM :
 
 # Note
 
-Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.
+`Optional. Free text human-readable additional note, possibly a longer description of the incident if is not already obvious.`
 
 Comments : The Note attribute can be used to store any additional information. It can be additional information about the event and/or about the incident resolution, although the incident resolution information should in principle be stored elsewhere (with a link with the external tool in AltNames)
 
 # CreateTime
 
-Mandatory. Timestamp indicating when the message was created. May point out delay between detection and processing of the events.
+`Mandatory. Timestamp indicating when the message was created. May point out delay between detection and processing of the events.`
 
-TBM : Not necessary ? "May point out delay between detection and processing of the events."
+TBM : Is this point necessary ? "May point out delay between detection and processing of the events."
 
 # StartTime
 
-Optional. Timestamp indicating the deduced start of the event.
-In case the event is not part of a series, this attribute MAY instead be set to the timestamp initially present in the event (if any).
+`Optional. Timestamp indicating the deduced start of the event.`
+`In case the event is not part of a series, this attribute MAY instead be set to the timestamp initially present in the event (if any).`
 
 Comments: StartTime can be in the [future](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#future-events).
 
 # CeaseTime
 
-Optional. Timestamp indicating the deduced end of the event.
+`Optional. Timestamp indicating the deduced end of the event.`
 
 Comments: CeaseTime can be in the [future](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#future-events).
 
@@ -109,8 +109,8 @@ TBC: No CeaseTime means we know the event is still going on OR we don't know if 
 
 # DeleteTime
 
-Optional. Timestamp indicating when the message must be deleted.
-This attribute MUST be specified if the message has to be deleted after this date, e.g. for technical, organizational or ethical reasons.
+`Optional. Timestamp indicating when the message must be deleted.`
+`This attribute MUST be specified if the message has to be deleted after this date, e.g. for technical, organizational or ethical reasons.`
 
 Comments: Use cases : 
 * Fake events generated to test a correlation rules
@@ -123,25 +123,25 @@ TBR :
 
 # AltNames
 
-Optional. Alternative identifiers; strings which help pair the event to internal systems' information (for example ticket IDs inside a request tracking systems).
+`Optional. Alternative identifiers; strings which help pair the event to internal systems' information (for example ticket IDs inside a request tracking systems).`
 
 # AltCategory
 
-Optional. Alternate categories from a reference other than [[ENISA-RIST](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#ENISA-RIST)] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).
+`Optional. Alternate categories from a reference other than [[ENISA-RIST] (e.g. MISP, MITRE ATT@CK or another proprietary/internal reference).`
 
 Ref
 
-Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.
-This MAY be a URL to additional info, or a URN in a registered or unregistered ad-hoc namespace bearing reasonable information value and uniqueness, such as "urn:cve:CVE-2013-2266".
+`Optional. References to sources of information related to the alert and/or vulnerability, and specific to this alert.`
+`This MAY be a URL to additional info, or a URN in a registered or unregistered ad-hoc namespace bearing reasonable information value and uniqueness, such as "urn:cve:CVE-2013-2266".`
 
 # CorrelID
 
-Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.
+`Optional. Identifiers for the messages which were used as information sources to create this message, in case the message has been created based on correlation/analysis/deduction from other messages.`
 
 # AggrCondition
 
-Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.
-This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.
+`Optional. A list of IDMEF fields used to aggregate events. The values for these fields will be the same in all aggregated events.`
+`This attribute should mostly be set by intermediary nodes, which detect duplicates, or aggregate events, spanning multiple detection windows, into a longer one.The "StartTime" and "CeaseTime" attributes are used in conjunction with this attribute to describe the aggregation window.`
 
 Comments: The use of a "condition" instead of a plain list is a try to avoid possible huge lists of hundreds or thousands IDs.
 
@@ -149,16 +149,14 @@ TBD:
 * EXAMPLES
 * This attribute is not intuitive, should we also keep an AggrId
 
-
-
 # PredID
 
-Optional. A list containing the identifiers of previous messages which are obsoleted by this message.
-The obsoleted alerts SHOULD NOT be used anymore. This field can be used to "update" an alert.
+`Optional. A list containing the identifiers of previous messages which are obsoleted by this message.`
+`The obsoleted alerts SHOULD NOT be used anymore. This field can be used to "update" an alert.`
 
 # RelID
 
-Optional. A list containing the identifiers of other messages related to this message.
+`Optional. A list containing the identifiers of other messages related to this message.`
 
 Comments: 
 * We distinguish events that are the result of a correlation and events that are related
