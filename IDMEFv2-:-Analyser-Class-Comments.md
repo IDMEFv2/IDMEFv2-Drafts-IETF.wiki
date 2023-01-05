@@ -16,6 +16,9 @@
 `| STRING   Location    |`  
 `+----------------------+` 
 
+Comments : 
+* TBD : If the CaptureZone Attribute is kept in Sensor there should be a way of defining this CaptureZone for an analyser-sensor "all in one". Should we add a CaptureZone attribute to Analyser class. Note that their are interrogation about the CaptureZone (see Sensor Class)
+
 # IP
 `Mandatory. Analyzer IP address.`
 
