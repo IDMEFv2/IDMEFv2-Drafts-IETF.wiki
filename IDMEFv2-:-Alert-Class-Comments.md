@@ -50,7 +50,7 @@ Comments : The list of possible entities has to be defined by the monitoring sec
 
 Comments : Category is a multi-purpose attributes. It helps automate computation of the alert (correlation, aggregation, etc.) and it quickly gives an information to the operator about what kind of incident is going on, thus helping him to decide if an action or a further analysis is needed. More details about the category attribute [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#category).
 
-TBM : The category list is "based" on ENISA-RIST but not "copied".
+TBM : The category list is "based" on ENISA-RIST but not "copied" as "Natural Hazards" have been added for example.
 
 # Cause
 
