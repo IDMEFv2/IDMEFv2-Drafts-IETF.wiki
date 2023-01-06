@@ -90,6 +90,8 @@ Examples :
 
 Notes : Severity could be a number, between 0 an 1 for example. But it is difficult to define a precise way of calculating the severity, so severity is very often an approximation. A number is also less intuitive for the operator who sometime needs to filter the alerts depending on their severity. The severity values are often associated with colours on the monitoring console : Uknonwn (Gray), Info (Blue), Low (Yellow), Medium (Orange), High (Red) 
 
+See more comments about severity [here](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Format-comments#severity-priority-impact-urgency).
+
 # Confidence
 
 `Optional. A floating-point value between 0 and 1 indicating the analyzer's confidence in its own reliability of this particular detection, where 0 means that the detection is surely incorrect while 1 means there is no doubt about the detection made.`
