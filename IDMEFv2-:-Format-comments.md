@@ -23,12 +23,13 @@ Few precisions :
 An event is something that triggered a notice. Any incident starts off as an event or a combination of events, but not all events result in an incident. Although IDMEFv2 is made for incident detection system, it can describe an event "of interest" but not yet considered as an incident. 
 
 Example : 
-A successful authentication should usually be considered as an event. But there are some situation when it becomes an incident :  
+A successful authentication should usually be considered as a "normal" event. But there are some situation when it can become an incident :  
  * authentication successful in the middle of the night, 
- * authentication successful after thousands of failure, 
+ * authentication successful after hundreds of failure, 
  * authentication successful with the account of someone who has left the company,
  * ...
-To identify such scenarios incident detection system needs to correlate "event of interest" with external information (e.g. business hour, HR information, etc.)
+
+To identify such scenarios incident detection system needs to correlate "event of interest", which are not yet incident, with external information (e.g. business hour, HR information, etc.) to verify if those "event of interest" are or not incidents.
 
 Defining which events are considered "of interest" is closely dependant of the organisation security policy.
 
