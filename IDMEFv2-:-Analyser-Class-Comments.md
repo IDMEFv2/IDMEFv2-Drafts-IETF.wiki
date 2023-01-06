@@ -1,21 +1,21 @@
 The Analyzer class describes the module that has analyzed the data captured by the sensors, identified an event of interest and decided to create an alert.
-
-`+----------------------+`  
-`|       Analyzer       |`  
-`+----------------------+`  
-`| IP       IP          |`  
-`| STRING   Name        |`  
-`| STRING   Hostname    |`  
-`| STRING   Model       |`  
-`| ENUM[]   Type        |`  
-`| ENUM[]   Category    |`  
-`| ENUM[]   Data        |`  
-`| ENUM[]   Method      |`  
-`| GEOLOC   GeoLocation |`  
-`| UNLOCODE UnLocation  |`  
-`| STRING   Location    |`  
-`+----------------------+` 
-
+<pre>
+                                   +----------------------+  
+                                   |       Analyzer       |  
+                                   +----------------------+  
+                                   | IP       IP          |  
+                                   | STRING   Name        |  
+                                   | STRING   Hostname    |  
+                                   | STRING   Model       |  
+                                   | ENUM[]   Type        |  
+                                   | ENUM[]   Category    |  `
+                                   | ENUM[]   Data        |  
+                                   | ENUM[]   Method      |  
+                                   | GEOLOC   GeoLocation |  
+                                   | UNLOCODE UnLocation  |  
+                                   | STRING   Location    |  
+                                   +----------------------+ 
+</pre>
 Comments : 
 * `TBD : If the CaptureZone Attribute is kept in Sensor there should be a way of defining this CaptureZone for an analyser-sensor "all in one". Should we add a CaptureZone attribute to Analyser class. Note that their are interrogation about the CaptureZone (see Sensor Class)`
 
