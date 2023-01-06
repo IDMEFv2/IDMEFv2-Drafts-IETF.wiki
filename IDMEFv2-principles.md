@@ -46,7 +46,7 @@ IDMEFv1 was very exhaustive : 33 classes, 108 attributes, 260 possible combinati
 
 ## Agnostic format, classes and attibutes
 
-To respect most of the principles we have already presented IDMEFv2 classes and attributes should be as agnostic as possible. We are not creating a format composed of cyber classes/attributes and physical classes/attributes. We need to use concept and define classes and attributes that can be used indifferently in the two domains.
+To respect most of the principles we have already presented IDMEFv2 classes and attributes should be as agnostic as possible. We are not creating a format composed of cyber classes/attributes and physical classes/attributes. We need to use concept and define classes and attributes that can be used indifferently in the two domains as much as possible.
 
 ## Attribute Enumeration 
 
