@@ -44,7 +44,7 @@ Following the "Less is more" quote as well a the KISS method (Keep It Simple, St
 
 IDMEFv1 was very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this could be an advantage but in practice it had many disadvantage : long learning curve, complex code implementation, more misinterpretation, ... This REX led to a much smaller number of classes and attributes in IDMEFv2.
 
-Attribute Enumeration 
+## Attribute Enumeration 
 
 As often as possible, IDMEFv2 must propose enumeration for attributes value. 
 
