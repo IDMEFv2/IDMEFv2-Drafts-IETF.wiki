@@ -77,7 +77,7 @@ Priority is usually determined by assessing its impact and urgency.
 
 Priority is often defined through the use of a matrix combining Impact and Urgency. 
 
-![Basic matrix](https://raw.githubusercontent.com/IDMEFv2/IDMEFv2.github.io/8d407d5b869d1cecd6912639c4179ac5e0692d26/Images/basic-impact-urgency-matrix.png)
+![Basic matrix](https://raw.githubusercontent.com/IDMEFv2/IDMEFv2.github.io/main/Images/basic-impact-urgency-matrix.png)
 
 ## Questions
 
