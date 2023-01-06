@@ -1,20 +1,22 @@
 The Vector class describes the vector(s) of the event(s) leading up to the alert. o Name, location, description, ...
 
-+------------------------+
-|         Vector         |
-+------------------------+
-| ENUM[]     Category    |
-| STRING     Name        |
-| ENUM       Size        |
-| STRING     Note        |
-| STRING[]   TI          |
-| GEOLOC     GeoLocation |
-| FLOAT      GeoRadius   |
-| UNLOCODE   UnLocation  |
-| STRING     Location    |
-| ID[]       Attachment  |
-| ID[]       Observable  |
-+------------------------+
+<pre>
+                                   +------------------------+
+                                   |         Vector         |
+                                   +------------------------+
+                                   | ENUM[]     Category    |
+                                   | STRING     Name        |
+                                   | ENUM       Size        |
+                                   | STRING     Note        |
+                                   | STRING[]   TI          |
+                                   | GEOLOC     GeoLocation |
+                                   | FLOAT      GeoRadius   |
+                                   | UNLOCODE   UnLocation  |
+                                   | STRING     Location    |
+                                   | ID[]       Attachment  |
+                                   | ID[]       Observable  |
+                                   +------------------------+
+</pre>
 
 [Figure 8](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#figure-8): [The Vector class](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#name-the-vector-class-2)
 
