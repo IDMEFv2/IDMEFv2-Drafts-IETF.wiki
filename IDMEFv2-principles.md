@@ -44,6 +44,10 @@ Following the "Less is more" quote as well a the KISS method (Keep It Simple, St
 
 IDMEFv1 was very exhaustive : 33 classes, 108 attributes, 260 possible combination, infinite recursivity, etc. In theory this could be an advantage but in practice it had many disadvantage : long learning curve, complex code implementation, more misinterpretation, ... This REX led to a much smaller number of classes and attributes in IDMEFv2.
 
+## Agnostic format, classes and attibutes
+
+To respect most of the principles we have already presented IDMEFv2 classes and attributes should be as agnostic as possible. We are not creating a format composed of cyber classes/attributes and physical classes/attributes. We need to use concept and define classes and attributes that can be used indifferently in the two domains.
+
 ## Attribute Enumeration 
 
 As often as possible, IDMEFv2 must propose enumeration for attributes value. 
@@ -75,9 +79,7 @@ IDMEFv2 should be usable into existing architecture using proprietary formats. T
 
 ## End to end format
 
-This "end to end" life has to be taken into consideration while designing the format.
-
-IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't stop when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI and might even be used to created other format messages. This end to end usage has to be taken in consideration.
+IDMEFv2 alerts are created by analysers and sent to managers. But the life of an alert doesn't end when it's received by a manager. It can be correlated, aggregated, stored, indexed, etc. and then it will be presented to operators in a GUI. It might even be used to created other messages in other format. This end to end usage has to be taken in consideration while designing the format.
 
 ## Modularity
 
