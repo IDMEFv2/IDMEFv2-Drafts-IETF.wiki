@@ -69,6 +69,10 @@ Optional. Standard UN/Locode for the source.
 
 Optional. Internal name for the location of the source.
 
+Comments: 
+* `For an "IT" source the location can define an internal network.`
+* `Should there be an attribute "Internal" (false/true) to indicate if the source is internal to the organisation ? This information is important to measure the gravity of a potential incident may it be cyber or physical. If the source is internal it means that the "attacker" is already inside which might make a big difference. It also gives an indication of urgency and what counter-measure can be taken`
+
 # Attachment
 
 Optional. Identifiers for attachments related to this source.
