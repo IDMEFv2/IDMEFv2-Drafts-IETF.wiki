@@ -48,6 +48,38 @@ Last choice could have been "Notification", but then again it's a little weaker 
 
 In physical incident detection systems, the term "Alarm" is often preferred. But the two terms Alert and Alarm are close enough for no misinterpretation.
 
+# Severity, Priority, Impact, Urgency
+
+Draft V00 includes a severity attribute in Alert Class. It may not be satisfactory.
+
+Severity is a global term related to other criteria as urgency, priority impact.
+
+Impact defines the enormity of the situation and mostly deals with “How Many” question. It can be in terms of people, finances, systems, etc. How many people and/or systems impacted, how badly are they impacted (is there potential physical impact ?) , how much financial loss,  severity of legal liabilities,... Impact could be considered equivalent to "Severity".
+
+Impact essentially depends of : 
+* target : how large is it , how critical is it
+* vector : how dangerous/destructive is it
+* classification : what is the dangerousness of this category on this target 
+
+Urgency is associated with time. The time it takes to have the perceived Impact. For example, a high impact incident may have low urgency if the impact will not affect the business until the end of the financial year.
+
+Urgency essentially depends of : 
+* vector : how fast is this vector 
+* classification : how fast is this kind of incident on this target
+
+Priority is usually determined by assessing its impact and urgency.
+
+Priority is often defined through the use of a matrix combining Impact and Urgency. 
+
+Questions : 
+* Should there be three attributes : impact, urgency, priority or only one (maybe priority instead of severity)
+* Is it possible to set values to those attributes before further analysis ? 
+* If it is possible maybe those values can change when analysis progress
+* Where is the information ? Is it possible to set it automatically in the analysers ? in the manager ? from the operator ?
+* If we keep only one attribute should we replace severity by priority ? 
+
+ 
+
 # Locations
 
 Three location attributes are available : 
