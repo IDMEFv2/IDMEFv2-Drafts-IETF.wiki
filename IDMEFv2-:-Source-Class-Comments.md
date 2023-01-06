@@ -1,25 +1,25 @@
 The Source class describes the source(s) of the event(s) leading up to the alert.In this context, the Source always refers to the attacker, which may be different from the source in the context of a network connection. For instance, when a user connects to a webserver spreading malwares, the webserver will be listed as the IDMEF Source, even though it was initially the destination of the underlying HTTP(S) connection.
 
 `TBM: I suggest changing the word "attacker" by "origin". Incident are not always "attacks". Maybe the name of the Source Class should also be replaced by "Origin" which is wider. Another proposition is to change the Target name so it wouldn't imply a voluntary attack. A choice used elsewhere is "Impacted" although this term is not very intuitive. (or destination)`
-
-`+------------------------+`  
-`|         Source         |`  
-`+------------------------+`  
-`| IP         IP          |`  
-`| STRING     Hostname    |`  
-`| STRING     Note        |`  
-`| STRING[]   TI          |`  
-`| STRING     User        |`  
-`| EMAIL      Email       |`  
-`| PROTOCOL[] Protocol    |`  
-`| INT[]      Port        |`  
-`| GEOLOC     GeoLocation |`  
-`| UNLOCODE   UnLocation  |`  
-`| STRING     Location    |`  
-`| ID[]       Attachment  |`  
-`| ID[]       Observable  |`  
-`+------------------------+`  
-
+<pre>
+                                   +------------------------+  
+                                   |         Source         |  
+                                   +------------------------+  
+                                   | IP         IP          |  
+                                   | STRING     Hostname    |  
+                                   | STRING     Note        |  
+                                   | STRING[]   TI          |  
+                                   | STRING     User        |  
+                                   | EMAIL      Email       |  
+                                   | PROTOCOL[] Protocol    |  
+                                   | INT[]      Port        |  
+                                   | GEOLOC     GeoLocation |  
+                                   | UNLOCODE   UnLocation  |  
+                                   | STRING     Location    |  
+                                   | ID[]       Attachment  |  
+                                   | ID[]       Observable  |  
+                                   +------------------------+  
+</pre>
 # IP
 
 Optional. Source IP address.
