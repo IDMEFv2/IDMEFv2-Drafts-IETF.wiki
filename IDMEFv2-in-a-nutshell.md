@@ -119,9 +119,9 @@ and a simplified physical incident:
    }
 </pre>
 
-IDMEFv2 is partially based on IDMEFv2 and other format like IDEA. It has been defined in a consortium composed of academic and industrial incident detection experts. The first draft has been deployed and tested in real scale on ground segment infrastructure. 
+IDMEFv2 is partially based on IDMEFv1 and other format like [IDEA (Intrusion Detection Extensible Alert)](https://idea.cesnet.cz/). It has been defined in a consortium composed of academic and industrial incident detection experts. The first draft has been deployed and tested in real scale on ground segment infrastructure [7Shield project](https://www.7shield.eu/). 
 
-The first IDMEFv2 Draft has been submitted to the IETF the 15th of october 2022 with the aim to start a standardisation process.
+The first IDMEFv2 [Draft V00](https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/) has been submitted to the IETF the 15th of october 2022 with the aim to start a standardisation process.
 
 Information about the format and the standardisation process is available at: **[IDMEFv2.org](https://idmefv2.org)**
 
