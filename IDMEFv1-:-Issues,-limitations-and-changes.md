@@ -8,7 +8,7 @@ IDMEFv1  was specifically designed to describe alerts related to cyber intrusion
 
 ## Complexity 
 
-With the aim of being exhaustive, IDMEF v1 defines many classes and attributes, adding a lot of complexity. Some constructs (e.g. use of recursive Analyzer instances, unlimited usage of the Linkage class, etc.) make the implementators' job hard. The learning curve is steep. In practice, many attributes ends up empty for a lot of objects as some of them are very specific.
+With the aim of being exhaustive, IDMEF v1 defines many classes and attributes, adding a lot of complexity. Some constructs (e.g. use of recursive Analyzer instances, unlimited usage of the Linkage class, etc.) make the implementators' job hard. It is very difficult to create an IDMEfv1 object without using a specialised library. The learning curve is steep. In practice, many attributes ends up empty for a lot of objects as some of them are very specific.
 
 ## Heartbeat class
 
@@ -17,9 +17,15 @@ say, every ten minutes or every hour." In practice the use of heartbeats generat
 
 ## Lack of implementation concerns
 
-Some concepts in IDMEFv1 are difficult and complex to implement. It is the case for example for the storage of the alerts. The model is complex and leads to poor performances.   
+Some concepts in IDMEFv1 are difficult and complex to implement. It is the case for example for the storage of the alerts. The model is complex and leads to poor performances. 
+
+## Transport RFC never used
+
+The RFC 4765 does not impose any transport and encoding to implement the IDMEF data model. The working group also proposed a dedicated transport protocol (IDXP) based on he Blocks Extensible Exchange Protocol Core (Beep). To the best of our knowledge, this protocol has not been used by any existing implementation. 
 
 ## Use of XML
+
+The RFC 4765 does not impose any transport and encoding to implement the IDMEF data model. However, an XML implementation is provided using a DTD.
 
 XML and JSON have pros and cons but JSON has some advantages in the field of incident detection : 
 * JSON is already implemented in many log management tools
@@ -31,6 +37,10 @@ RFC 4765 uses the Extensible Markup Language (XML) to describe IDMEF classes and
 * XInclude processing may result in the inclusion of potentially remote content, similar to the XXE vulnerability above.
 *XML Entity bombs like the so-called "Billion laughs" attack can result in a denial of service against IDMEF processors by exhausting the system's CPU and memory resources.
 As such, the use of XML as an exchange format can be problematic.
+
+Format extensibility
+
+Format extensibility is natively handled in IDMEF thanks to a dedicated class, AdditionnalData, which is an attribute of alert messages. Moreover, it is possible to extend the format in a non standard way by using inheritance or by extending existing dictionaries but this is quite complex.
 
 # Evolutions
 
@@ -46,7 +56,20 @@ This change is made to include other sources of incidents that may impact a comp
 
 The use of XML, or other format, is possible but the IDMEFv2 draft describes a JSON implementation. 
 
-Simplicity and ease of adoption have been preferred over completeness and complexity. As a result of this simplification, the number of classes and attributes has been reduced. Moreover, the model has been reworked to limit the depth of classes to two levels.
+This choice is motivated by the following factors:
+* The format is already largely used inside the cybersecurity community, e.g. to replace the syslog format for log shopping. It thus lowers the level of entry for implementors.
+* JSON is often seen as a simpler format compared to XML, from both an implementor's and user's point of view. Because of the way XML works, XML documents are usually larger than JSON ones when representing the same content, due for example to the use of namespaces and the repetition of the elements' tag name inside the markup.
+* An effort has been made to make IDMEFv2 useable from end to end, i.e. from the incident detectors to the operator. IDMEF messages must therefore be easy to store in a database, especially NoSQL databases which are often used to store very large amounts of data. JSON is a good format for native NoSQL storage.
+
+In contrast, the authors acknowledge that:
+* JSON may suffer from issues of its own. For instance, string processing may require additional normalization steps (e.g. when comparing two JSON strings). and two JSON parsers may handle duplicate members inside a JSON object differently. These concerns are largely covered in [RFC8259] and in the IDMEFv2 draft Security Considerations (Section 6).
+* Other formats similar to JSON could also fit this role (e.g. YAML, TOML). Those formats are less widely used by incident management tools and operators. They may also introduce vulnerabilities and incompatibilities of their own (e.g. there are multiple versions of YAML, a YAML document may call implementation-specific functions used "tags", etc.). In addition, most of those formats focus on human-readability, while for the purpose of IDMEF, the main objectives are performance and security.
+
+## HTTPS Transport
+
+IDMEFv2 messages can be transported by any protocol. 
+
+We have choosen to describe an implementation over HTTPs. This is today from our point of view the best compromise between technical suitability and ease of use and adoption. This choice is also compatible with the JSON implementation. 
 
 ## Changes in classes
 
