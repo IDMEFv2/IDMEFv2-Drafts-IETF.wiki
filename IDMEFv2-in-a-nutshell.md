@@ -123,7 +123,7 @@ IDMEFv2 is partially based on IDMEFv2 and other format like IDEA. It has been de
 
 The first IDMEFv2 Draft has been submitted to the IETF the 15th of october 2022 with the aim to start a standardisation process.
 
-Information about the format and the standardisation process is available at: **IDMEFv2.org**
+Information about the format and the standardisation process is available at: **[IDMEFv2.org](https://idmefv2.org)**
 
 
 
