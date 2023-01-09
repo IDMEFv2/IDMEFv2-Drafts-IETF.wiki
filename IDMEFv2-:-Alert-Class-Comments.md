@@ -103,10 +103,10 @@ Optional. A floating-point value between 0 and 1 indicating the analyzer's confi
 
 Examples : 
 * `A log manager detects with no doubt an "authentication failed" string using a regex in a log file, the confidence will be 1`
-* ` A log manager detects abnormal behaviour using machine learning algorithm on logs fimes, the confidence might be of 0,75`
+* ` A log manager detects abnormal behaviour using machine learning algorithm on logs files, the confidence might be of 0,75`
 * ` A camera "recognize" an employee using face detection on a very good picture of the employee taken with full luminosity in the middle of the day, the confidence might be of 0,95`
-* `  The same employee is entering the building the day after, looking down at his smart-phone while passing in front of the camera (or wearing a covid mask) and it's very late in the day with bad luminosity, the camera recognise the employee but with a lower confidence.`
-* `  A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator, the confidence will be average until the operator has verified the hypothesis.`
+* `  The same employee is entering the building the day after, looking down at his smart-phone (or wearing a covid mask) while passing in front of the camera  and it's very late in the day with bad luminosity. The camera algorithm still recognise the employee but with a lower confidence.`
+* `  A correlator identifies a series of events that might correspond to a known procedure for attacking a SAP server but this hypothesis needs to be confirmed manually by the operator. The confidence will be average until the operator has verified the hypothesis.`
 
 TBM : 
 * `Should confidence be an enum (like Severity) : unknown, low, medium, high ? `
