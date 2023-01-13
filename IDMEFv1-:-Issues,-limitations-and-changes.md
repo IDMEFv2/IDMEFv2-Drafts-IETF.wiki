@@ -1,19 +1,25 @@
-This page describes issues and limitations of the original IDMEFv1 format [[RFC4765](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#RFC4765)] and major evolutions proposed in IDMEFv1.
+This page describes issues and limitations of the original IDMEFv1 format [[RFC4765](https://www.ietf.org/archive/id/draft-lehmann-idmefv2-00.html#RFC4765)] and major evolutions proposed in IDMEFv2.
 
-# Limitations 
+# Limitations
+
+## Obsolete
+
+IDMEFv1 has been designed by the IDWG (Intrusion Detection Working Group) between 1998 and 2007. Some part of the format definition and some implementation choices are now a little obsoletes and need to be refresh.
 
 ## Intrusion oriented
 
-IDMEFv1  was specifically designed to describe alerts related to cyber intrusions. As such, its data model makes it is sometime hard to describe other types of (cyber) incidents.
+IDMEFv1 (Intrusion Detection Message Exchange Format), as indicated in its name, was specifically designed to describe alerts related to cyber intrusions. As such, its data model makes it is sometime very difficult to describe other types of (cyber) incidents.
 
 ## Complexity 
 
-With the aim of being exhaustive, IDMEF v1 defines many classes and attributes, adding a lot of complexity. Some constructs (e.g. use of recursive Analyzer instances, unlimited usage of the Linkage class, etc.) make the implementators' job hard. It is very difficult to create an IDMEfv1 object without using a specialised library. The learning curve is steep. In practice, many attributes ends up empty for a lot of objects as some of them are very specific.
+With the aim of being exhaustive, IDMEF v1 defines many classes and attributes. This exhaustivity lead to a complex format. Some constructs (e.g. use of recursive Analyzer instances, unlimited usage of the Linkage class, etc.) make the implementators' job hard. It is very difficult to create an IDMEfv1 object without using a specialised library. The learning curve is steep. In practice, many attributes ends up empty for a lot of objects as some of them are very specific to specialised intrusion. 
 
 ## Heartbeat class
 
-" Analyzers use Heartbeat messages to indicate their current status to managers.  Heartbeats are intended to be sent in a regular period,
-say, every ten minutes or every hour." In practice the use of heartbeats generates a lot of messages and traffic. The information given by the heartbeats is poor as it's binary (On / Off) and doesn't anticipate possible problems of connection. Nowadays a "good" security management architecture needs to be monitored with a dedicated tool.
+RFC 4765 : "Analyzers use Heartbeat messages to indicate their current status to managers.  Heartbeats are intended to be sent in a regular period,
+say, every ten minutes or every hour." 
+
+In practice the use of heartbeats generates a lot of messages and traffic. The information given by the heartbeats is poor as it's binary (On / Off) and doesn't anticipate possible problems of connection. Nowadays a "good" security management architecture needs to be monitored with a dedicated tool.
 
 ## Lack of implementation concerns
 
