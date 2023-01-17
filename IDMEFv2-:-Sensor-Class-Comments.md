@@ -55,8 +55,9 @@ A description of the IP network where packet capture is taking place.
 
 Comments : 
 * `There is a question about keeping this attribute.`
-* `The capture zone is necessary to identify what zone is covered by the different sensors, and what zone is not covered. But in theory it could be available elsewhere as it is a configuration value. So the manager could get the capture zone from the IP or the name of the sensor. But the capture zone might also have been modified.`
+* `The capture zone is necessary to identify what zone is covered by the different sensors, and what zone is not covered. But in theory it could be available elsewhere as it is a configuration value. So the manager could get the capture zone from the IP or the name of the sensor. But the capture zone might also have been modified and the centralised value not uptodate`
 * `IDMEFv2 could also be used for analyser and sensor to send their presence and configuration to the manager and any change of configuration. In this case, a "Configuration" and possibly a "Registration" type of message should be added to the Alert class category attribute enumeration.`
 * `If the CaptureZone attribute is kept we have to define its syntax.`
+* `Are physical sensors able to calculate/measure there captureZone ?`
 
 `Example of a physical conic capture zone : "CaptureZone": "{\"type\":\"conic-zone\",\"Azimuth\":34.00,\"Elevation\":-30.00,\"Range\":600.00,\"HFOV\":200.00,\"VFOV\":20.00}"`
