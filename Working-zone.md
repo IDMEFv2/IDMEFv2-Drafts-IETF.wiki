@@ -17,6 +17,7 @@ Format Draft :
 * [Sensor Class Comments](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Sensor-Class-Comments):  Comments/remarks/justification about the Sensor Class attributes
 * [Source Class Comments](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Source-Class-Comments):  Comments/remarks/justification about the Source Class attributes
 * [Target Class Comments](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Target-Class-Comments):  Comments/remarks/justification about the Target Class attributes
+* [Vector Class Comments](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Target-Class-Comments):  Comments/remarks/justification about the Vector Class attributes
 
 
 ***
