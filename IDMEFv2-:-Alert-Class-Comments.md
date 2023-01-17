@@ -45,7 +45,7 @@ Mandatory. Unique identifier for the alert.
 
 Optional. Tenant ID to support multi-tenancy (e.g. decentralized infrastructure, local agency, subsidiary company, etc.). Should be used when there are multiple sites/locations or multiple tenants (e.g. by Managed Security Services Providers).
 
-`Comments : The list of possible entities has to be defined by the monitoring security system integrator so it's a closed list. It can be a list of entities/sites/subsidiaries  in the same organisation or a list of client for a service provider.`
+`Comments : The list of possible entities has to be defined by the organisation so it's a closed list. It can be a list of entities/sites/subsidiaries  in the same organisation or a list of client for a service provider.`
 
 # Category
 
@@ -57,10 +57,10 @@ Optional. The incident's category & subcategory as listed in [[ENISA-RIST] using
 
 # Cause
 
-Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyzer and may be filled later on by a manager or a human operator.
+Optional. Event cause, if known at the time of detection.If unknown, this key SHOULD NOT be defined by the analyser and may be filled later on by a manager or a human operator.
 
 `Comments : `
-`Cause can possibly be added/modified by another analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a volontary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more damages than malicious attacks.`
+`Cause can possibly be added/modified by another analyser or later by the operator or the analyst. If this information is known it's important for the operator as well as for the analyst. In general it's important to know if the organisation is under a voluntary attack or if it's "only" a malfunction or an error. Although, human errors can sometime lead to more damages than malicious attacks.`
 
 `TBM : The cause description should be modified : "Event cause. The cause can be modified by any analyser on the way of the alert and later by the operator and/or the analyst if new investigation reveals and confirms a different cause of the event."`
  
