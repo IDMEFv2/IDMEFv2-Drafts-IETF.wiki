@@ -1,4 +1,4 @@
-This page gather comments, remarks and justification about the evolution of the drafts.
+This chapter explains and justifies choices made for the IDMEFv2 classes and attributes. During the tuning phase it will also contains comments, remarks and open questions.
 
 Format Draft :
 
