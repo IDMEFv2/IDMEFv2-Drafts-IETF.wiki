@@ -133,11 +133,16 @@ Conclusion
 During the lifetime of an alert some complementary informations can be added or modified in the original alert object. This could be the result of correlation, external enrichment, operator analysis, etc. 
 
 Two choices are possible : 
-* Alerts are immutable : If an alert needs to be completed/modified a new alert needs to be generated (with a new UUID)
-  * The new alert might contains only the modified/information with a pointer toward the original alert or a complete copy of the original alert.
-* Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert can contains a pointer to the original alert, indicating it obsoletes it.
+* Alerts are immutable : If an alert needs to be completed/modified a new alert will to be generated (with a new UUID)
+  * The new alert might contains only the modified/information with a pointer toward the original alert or a complete copy of the original alert. This choice might lead to complex recursivity cases of "chained" alerts.
+  * The new alert completely obsoletes the old alert.
+* Alerts are mutable : Alerts can be modified without generating new alerts and new UUID. The new alert has the same UUID and contains a pointer to the original alert, indicating it obsoletes it.
 
-Each choice have pros and cons.
+The two option have pros and cons (TBC):
+* Multiplication of alerts
+* Storage of obsoletes alerts
+* Related alerts (through UUID)
+* Etc.
 
 TBD : Leave the choice to the integrators ? 
 
