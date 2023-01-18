@@ -8,7 +8,7 @@ Few precisions :
 * IDMEFv1 was cyber-security oriented, IDMEFv2 still covers cyber incidents but also includes physical incidents
 * The I of IDMEFv1 was for Intrusion, IDMEFv2 is larger and covers Incident (which includes Intrusion)
 * IDMEFv2 is not a universal log or event format, IDMEFv2 is restricted to event suspicious or "of interest". Definition of suspicious or of interest events depends partially on the Security Policy of the organisation but it's not "all" the events.
-* In IDMEFv2, security is considered globally, this includes the tryptich Confidentiality Integrity and Availability
+* In IDMEFv2, security is considered globally, this includes the triad Confidentiality Integrity and Availability
 
 # Event vs Incident
 
