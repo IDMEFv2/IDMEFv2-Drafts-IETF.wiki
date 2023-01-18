@@ -1,6 +1,6 @@
 This chapter explains and justifies choices made for the IDMEFv2 classes and attributes. During the tuning phase it will also contains comments, remarks and open questions.
 
-Abreviation :
+Abbreviation :
 
     TBD : To be define/done
     TBC : To be clarified
