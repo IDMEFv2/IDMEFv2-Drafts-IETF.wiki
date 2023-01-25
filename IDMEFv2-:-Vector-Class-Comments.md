@@ -1,4 +1,6 @@
-The Vector class describes the vector(s) of the event(s) leading up to the alert. o Name, location, description, ...
+The Vector class describes the vector(s) of the event(s) leading up to the alert. o Name, location, description, ... 
+
+`TBR: o Name, location, description, ...`
 
 <pre>
                                    +------------------------+
@@ -27,6 +29,8 @@ The Vector class has the following attributes:
 Mandatory. Category for the detected "vector".
 
 FIXME: Les valeurs du domaine cyber n'ont pas ete ajoutees car elles semblent redondantes avec la notion d'Observable.
+
+TBM : Add the cyber categories : compromise credential, weak credential, insider threats, Missing or Poor Encryption, misconfiguration, ransomware, phishing, vulnerabilities, brute force, DDOS, SQL Injections, Trojans, XSS, Session Hijacking, Man-in-the-Middle Attacks, Third and Fourth-Party Vendors
 
 # Name
 
