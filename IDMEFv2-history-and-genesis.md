@@ -14,7 +14,7 @@ IDMEFv1 has been adopted in open-source probes ( suricata, ossec, samhain, snort
 
 ## 2015 SECEF1 Consortium : IDMEFv1 improvement
 
-In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1. The SECEF consortium was composed of people who wrote the RFC 4765 as well as people who used it (the former Prelude SIEM team)
+In 2015 the SECEF (SECurity Exchange Format) consortium was created to improve and promote IDMEFv1. The SECEF consortium was composed of people who wrote the RFC 4765 as well as people who implemented IDMEFv1 in [Prelude OSS](https://www.prelude-siem.org/) and  [Prelude SIEM](https://www.prelude-siem.com/) (the former development team)
 
 After two years of analysis and test, the conclusion was that the format needed more than just few modifications. The base was solid but needed to be totally re-thinked.
 
