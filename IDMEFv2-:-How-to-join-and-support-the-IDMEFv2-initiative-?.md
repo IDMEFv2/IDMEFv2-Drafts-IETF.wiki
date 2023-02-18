@@ -1,7 +1,7 @@
 # Introduction
 The first IDMEFv2 drafts have been created and tested by a small dedicated team. Those drafts are a first step toward standardization. Now this work has to be discussed, analysed, criticized, modified and completed by a much larger community. This page presents how you can join and eventually participate in the IDMEFv2 initiative. 
 
-The final goal of IDMEFv2 is to improve incident detection and more broadly security and safety for Cyber and Physical systems but also for any IT system. It won't make the world better but it will contribute a little. Join the movement !
+The final goal of IDMEFv2 is to improve incident detection and more broadly security and safety for Cyber and Physical systems, critical infrastructure but also for any IT system. It won't make the world better but it will contribute a little. Join the movement !
 
 # Bronze participation: Followers
 There is no standard without adoption, and no adoption without community interest. Even if you have no time to spend on IDMEFv2 or you are not an expert in detection or security but just interested to know more and maybe even learn more you can be a simple follower.
