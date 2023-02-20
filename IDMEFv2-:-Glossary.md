@@ -26,14 +26,16 @@ Example :
 ### Incident
 An incident is an event that compromises or has a significant probability of compromising at least one of the organization's security criteria such as Confidentiality, Integrity or Availability. An incident may affect a production tool, personnel, etc. It may be logical, physical or organizational in nature. Last but not least, an incident may be caused on purpose or by accident.
 ### Manager
-The central console toward which all analysers send their alerts. The manager stores and display the alerts to the operators.
+The central console toward which all analysers send their alerts. The manager stores and display the alerts to the operators.  
+  
 Example : 
 * A [SIEM (Security Information & Event Management)](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Glossary#siem--security-information--event-management) or a Log Manager 
 * A [PSIM (Physical Security Information Management)](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-:-Glossary#psim--physical-security-information-management)  
 ### IODEF : Incident Object Definition Exchange Format
 The Incident Object Description Exchange Format (IODEF) defines a data representation that provides a framework for sharing information commonly exchanged by Computer Security Incident Response Teams (CSIRTs) about computer security incidents.
 ### IoT : Internet of Things
-The Internet of things (IoT) describes physical objects (or groups of such objects) with sensors, processing ability, software and other technologies that connect and exchange data with other devices and systems over the Internet or other communications networks (e.g. LAN)
+The Internet of things (IoT) describes physical objects (or groups of such objects) with sensors, processing ability, software and other technologies that connect and exchange data with other devices and systems over the Internet or other communications networks (e.g. LAN)  
+  
 Example : 
 * camera, badger, drone, 
 ### IIoT : Industrial Internet of Things
@@ -43,7 +45,7 @@ The operator is the first person being notified of an alert. Usually he works in
 The operator is in direct contact with the IDMEFv2 alert and will mostly use the information contained in the alert to take it's decision. But the operator has also access to other informations , like raw logs for example. Thus IDMEFv2 alerts should not try to include all the information available but enough "pointers"/"indications" for the operator to go get this additional information. 
 ### PTI : Physical Threat Intelligence
 (Physical) Threat information that has been aggregated, transformed, analyzed, interpreted, or enriched to provide the necessary context for decision-making processes.
-PTI can concern human (e.g. activist, thief, intruder, ...), human activities (e.g. attack, sabotage, bombing, ...) as well as natural hazard (e.g. storm, heat wave, flood, wildfire, ...) 
+PTI can concern human (e.g. activist, thief, intruder,...), human activities (e.g. attack, sabotage, bombing, polution,...) as well as natural hazard (e.g. storm, heat wave, flood, wildfire, ...) 
 ### PSIM : Physical Security Information Management
 A category of software that provides a platform and applications designed to integrate multiple unconnected security applications and devices and control them through one comprehensive user interface. It collects and correlates events from existing disparate security devices and information systems (video, access control, sensors, analytics, networks, building systems, etc.) to empower personnel to identify and proactively resolve situations. 
 PSIM for short, is a solution that helps organizations detect, analyze, and respond to (physical) security threats before they harm business operations.
