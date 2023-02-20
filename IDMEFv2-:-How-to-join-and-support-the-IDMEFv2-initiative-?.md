@@ -5,7 +5,7 @@ The final goal of IDMEFv2 is to improve incident detection and more broadly secu
 
 # Bronze participation: Followers
 There is no standard without adoption, and no adoption without community interest. The bronze participation doesn't need much effort or expertise.
-* Join the mailing list: The bare minimum is to join the [list.IDMEFv2.org mailing list](https://list.idmefv2.org). This mailing list, not yet very active, is currently the main communication channel of the IDMEFv2 initiative. Through this mailing list you will be informed of the next step of the initiative and you will be able to ask question, find support and even comment the first version of the drafts.
+* Join the mailing list: The bare minimum is to join the [list.IDMEFv2.org mailing list](https://list.idmefv2.org). This mailing list, not yet very active, is currently the main communication channel of the IDMEFv2 initiative. Through this mailing list you will be informed of the next step of the initiative and you will be able to ask question, find support and even comment the first version of the drafts. You can leave the mailing list anytime.
 * Visit the IDMEFv2 website: The [IDMEFv2.org](https://www.idmefv2.org) website contains documentation and tutorials, as well as pointers to existing IDMEFv2 code and libraries. This website is in continuous evolution and dedicated to the promotion and dissemination of the IDMEFv2 format. You will find all the information you need to understand the format, to implement it and also to participate at the specification of the future drafts.
 * Recruit followers: Forward information about IDMEFv2 initiative to your community and encourage them to join the movement.
 
