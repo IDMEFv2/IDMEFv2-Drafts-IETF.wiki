@@ -1,5 +1,6 @@
 ### Aggregation
 Aggregation is the consolidation of similar events into a single event.  
+  
 Example : 
 * A server connexion changing successively from up to down 
 * The same drone detected many times in the sensor capture zone
