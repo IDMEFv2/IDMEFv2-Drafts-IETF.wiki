@@ -10,4 +10,4 @@
 
 # Threat Taxonomies
 * [Reference Security Incident Taxonomy](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md): ENISA and TF-CSIRT created the ‘Reference Security Incident Taxonomy Working Group' (RSIT WG) with the aim of enabling the CSIRT community to reach a consensus on a security incident reference taxonomy.
-* [CRED (Center for Research on the Epidemiology and Disaster):](https://www.emdat.be/classification)
+* [CRED (Center for Research on the Epidemiology and Disaster):](https://www.emdat.be/classification) Natural and technological disaster clssification.
