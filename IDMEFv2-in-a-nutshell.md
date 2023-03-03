@@ -5,20 +5,22 @@ IDMEFv2 defines a format to describe cyber and/or physical incidents or events s
 Here are few examples of IDMEFv2 use case:
 * a virus has been detected in a mail,
 * an intruder is trying to enter a building,
-* a server is down,
+* a server is not responding probably down,
 * a recon scan has been detected on the web server,
 * an abnormal temperature has been detected in the datacenter,
 * multiple failed authentication on the financial server in the middle of the night,
 * a drone has been detected flying around the building,
+* a high temperature wave is predicted next week,
 * ...
 
-An IDMEFv2 message is composed of classes (Alert, Analyser, Sensor, Source, Target, ...) and attributes ( CreateTime, StartTime, ID, IP, user, protocol, Location, GeoLocation, ...)
+An IDMEFv2 message is composed of classes (Alert, Analyzer, Sensor, Source, Target, ...) and attributes ( CreateTime, StartTime, ID, IP, user, protocol, Location, GeoLocation, ...)
 
 IDMEFv2 can be used in cyber detection management system (Anti-virus, Firewall, SIEM, ..) and in physical detection management system (CCTV, Badger, PSIM, ...). It can also be used in combined environment with cyber and physical detection. All those systems don't need to be natively IDMEFv2 compatible, they can use IDMEFv2 to interoperate together for security convergence and detection of combined incident, and attacks.
 
 IDMEFv2 can be describe in JSON and transported over HTTPs.
 
-Here is a simplified cyber example of an IDMEFv2 Alert:
+Here is a simplified cyber example of an IDMEFv2 Alert:  
+* A brute force attack has been detected by the SIEM server (siem.acme.com) on root account of www.acme.com server located rack 10 in Server Room 1 starting at 16h55 the 10th of May 2021.
 <pre>
 {
      "Version": "2.0",
@@ -52,6 +54,7 @@ Here is a simplified cyber example of an IDMEFv2 Alert:
        {
          "IP": "192.0.2.2",
          "Hostname": "www.acme.com",
+         "GeoLocation": "+48.75726,+2.299528,+65.1",
          "Location": "Server room A1, rack 10",
          "User": "root"
        },
