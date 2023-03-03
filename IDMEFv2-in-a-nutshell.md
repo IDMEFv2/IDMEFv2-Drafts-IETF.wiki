@@ -128,7 +128,7 @@ and a simplified physical incident:
 IDMEFv2 is partly based on:
 * [Intrusion Detection Message Exchange Format v1 - RFC 4765](https://www.ietf.org/rfc/rfc4765.txt)
 * [IDEA (Intrusion Detection Extensible Alert)](https://idea.cesnet.cz/). 
-* [Reference Secuirty Incident Taxonomy](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md)
+* [Reference Security Incident Taxonomy](https://github.com/enisaeu/Reference-Security-Incident-Taxonomy-Task-Force/blob/master/working_copy/humanv1.md)
 
 It has been defined in a consortium composed of academic and industrial incident detection experts. The first draft has been deployed and tested in real scale on ground segment infrastructure on a large research project during two years [7Shield project](https://www.7shield.eu/). 
 
