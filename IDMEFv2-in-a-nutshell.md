@@ -61,7 +61,8 @@ Here is a simplified cyber example of an IDMEFv2 Alert:
      ]
    }
 </pre>
-and a simplified physical incident:
+and a simplified physical incident:  
+* An intruder, looking like John Doe, has been detected and recognized (through biometric and AI method) by the camera placed in the hallway to server room B24 at 16h52 the 10th of May 2021. A picture captured by the camera is joint to the message.
 <pre>
 {
      "Version": "2.0",
