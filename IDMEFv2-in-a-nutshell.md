@@ -15,7 +15,9 @@ Here are few examples of IDMEFv2 use case:
 
 An IDMEFv2 message is composed of classes (Alert, Analyzer, Sensor, Source, Target, ...) and attributes ( CreateTime, StartTime, ID, IP, user, protocol, Location, GeoLocation, ...)
 
-IDMEFv2 can be used in cyber detection management system (Anti-virus, Firewall, SIEM, ..) and in physical detection management system (CCTV, Badger, PSIM, ...). It can also be used in combined environment with cyber and physical detection. All those systems don't need to be natively IDMEFv2 compatible, they can use IDMEFv2 to interoperate together for security convergence and detection of combined incident, and attacks.
+IDMEFv2 can be used in cyber detection management system (Anti-virus, Firewall, SIEM (Security Information & Event Management), ..) and in physical detection management system (CCTV, Badger, movement sensor, PSIM (Physical Security Information Management), ...). It can also be used in combined environment with cyber and physical detection.  
+
+This universal and unique format allows to analyse and correlate multiple types of incidents together and detect complex and/or combined incidents and/or attacks. IDMEFv2 is a response to the security of IoT(Internet of Things) and IIoT (Industrial IoT) and all type of "Smart" Architectures.
 
 IDMEFv2 can be describe in JSON and transported over HTTPs.
 
@@ -123,11 +125,11 @@ and a simplified physical incident:
    }
 </pre>
 
-IDMEFv2 is partially based on IDMEFv1 and other format like [IDEA (Intrusion Detection Extensible Alert)](https://idea.cesnet.cz/). It has been defined in a consortium composed of academic and industrial incident detection experts. The first draft has been deployed and tested in real scale on ground segment infrastructure [7Shield project](https://www.7shield.eu/). 
+IDMEFv2 is partially based on IDMEFv1 and other format like [IDEA (Intrusion Detection Extensible Alert)](https://idea.cesnet.cz/). It has been defined in a consortium composed of academic and industrial incident detection experts. The first draft has been deployed and tested in real scale on ground segment infrastructure on a large research project during two years [7Shield project](https://www.7shield.eu/). 
 
-The first IDMEFv2 [Draft V00](https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/) has been submitted to the IETF the 15th of october 2022 with the aim to start a standardisation process.
+The first IDMEFv2 [Draft V00](https://datatracker.ietf.org/doc/draft-lehmann-idmefv2/) has been submitted to the IETF the 15th of october 2022 with the aim to start a standardization process.
 
-Information about the format and the standardisation process is available at: **[IDMEFv2.org](https://idmefv2.org)**
+Information about the format and the standardization process is available at: **[IDMEFv2.org](https://idmefv2.org)**
 
 
 
