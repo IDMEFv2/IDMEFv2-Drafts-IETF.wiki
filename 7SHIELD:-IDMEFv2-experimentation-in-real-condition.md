@@ -5,12 +5,12 @@ The IDMEFv2 format has been experimented for two years in the H2020 7Shield proj
 
 # The 7Shield project
 
-* WHO: 22 partners – including 5 Ground Segment operators
-* WHAT: EC H2020 Grant under the call SU-INFRA-2019
-* WHEN: 1 September 2020 → 28 February 2023 (30 months)
-* WHY: In response to topic: SU-INFRA01-2018-2019-2020 “Prevention, detection, response and mitigation of combined physical and cyber threats to critical infrastructure in Europe”
-* Mission: to provide a flexible and holistic security framework covering all the macro-stages of crisis management (prevention, detection, response and mitigation) to protect EU Space Ground Segment Infrastructure against cyber, physical and C/P threats.
-* HOW: H2020 Innovation Action
+* **WHO**: 22 partners – including 5 Ground Segment operators
+* **WHAT**: EC H2020 Grant under the call SU-INFRA-2019
+* **WHEN**: 1 September 2020 → 28 February 2023 (30 months)
+* **WHY**: In response to topic: SU-INFRA01-2018-2019-2020 “Prevention, detection, response and mitigation of combined physical and cyber threats to critical infrastructure in Europe”
+* **Mission**: to provide a flexible and holistic security framework covering all the macro-stages of crisis management (prevention, detection, response and mitigation) to protect EU Space Ground Segment Infrastructure against cyber, physical and C/P threats.
+* **HOW**: H2020 Innovation Action
 
 # The 7Shield consortium
 
@@ -20,7 +20,7 @@ The IDMEFv2 format has been experimented for two years in the H2020 7Shield proj
 # The 7Shield IDMEFv2 Architecture
 
 The 7Shield architecture combines and mixes all the elements of an IDMEFv2 architecture communicating seamlessly together with IDMEFv2 through a global Kafka message broker.
-* Cyber and physical sensors : CCTP, motion detector, etc.
+* Cyber and physical sensors : CCTV, Perimeter Laser Sensor , Video-based Object Detection, NIDS, etc.
 * Cyber and physical analyser : object recognition, activity recognition, anti-virus, cyber correlation, hyper combined correlation, etc.
 * Manager: responses crisis modules with information display and operator interaction
 
@@ -67,11 +67,13 @@ Availability
 
 # Conclusion
 
-Although very disruptive and ahead of its time, the IDMEFv2 concepts have been successfully deployed at full scale on real critical infrastructure by more than twenty academic and industrial partners from all Europe. 
+Although very disruptive and a little ahead of its time, the IDMEFv2 concepts have been successfully deployed at full scale on real critical infrastructures by more than twenty academic and industrial partners from all Europe. 
 
 About thirty different modules were seamlessly communicating in IDMEFv2 validating the sensor/detector/manager concepts. Multiple complex and combined scenarios have also been tested. 
 
-This collaboration between a research specification team and a deployment team is nearly unique and has permitted a very fast tuning of the format.
+This collaboration between a format specification team and an independent deployment team is very unique and has permitted a very fast tuning of the format.
+
+More information about 7Shield project at : [https://www.7shield.eu](https://www.7shield.eu)
 
 
 
