@@ -1,0 +1,17 @@
+# Introduction
+The IDMEFv2 format has been experimented for two years in the H2020 7Shield project on five pilots around Europe. This article describes the 7Shield architecture and the different physical and cyber incident detection use case using IDMEFv2.
+
+ "_The use of the IDMEFv2 format was essential for our experiments. About thirty technical modules of our system architecture are able to communicate each other thanks to this format in a very effective and seamless way. We are looking forward to supporting a future standardization._" confirms Gabriele Giunta, ENGINEERING ING. INF. SPA (Italy), 7Shield project coordinator and expert in security of critical infrastructure.
+
+# The 7Shield project
+
+* WHO: 22 partners – including 5 Ground Segment operators
+* WHAT: EC H2020 Grant under the call SU-INFRA-2019
+* WHEN: 1 September 2020 → 28 February 2023 (30 months)
+* WHY: In response to topic: SU-INFRA01-2018-2019-2020 “Prevention, detection, response and mitigation of combined physical and cyber threats to critical infrastructure in Europe”
+* Mission: to provide a flexible and holistic security framework covering all the macro-stages of crisis management (prevention, detection, response and mitigation) to protect EU Space Ground Segment Infrastructure against cyber, physical and C/P threats.
+* HOW: H2020 Innovation Action
+
+
+
+
