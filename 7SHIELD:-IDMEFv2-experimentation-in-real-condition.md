@@ -15,6 +15,62 @@ The IDMEFv2 format has been experimented for two years in the H2020 7Shield proj
 # The 7Shield consortium
 
 
+![7Shield Partners](https://github.com/IDMEFv2/IDMEFv2.github.io/raw/main/Images/7S-Partners.png)
+
+# The 7Shield IDMEFv2 Architecture
+
+The 7Shield architecture combines all the elements of an IDMEFv2 architecture communicating seamlessly together with IDMEFv2 through a global Kafka message broker.
+* Cyber and physical sensors : CCTP, motion detector, etc.
+* Cyber and physical analyser : object recognition, activity recongnition, anti-virus, cyber correlation, hyper combined correlation, etc.
+* Manager: responses crisis modules with information display and operator interaction
+
+![7Shield High Level Architecture](https://github.com/IDMEFv2/IDMEFv2.github.io/raw/main/Images/7S-Architecture.png)
+
+PHYSICAL
+* Data Collection and Edge Processing (DCEP)
+* Object Detection at the Edge (ODE)
+* Face Detection and Recognition (FDR)
+* Video-based Object Detection (VOD)
+* MultiModal Automated Surveillance System (MMAS)
+* Perimeter Laser Sensor (PLS)
+* Laser Fence Sensor (LFS)
+* 3-Dimensional Mini drone (3D-MND)  
+
+CYBER
+* Network Intrusion Detection System (NIDS)
+* Endpoint Detection and Response System (EDRS)
+* File Integrity (FI) 
+
+Availability
+* Availability Detection Monitoring (ADM)
+
+# 7Shield Correlation Architecture
+
+7Shield architecture combines multiple correlators (Cyber, Physic and Availability) and a "Hyper Combined Correlator" for combined and complex incident scenarios detections.
+
+![7Shield Correlation Architecture](https://github.com/IDMEFv2/IDMEFv2.github.io/raw/main/Images/7S-Correlation.png)
+
+7Shield correlator modules:
+* PHYSICAL: Geospatial CEP Engine (G-CEP)
+* CYBER: Cyber-Attack Correlator (CAC)
+* CYBER-PHYSICAL: Hyper-Combined Correlator (HCC)
+* AVAILABILITY: Availability Correlator (AC) 
+
+# 7Shield Pilots
+
+7Shield Idmefv2 architecture has been successfully deployed and experimented on five ground segments in Europe :  
+* ONDA Copernicus DIAS platform (SERCO, Italy)
+* ICE Cubes Service onboard the ISS (SPACEAPPS, Belgium)
+* DEIMOS Ground Segment (DEIMOS, Spain)
+* [NOA Ground Segment - NOA, Greece](https://groundsegment.space.noa.gr/)
+* [Arctic Space Centre - FMI, Finland](https://fmiarc.fmi.fi/)
+
+# Conclusion
+
+Although very disruptive and ahead of its time, the IDMEFv2 concepts have been successfully deployed at full scale on real critical infrastructure by more than twenty academic and industrial partners from all Europe. About thirty different modules were seamlessly communicating in IDMEFv2 validating the sensor/detector/manager concepts. Multiple complex and combined scenarios have also been tested. This collaboration between a research specification team and a deployment team is nearly unique and has permitted a very fast tuning of the format.
+
+
+
 
 
 
