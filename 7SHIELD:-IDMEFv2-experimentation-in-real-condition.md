@@ -12,6 +12,10 @@ The IDMEFv2 format has been experimented for two years in the H2020 7Shield proj
 * Mission: to provide a flexible and holistic security framework covering all the macro-stages of crisis management (prevention, detection, response and mitigation) to protect EU Space Ground Segment Infrastructure against cyber, physical and C/P threats.
 * HOW: H2020 Innovation Action
 
+# The 7Shield consortium
+
+
+
 
 
 
