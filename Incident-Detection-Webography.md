@@ -3,7 +3,7 @@
 * [IDEA (Intrusion Detection Extensible Alert)](https://idea.cesnet.cz/): The IDEA is an attempt to define nowadays requirements and propose foundations for viable solution for (cyber) security event model,
 * [IODEF-Incident Object Definition Exchange Format - RFC 7970:](https://www.rfc-editor.org/rfc/rfc7970.html) The Incident Object Description Exchange Format (IODEF) defines a data representation for security incident reports and indicators commonly exchanged by operational security teams for mitigation and watch and warning.
 * [Elastic Common Schema (ECS) Reference](https://www.elastic.co/guide/en/ecs/current/index.html)The Elastic Common Schema (ECS) is an open source specification, developed with support from the Elastic user community. ECS defines a common set of fields to be used when storing event data in Elasticsearch, such as logs and metrics.
-* [OASIS Cyber Threat Intelligence (STIX & TAXII)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=cti): The OASIS Cyber Threat Intelligence (CTI) TC was chartered to define a set of information representations and protocols to address the need to model, analyze, and share cyber threat intelligence. 
+* [OASIS Cyber Threat Intelligence (STIX & TAXII)](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=cti): The OASIS Cyber Threat Intelligence (CTI) TC was chartered to define a set of information representations and protocols to address the need to model, analyze, and share cyber threat intelligence. STIX can improve intrusion detection but it is not a detection format as IDMEFv2.
 
 # Physical formats
 
