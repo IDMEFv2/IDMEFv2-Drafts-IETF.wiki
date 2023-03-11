@@ -11,11 +11,12 @@ There is no standard without adoption, and no adoption without community interes
 
 # Silver participation: Actors
 You are really interested in the IDMEFv2 initiative. Maybe you are a tool editor, a coder or an expert working in incident detection. You want to officially support the IDMEFv2 initiative. After having fulfill the bronze participation, you can do more.
-* Supporting members: Join the IDMEFv2 initiative member list. There is no fee and no obligation. Appearing as an "official" member means that you are interested in this standardization initiative and willing to support it. You can be a searcher, an editor, an integrator, an end user or just an individual. Contact : [contact@idmefv2.org](mailto:contact@idmefv2.org)
-* IDMEFv2 compatibility: If you are a tool editor or an open-source developer you might want to try to make your product compatible with IDMEFv2 , or develop some new library, etc. Contact : [idmefv2@freelist.org](mailto:idmefv2@freelist.org)
+* Supporting members: Join the IDMEFv2 initiative member list. There is no fee and no obligation. Appearing as an "official" member means that you are interested in this standardization initiative and willing to support it. You can be a searcher, an editor, an integrator, an end user or just an individual.
+* IDMEFv2 compatibility: If you are a tool editor or an open-source developer you might want to try to make your product compatible with IDMEFv2 , or develop some new library, etc. 
 
 # Gold participation: Contributors
 This is the higher level of active contribution. You want to be part of the initiative and actively contribute. 
-* Standard definition: You want to participate in the IETF standard document creation: writing, proofreading, etc. Contact : [contact@idmefv2.org](mailto:contact@idmefv2.org)
-* Pilot projects: You are mounting or running a research project of Cyber and Physical System Security (CPS-SEC) and looking for support to use and experiment IDMEFv2 in your architecture. Contact : [contact@idmefv2.org](mailto:contact@idmefv2.org)
+* Standard definition: You want to participate in the IETF standard document creation: writing, proofreading, etc. 
+* Pilot projects: You are mounting or running a research project of Cyber and Physical System Security (CPS-SEC) and looking for support to use and experiment IDMEFv2 in your architecture.
 
+Contact : contact  NOSPACE  AROBASE  NOSPACE  idmefv2 NOSPACE POINT  NOSPACE  org 
