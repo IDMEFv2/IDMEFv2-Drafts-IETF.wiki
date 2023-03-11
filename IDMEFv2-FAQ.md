@@ -1,6 +1,6 @@
 Frequently Asked Questions:
 
-* [What does IDMEF stands for ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-does-idmef-stands-for-)
+* [What does IDMEF mean ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-does-idmef-stands-for-)
 * [What are the main differences between IDMEFv1 and IDMEFv2 ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#what-are-the-main-differences-between-idmefv1-and-idmefv2-)
 * [Why security and availability incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-security-and-availability-incidents-are-mixed-in-the-same-format-)
 * [Why cyber and physical incidents are mixed in the same format ?](https://github.com/IDMEFv2/IDMEFv2-Specification/wiki/IDMEFv2-FAQ#why-cyber-and-physical-incidents-are-mixed-in-the-same-format-)
@@ -34,15 +34,13 @@ Here is a list of the main differences :
 
 The question should be "why are they usually separated" and monitored in different tools ?
 
-Security expert often define security with the CIA triad (Confidentiality, Integrity and Availability)
+Security expert often define security with the CIA triad (Confidentiality, Integrity and Availability). Confidentiality means that data, objects and resources are protected from unauthorized viewing and other access.  Integrity means that data is protected from unauthorized changes to ensure that it is reliable and correct. Availability means that authorized users have access to the systems and the resources they need.
 
-Confidentiality means that data, objects and resources are protected from unauthorized viewing and other access.  Integrity means that data is protected from unauthorized changes to ensure that it is reliable and correct. Availability means that authorized users have access to the systems and the resources they need.
-
-Without availability there is no security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company looses money). Security incidents (e.g. DDos) can have effect on availability. Availability incidents (e.g. anti-virus process is down) can have effects on integrity.
+Without availability there is no security. If a server is broken or hacked, it doesn't make huge difference for the company, the people can't work (and the company looses money). Security incidents (e.g. DDos) can have effect on availability. Availability incidents (e.g. anti-virus process is down) can have effects on integrity.Security policies often include, and this is obvious, availability of critical applications. Thus it is impossible to monitoring the "global" security of your systems with no information about its availability.
 
 ## Why cyber and physical incidents are mixed in the same format ?
 
-As mentioned before, the need for security and availability monitoring is old now. The need for cyber and physical convergency is newer and accelerating with the massive use of IoT and IIoT.
+As mentioned before, the need for security and availability monitoring is old and obvious. The need for cyber and physical security convergence is newer and accelerating with the massive use of IoT and IIoT and smart systems.
 
 Some major reasons for this convergency : 
 * IoT/IIoT ubiquity. All devices are now connected may they be "cyber" or "physic"
@@ -56,7 +54,7 @@ Some major reasons for this convergency :
 If a server is not reachable, people can't work. Whatever the reason is, it's a problem for the organisation. 
 
 But there are many reasons why a server might be not working : 
-- the cpu is broken
+- the server cpu is malfunctioning 
 - the power supply is broken or has been accidentally disconnected 
 - someone entered the server room and intentionally disconnected the server
 - someone hacked the badger system then entered the server room and stole the server ... 
@@ -68,7 +66,7 @@ But there are many reasons why a server might be not working :
 
 Those incidents are of different type and could be detected by different tools (cyber, physical or availability) but ultimately the result is the same and the server is not working.  
 
-IDMEFv2 gives the possibility to detect, analyse, correlate all those type of incidents all together to improve the global security (securities) of organisations.
+IDMEFv2 gives the possibility to detect, analyze, correlate all those type of incidents all together to improve the global security (securities) of organizations.
 
 ## What are operational benefits of using IDMEFv2 ?
 
